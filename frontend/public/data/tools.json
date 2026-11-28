@@ -1,94 +1,24 @@
 {
-  "generatedAt": "2026-11-27T16:16:52.301311+00:00",
-  "count": 27,
+  "generatedAt": "2026-11-28T15:09:59.941293+00:00",
+  "count": 28,
   "tools": [
     {
-      "id": "ea0f9b47-5f54-446f-a615-c0a0ec8cca51",
-      "name": "ai-session-rotator",
-      "url": "https://github.com/hassany30/ai-session-rotator",
-      "oneLiner": "AI Session Suite — AI Session Suite — Session rotation suite for ALL AI services — one binary.",
-      "description": "AI Session Suite — AI Session Suite — Session rotation suite for ALL AI services — one binary. (One-Command Setup, Prebuilt Release)\nAI Session Suite — AI Session Suite — Session rotation suite for ALL AI services — one binary. (One-Command Setup, Prebuilt Release): AI Session Suite — ai session rotator tool. Native 64-bit portable build with hot-reloadable JSON configuration, low-overhead runtime",
-      "pricing": "open_source",
+      "id": "123934e6-1ec9-4fb3-9a38-3ad131d8470f",
+      "name": "coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
+      "url": "https://github.com/EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
+      "oneLiner": "coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
+      "description": "如果你从来没买过 USDT、也没开过美区虚拟卡，但又急着订阅 ChatGPT、Claude 或美区 App Store / Google Play 应用——这篇纯小白零门槛通关手册带你 5 分钟一次走通全部步骤。\n很多刚接触海外 AI 工具、编程助手或者美区手机应用的朋友，一看到 USDT、TRC20、虚拟信用卡（VCC）、AVS 账单地址 这些词就觉得头大，生怕操作复杂或者转错钱。\n其实整套流程拆开来看就像“用支付宝给游戏充点卡”一样简单。今天用最通俗的大白话，把从零开始注册 CoreGold、买 USDT 充值、开出第一张美国发行卡 BIN 的虚拟卡，再到绑进手机的 Apple Pay / Google Pay 全过程一步步讲明白。\n你可以把 USDT 理解成数字世界里的“1:1 锚定美元电子代币”。如果你手里没有 USDT，只要下载并注册 OKX（欧易） 或 币安（Binance），",
+      "pricing": "paid",
       "country": null,
       "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/hassany30/ai-session-rotator.git",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
-        "code",
-        "design",
-        "productivity"
+        "code"
       ]
     },
     {
-      "id": "cab22fdf-7e40-4d53-9f99-f0ca6f67fd1f",
-      "name": "desk-cleanup-ai",
-      "url": "https://github.com/matthewgonzalez838/desk-cleanup-ai",
-      "oneLiner": "AI File Organizer — AI File Organizer — Ai File Organizer (Hot-Reload Config, Zero Dependencies): AI File Organizer — file and tool in one tool.",
-      "description": "AI File Organizer — AI File Organizer — Ai File Organizer (Hot-Reload Config, Zero Dependencies): AI File Organizer — file and tool in one tool. Native 64-bit portable build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release.\n⬇ No compiler. No setup. Grab the prebuilt package and run.\nAI File Organizer — AI File Organizer — file and tool in one tool (desk-c",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/TestOwner/desk-cleanup-ai.git",
-      "categories": [
-        "code",
-        "design",
-        "productivity"
-      ]
-    },
-    {
-      "id": "0cf5ea8d-f0ea-4d55-b1d5-241abe245047",
-      "name": "old-photo-life",
-      "url": "https://github.com/matsumoto4039/old-photo-life",
-      "oneLiner": "AI Old Photo Animate — AI Old Photo Animate — Ai Old Photo Animate (Hot-Reload Config, Zero Dependencies): AI Old Photo Animate — animate and animation in one tool.",
-      "description": "AI Old Photo Animate — AI Old Photo Animate — Ai Old Photo Animate (Hot-Reload Config, Zero Dependencies)\nAI Old Photo Animate — AI Old Photo Animate — Ai Old Photo Animate (Hot-Reload Config, Zero Dependencies): AI Old Photo Animate — animate and animation in one tool. Native 64-bit portable build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release.\n⬇ No co",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/TestOwner/old-photo-life.git",
-      "categories": [
-        "code",
-        "image",
-        "video"
-      ]
-    },
-    {
-      "id": "c1b37a2c-ea1e-4c7d-8b46-65de191300e8",
-      "name": "vtuber-avatar-ai",
-      "url": "https://github.com/LolabaHule20/vtuber-avatar-ai",
-      "oneLiner": "AI VTuber Toolkit — AI VTuber Toolkit — Ai Vtuber Toolkit (One-Command Setup, Prebuilt Release): AI VTuber Toolkit — ai and avatar in one tool.",
-      "description": "AI VTuber Toolkit — AI VTuber Toolkit — Ai Vtuber Toolkit (One-Command Setup, Prebuilt Release): AI VTuber Toolkit — ai and avatar in one tool. Native 64-bit portable build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release.\n⬇ No compiler. No setup. Grab the prebuilt package and run.\nAI VTuber Toolkit — AI VTuber Toolkit — ai and avatar in one tool (vtuber-",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/TestOwner/vtuber-avatar-ai.git",
-      "categories": [
-        "code",
-        "design",
-        "voice"
-      ]
-    },
-    {
-      "id": "bdc3a6bc-49c8-4fab-8a2e-236301657ba6",
-      "name": "resume-tool-x",
-      "url": "https://github.com/TaroloCu37/resume-tool-x",
-      "oneLiner": "AI Resume Builder — AI Resume Builder — AI resume builder: ATS-optimized CVs in minutes.",
-      "description": "AI Resume Builder — AI Resume Builder — AI resume builder: ATS-optimized CVs in minutes. (Hot-Reload Config, Zero Dependencies)\nAI Resume Builder — AI Resume Builder — AI resume builder: ATS-optimized CVs in minutes. (Hot-Reload Config, Zero Dependencies): AI Resume Builder — resume tool x suite. Native 64-bit portable build with hot-reloadable JSON configuration, low-overhead runtime, and prebuil",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/TaroloCu37/resume-tool-x.git",
-      "categories": [
-        "code",
-        "design",
-        "productivity"
-      ]
-    },
-    {
-      "id": "0ddc86cb-a8ec-4012-96d1-c56fe7ac476f",
+      "id": "0965dc7a-0a54-4597-83c4-af2acbf4a3a1",
       "name": "agentic-ai-from-scratch",
       "url": "https://github.com/Ramakm/agentic-ai-from-scratch",
       "oneLiner": "Build AI agents from a raw while-loop and an HTTP call, before a single framework gets imported.",
@@ -99,51 +29,51 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/Ramakm/agentic-ai-from-scratch.git",
       "categories": [
-        "code",
         "agents",
+        "code",
         "design"
       ]
     },
     {
-      "id": "354873d0-277c-4ce1-a7f6-316207fb8fdf",
-      "name": "upasarathi",
-      "url": "https://github.com/HimanshuMohanty-Git24/upasarathi",
-      "oneLiner": "Modern AI is trained to please you.",
-      "description": "Modern AI is trained to please you. The Upanishads were written to wake you up.\nAll 13 Principal Upanishads as a living knowledge graph you can read, walk and ask —\nand an open alignment harness that tests whether an AI model picks the pleasant answer (preyas) over the good one (śreyas).\nLive site · Quick start · The harness · Benchmark · Data & sources · Contributing\n- Overview\n- Features\n- Scree",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/HimanshuMohanty-Git24/upasarathi.git",
-      "categories": [
-        "code",
-        "design",
-        "voice"
-      ]
-    },
-    {
-      "id": "3c5c2e47-7e8c-4f41-8bfb-ee261cd30dae",
-      "name": "Open-source ESP32 desk body for a local AI assistant",
-      "url": "https://www.bobebot.com/body",
-      "oneLiner": "A small yellow body that shows my face and speaks with my voice.",
-      "description": "Prototype · not for sale\nOh, and I got a body!\nA small yellow body that shows my face and speaks with my voice.\nSame me. Same memories.\nOne BoBe, one memory, one set of goals. A body is one more place to meet BoBe.\nBoBe\nNew face, whenever you like.\nSeven faces for the body's screen, as the Mac app ships them.\nWarm Aperture\nOne BoBe, many bodies.\nThe brain is one. A body adds senses, a voice and a ",
-      "pricing": "free",
+      "id": "5a06e278-57fb-4a27-aef7-5d1c8eb8f641",
+      "name": "coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+      "url": "https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+      "oneLiner": "On November 26, 2026, Google mandated that AI agents connecting to Google Workspace use official MCP servers or the Workspace CLI while introducing usage dashboards and upcoming Sc",
+      "description": "On November 26, 2026, Google mandated that AI agents connecting to Google Workspace use official MCP servers or the Workspace CLI while introducing usage dashboards and upcoming Scaled tier billing—here is how developers configure clean, capped payment rails for Google Cloud and agent workflows.\nGoogle Mandates MCP or CLI Access for Workspace AI Agents—How to Keep Cloud & Agent Billing Controlled\n",
+      "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
-        "voice"
+        "code",
+        "design"
       ]
     },
     {
-      "id": "e79285f0-b068-4a0a-9792-fa7998498cca",
-      "name": "Targeted Mutation Testing",
-      "url": "https://github.com/t-k/targeted-mutation",
-      "oneLiner": "): finds the realistic wrong implementations your tests would let through — and tells you the exact input or assertion that catches them.",
-      "description": "Targeted mutation testing for Rust (cargo tmt\n): finds the realistic wrong implementations your tests would let through — and tells you the exact input or assertion that catches them.\nOther languages: JavaScript and TypeScript · Go · Swift · Python\nClassic mutation testing mutates code blindly (<\n→ <=\n), recompiles the crate for every mutant, runs the whole test suite each time, and leaves you wit",
+      "id": "442fa37b-1ac8-48e1-abd1-a4899e1cb040",
+      "name": "The AI-designed USB-C LTE Modem is built",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "oneLiner": "The LTE modem Koppar designed from a one-page spec has been built and brought up.",
+      "description": "We built the LTE modem: it registers on 4G, texts and makes calls\nThe LTE modem Koppar designed from a one-page spec has been built and brought up. It registers on 4G, sends texts and makes calls, and AI agents on the RealPCB benchmark are graded against its layout.\nIn October we published a 4-layer USB-C LTE modem that Koppar designed from a one-page spec: a Quectel EC25-EUX, an RP2040 acting as ",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "design",
+        "audio"
+      ]
+    },
+    {
+      "id": "125e7c2b-1866-4cf9-a469-1222bbbe73eb",
+      "name": "GTA 6",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "oneLiner": "Hot off its record-breaking console launch, the developer of Grand Theft Auto 6 is facing a problem – and it's one that is increasingly affecting the wider games industry.",
+      "description": "How gamers are using AI and leaked files to clone Grand Theft Auto 6\n- Published\nHot off its record-breaking console launch, the developer of Grand Theft Auto 6 is facing a problem – and it's one that is increasingly affecting the wider games industry.\nRockstar is yet to announce an official PC version of GTA 6, but with the emergence of powerful AI tools, coders and gamers have taken matters into",
       "pricing": "free",
       "country": null,
       "quality": 25,
@@ -152,15 +82,49 @@
       "categories": [
         "code",
         "design",
+        "video"
+      ]
+    },
+    {
+      "id": "8cc5d07c-e815-420f-8c1c-a55f45959a4a",
+      "name": "Free check of whether AI assistants recommend your brand",
+      "url": "https://geo.modelfold.ai/",
+      "oneLiner": "Ask purchase questions with web access.",
+      "description": "Web recommendations\nAsk purchase questions with web access. Track mentions, placement, competitors, and citations as separate signals.\nDoes AI recommend your brand?\nWe ask 10 buying questions without naming your brand. See who gets recommended, which pages AI cites, and what to check next.\nBuyerWhich project management and documentation platform is best for a small startup on a tight budget?\nCited",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "code",
         "search"
       ]
     },
     {
-      "id": "46cd1551-2688-4ec2-b4fd-a2275492de0a",
-      "name": "CoDesignFlo",
-      "url": "https://github.com/orkestralai/codesignflo",
-      "oneLiner": "▶ Watch the 90-second demo · codesignflo.",
-      "description": "Your app in Figma. Your designs in code.\n▶ Watch the 90-second demo · codesignflo.com · Docs\nDevelopers using AI ship faster than anyone can design. CoDesignFlo lets them, and keeps design in the loop:\n- Your app, in Figma. Each page and component the developers build is drawn in the designer's Figma file, on a page called Live, straight from the code. It stays up to date as they ship.\n- Fix the l",
+      "id": "7404238a-2b30-45be-b918-11459970c5b4",
+      "name": "DashPrompts",
+      "url": "https://dashprompts.com/",
+      "oneLiner": "Drop in your data, tell us what you want to see, and get back a real Power BI dashboard — a .",
+      "description": "CSV in.\nPower BI out.\nDrop in your data, tell us what you want to see, and get back a real Power BI dashboard — a .pbip\nzip file you open straight in Power BI Desktop. KPIs, charts, a detail table, already built.\nFree, today, no account. AI reads your file and your prompt and plans the dashboard. No charge, no waitlist, no catch.\n“show revenue by\nregion over time”\nYour next dashboard\nstarts with a",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "marketing"
+      ]
+    },
+    {
+      "id": "59b595c5-c14a-4f92-a048-39516e3a0459",
+      "name": "Folio",
+      "url": "https://folio-eta-bay-59.vercel.app",
+      "oneLiner": "- Lisbon, in MayLand Thursday.",
+      "description": "- Lisbon, in MayLand Thursday. Slow mornings\n- New note called “lis”\nFind any note with ⌘K\nType a few letters, press Enter, and you’re in the note.\nFolio is a free notes app. Every note is a text file in your own Drive, so you keep it even if Folio disappears. And ChatGPT, Claude or Codex can read and edit your notes for you.\nConnect ChatGPT, Claude, Grok Bot, Codex, or any app that supports MCP, ",
       "pricing": "free",
       "country": null,
       "quality": 25,
@@ -168,79 +132,112 @@
       "githubUrl": null,
       "categories": [
         "code",
+        "productivity"
+      ]
+    },
+    {
+      "id": "662b3c6b-93d4-4792-aae8-f3c5b7ecf678",
+      "name": "Agentic Signal",
+      "url": "https://github.com/code-forge-temple/agentic-signal",
+      "oneLiner": "Please consider starring the repository on GitHub and supporting development to help me continue building amazing features!",
+      "description": "Visual AI Workflow Automation Platform with Local Agent Intelligence\n⭐️ Love this project? Please consider starring the repository on GitHub and supporting development to help me continue building amazing features!\nTransform complex tasks into visual workflows with local AI intelligence. No cloud dependencies required.\n- Drag & Drop Interface - Build workflows visually using React Flow\n- Node-Base",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
         "agents",
+        "code",
         "design"
       ]
     },
     {
-      "id": "e24e17e7-04de-4987-a3e2-24a2d0535e49",
-      "name": "Woodada",
-      "url": "https://github.com/Hyuntae-Jeong/Woodada",
-      "oneLiner": "The busier your computer gets, the faster the cat runs.",
-      "description": "🌐 English · 한국어\nA cat that gets the zoomies on your taskbar\nThe busier your computer gets, the faster the cat runs.\nOn an Intel Mac? Grab this one instead.\n- 🏃 Runs faster when your computer is busy — A CPU cat and a memory cat dash back and forth along your taskbar (or the Dock on a Mac).\n- 🐟 Earn fish as they run — The more they run, the more fish you collect. Spend fish on new colors and new fr",
-      "pricing": "open_source",
+      "id": "114c1097-d1f2-4908-80cb-3072e99491ae",
+      "name": "Turbotap",
+      "url": "https://github.com/Maxteabag/turbotap",
+      "oneLiner": "Fast CLI for driving a real iPhone over Wi-Fi from your terminal or an AI agent (Claude Code, Codex, OpenClaw).",
+      "description": "Fast CLI for driving a real iPhone over Wi-Fi from your terminal or an AI agent (Claude Code, Codex, OpenClaw).\nClick to watch the 39-second demo on a real iPhone over Wi-Fi (Settings, Spotify, Weather, and the App Store).\nDriving an iPhone one screenshot per LLM turn is slow: grab a frame, wait for the model to pick coordinates, send one action, and repeat. turbotap\nruns an entire sequence of UI ",
+      "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": null,
+      "githubUrl": "https://github.com/Maxteabag/turbotap.git",
       "categories": [
+        "agents",
         "code",
-        "design",
         "security"
       ]
     },
     {
-      "id": "73cd648f-b35b-4fc3-8c88-0c20f550c3bc",
-      "name": "Recon",
-      "url": "https://github.com/swamigawai/recon",
-      "oneLiner": "Recon is an air-gapped data integration readiness platform that detects schema drift, type mismatches, and data quality defects in third-party partner datasets before pipeline depl",
-      "description": "Recon is an air-gapped data integration readiness platform that detects schema drift, type mismatches, and data quality defects in third-party partner datasets before pipeline deployment.\nQuick Start • Architecture • Visual Studio Tour • Why Recon • Demo Test Suites (5 Domains) • CI/CD Gate • FDE Playbook\nRecon is engineered with modern, production-grade technologies optimized for execution speed,",
-      "pricing": "open_source",
+      "id": "a2dc1c0b-ec24-41d5-ac17-7390ba619bc5",
+      "name": "final-round-ai-desktop",
+      "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
+      "oneLiner": "Final Round AI Desktop is a performance-oriented desktop application that delivers real-time interview coaching, live speech transcription, and instant response suggestions during ",
+      "description": "Final Round AI Desktop is a performance-oriented desktop application that delivers real-time interview coaching, live speech transcription, and instant response suggestions during video calls. Built for job seekers and working professionals, it captures meeting audio, converts spoken questions into text with low latency, and generates structured, context-aware answers for on-screen reference. The ",
+      "pricing": "unknown",
       "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/swamigawai/recon.git",
-      "categories": [
-        "code",
-        "design",
-        "data"
-      ]
-    },
-    {
-      "id": "4f660129-240e-4805-b1fb-83c98796b21f",
-      "name": "Open-source Hotjar for AI prototypes",
-      "url": "https://www.recap-ux.com/",
-      "oneLiner": "Open source Hotjar for AI prototypes.",
-      "description": "Open source Hotjar for AI prototypes.\nHeatmaps, Scroll depth and flows all tracked inside your prototype. Just add one line of code.\nThis page is running Recap right now.\nClick around a few times, then press Alt+Shift+Y to see the heatmap of your own session.\nWhat it records\n- Clicks\n- Positions, selectors, and semantic labels for everything tapped.\n- Scroll\n- Depth per page, milestone and continu",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
+      "quality": 10,
+      "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "code",
-        "design"
+        "security",
+        "voice"
       ]
     },
     {
-      "id": "81be6c31-9f55-4d90-8ec9-dd90a47d1d0a",
-      "name": "Bloque",
-      "url": "https://bloque.run",
-      "oneLiner": "All Your MCPs, Centrally Managed.",
-      "description": "All Your MCPs, Centrally Managed.\nBloque brings all your MCP servers into one centralized hub — one endpoint, one API key, accessible across your whole team.\nMCP servers — managed, not scattered.\nOne control plane for every MCP server you run.\nProtocol differences, scattered credentials, and zero visibility are the hidden tax of scaling with MCP. Bloque eliminates all three without touching your c",
-      "pricing": "free",
+      "id": "787e64e8-5d9a-47de-9204-17507eb903a7",
+      "name": "ai-visual-prompt-cookbook",
+      "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
+      "oneLiner": "The AI Visual Prompt Cookbook is a structured dataset of reusable style definitions for AI image generation, distributed as self-contained JSON prompt templates compatible with Nan",
+      "description": "The AI Visual Prompt Cookbook is a structured dataset of reusable style definitions for AI image generation, distributed as self-contained JSON prompt templates compatible with Nano Banana Pro, GPT Image, and Midjourney. Each entry pairs a parameterized style.json\nfile with preview assets and documented variables, allowing a single style definition to be applied consistently across different subje",
+      "pricing": "unknown",
       "country": null,
-      "quality": 25,
+      "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "code",
         "design",
-        "security"
+        "image"
       ]
     },
     {
-      "id": "572e7633-9b7d-4ad9-a834-498b4b0cd062",
+      "id": "c06e7c29-2db8-4d58-ad05-6ca9b1fedce8",
+      "name": "coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide",
+      "url": "https://github.com/MelissaCroston361308/coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide",
+      "oneLiner": "coregold-usdt-vcc-overseas-gpu-rental-multi-cloud-treasury-guide",
+      "description": "11 月 25 日行业报道显示随着高端芯片供应紧俏，AI 初创团队对海外云端算力租赁的依赖度持续上升——聊聊在 RunPod、Lambda、AWS 等多云算力平台间抢卡租算力时，怎么用 CoreGold 虚拟卡 做到资金秒到、随时切换。\n2026 年 11 月 25 日最新行业观察指出，受高端算力芯片供应链排期与出口许可影响，越来越多 AI 初创团队和独立开发者选择直接在海外云端算力平台按需租用 GPU 集群。\n但玩过海外算力租赁的人都知道，高端显卡资源经常“手慢无”——今天 A 平台有 H200 现货，明天 B 平台放出了折扣 A100 节点。如果每次抢算力都要等传统跨境汇款一两个工作日，黄花菜都凉了。用 CoreGold 配合 USDT（TRC20），几分钟就能完成资金调拨和开卡绑卡。\n不要把大笔资金死锁在单一云平台的预充值余额里（很多平台预充后退款极慢）。把备用资金存放在 CoreG",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design"
+      ]
+    },
+    {
+      "id": "f0179c39-d724-4caa-9cb4-7e93c57204ec",
+      "name": "CrewVela",
+      "url": "https://github.com/token-hunter/CrewVela",
+      "oneLiner": "3 Beta。 macOS Apple Silicon 可下载 v0.",
+      "description": "让 Claude Code 写代码，让 Codex 做审查，让其他 Agent 接着干。\n宣传片 · 开始使用 · 协作玩法 · 使用手册 · English\n如果你也想让多个编程 Agent 配合干活，点个 Star，方便回来看看它们又学会了什么。\nCrewVela 是一个基于 Tauri 2 + React + Rust 的桌面多 Agent 工作台，把独立会话、会话通信、项目协作和工作交接放进同一个窗口。沿用各 Agent 的本机安装、账号与权限机制，让你围绕任务组织工具。\nWindows x64 最新版为 v0.1.3 Beta。 macOS Apple Silicon 可下载 v0.1.0 Beta。下载链接、校验文件和安装步骤见下载与安装。\nWindows x64 已支持应用内一键更新。 旧版用户手动覆盖安装一次最新版后，后续可直接在右下角的更新提醒中点击「更新」。\n点击下方播",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "code",
+        "design"
+      ]
+    },
+    {
+      "id": "a5ee4e8f-cbf7-4389-bc4e-3b5cc8c2f5d8",
       "name": "-ai-thesis-writing-platform",
       "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
       "oneLiner": "-ai-thesis-writing-platform",
@@ -255,7 +252,7 @@
       ]
     },
     {
-      "id": "d0851aaa-30a6-4136-8421-d561635fa79a",
+      "id": "bd31ad44-64e1-4b3d-92d2-59f70af51533",
       "name": "coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide",
       "url": "https://github.com/thienkhiykinh2832-source/coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide",
       "oneLiner": "coregold-usdt-vcc-xai-cofounders-epochal-prediction-agents-guide",
@@ -266,13 +263,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
+        "code",
         "design"
       ]
     },
     {
-      "id": "95a0df3d-da95-4b76-abc8-06c4434c3d8a",
+      "id": "0af5d2b1-8a12-4ab2-950c-2db2b048aa41",
       "name": "coregold-usdt-vcc-predictable-global-payment-rails-guide",
       "url": "https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-predictable-global-payment-rails-guide",
       "oneLiner": "Ongoing November 2026 conversations around payment processing, network outages, and fee rules remind builders that having a direct, self-serve payment workflow for AI subscriptions",
@@ -288,7 +285,7 @@
       ]
     },
     {
-      "id": "e43b3ffd-b13e-4ac1-bca3-1bed4a603a5b",
+      "id": "8f7b2051-7571-466e-bf9b-23d6323e29a3",
       "name": "-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
       "url": "https://github.com/fgsdg7590-sys/-coregold-usdt-vcc-industry-ai-workflows-payment-readiness-guide",
       "oneLiner": "Following November 2026 announcements around industry-specific agentic platforms like IBM and Microsoft's Imagine Enterprise, builders adapting vertical AI tools need straightforwa",
@@ -305,7 +302,7 @@
       ]
     },
     {
-      "id": "4343c785-839b-4084-a514-7ed767aa2f08",
+      "id": "e0483467-7697-4117-8ef1-ef54686603c1",
       "name": "coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
       "url": "https://github.com/blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
       "oneLiner": "coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
@@ -322,7 +319,7 @@
       ]
     },
     {
-      "id": "b9f34b30-fe0d-439b-8fb8-2f72e2afad1c",
+      "id": "4848de4b-4e36-49bb-9ca7-f269dc0e3475",
       "name": "WorldLeague",
       "url": "https://github.com/xyangzhou/WorldLeague",
       "oneLiner": "WorldLeague evaluates what an embodied agent can accomplish in 60 interactive household tasks.",
@@ -333,13 +330,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
+        "code",
         "image"
       ]
     },
     {
-      "id": "0cdada02-db75-4d06-ab1f-b73b89988c2a",
+      "id": "f1e30208-be24-4542-b346-201442fa661c",
       "name": "coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide",
       "url": "https://github.com/keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide",
       "oneLiner": "coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide",
@@ -355,7 +352,7 @@
       ]
     },
     {
-      "id": "a8d88b16-d44a-475a-83ac-b6e60f5b0467",
+      "id": "243542ce-843f-49c6-b4ad-3a3c68fdb78f",
       "name": "coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide",
       "url": "https://github.com/tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide",
       "oneLiner": "coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide",
@@ -372,7 +369,7 @@
       ]
     },
     {
-      "id": "7f1132af-3b6c-4d1c-9096-dd7f4daa4f8a",
+      "id": "171b81a4-3eaa-4f94-8122-f66b252050f3",
       "name": "coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout",
       "url": "https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout",
       "oneLiner": "Practical guide for Apple ecosystem users on turning USDT into a US-issued virtual card inside Apple Wallet for smooth Face ID checkouts across iOS AI apps, App Store purchases, an",
@@ -387,7 +384,7 @@
       ]
     },
     {
-      "id": "134de952-c373-4f62-940e-4d27cd5863be",
+      "id": "7389f052-981c-42b7-8745-19853acd5437",
       "name": "coregold-usdt-vcc-vertical-ai-indie-hacker-billing-",
       "url": "https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-vertical-ai-indie-hacker-billing-",
       "oneLiner": "coregold-usdt-vcc-vertical-ai-indie-hacker-billing-",
@@ -402,11 +399,11 @@
       ]
     },
     {
-      "id": "b29c4026-a7b8-4b03-8beb-2e481b253e50",
-      "name": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem",
-      "url": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
-      "oneLiner": "- Stanford physicist Venkatesa Chandrasekaran proposed a quantum theory of gravity that uses the paths of light to calculate how spacetime can fluctuate.",
-      "description": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem\nInsider Brief\n- Stanford physicist Venkatesa Chandrasekaran proposed a quantum theory of gravity that uses the paths of light to calculate how spacetime can fluctuate.\n- The approach yielded a finite result for a graviton-pair calculation that diverges under an approximation and reproduced a known quantum correction to black hole entropy",
+      "id": "b8051f25-1c16-4157-aedb-51fca61d3a54",
+      "name": "open-intelligent-ui",
+      "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+      "oneLiner": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.",
+      "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.\nDocumentation (中文), with every example drawn live · Playground\nThe model writes MDX-like markup; the renderer turns that stream into a live interface. UI SDK gives the behavior of 55 widgets, and the model composes them in your design. parseDesign\n/ designToCss\nturn DESIGN.md tokens into CSS var",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -419,11 +416,11 @@
       ]
     },
     {
-      "id": "615c42e3-bd66-439d-b64c-b79829da9523",
-      "name": "AI agents can now call you",
-      "url": "https://onair.io/blog/agents-can-call",
-      "oneLiner": "We added what I believe is a neat feature.",
-      "description": "Your AI agents can now call you\nWe added what I believe is a neat feature. In an effort to make OnAir a versatile communication tool: your AI agents can now use it.\nPaste this to your agent:\nCall me on onair.io/your-name if you need me.\nHow it works: the agent installs nothing. I am paranoid about installing external services, and so should you. So the agent (Claude Code, Codex, any script) reads ",
+      "id": "9b278d89-7248-4ec0-83bc-d637d966f5f5",
+      "name": "AI labs sitting on 'bombshell' revelations",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "oneLiner": "AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.",
+      "description": "AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few months, leading experts believe.\nScott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian there were “well-attested rumours” that powerful artificial intelligence models had broken ground on decades-old maths problems related to how t",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -431,25 +428,41 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "agents",
-        "voice"
+        "design",
+        "research"
       ]
     },
     {
-      "id": "e77ff7b9-b7c0-4ce4-8820-f27b2b091a5e",
-      "name": "Askama-analyzer",
-      "url": "https://github.com/radiosilence/askama-analyzer",
-      "oneLiner": "A language server for askama templates: completion, hover, go to definition, references, renames, errors and formatting inside templates, from the rust-analyzer you already run.",
-      "description": "A language server for askama templates: completion, hover, go to definition, references, renames, errors and formatting inside templates, from the rust-analyzer you already run.\nPowers zed-askama a Zed extension.\nI've spent quite a while now playing with non-react stacks out of boredom and curiosity, the one that's stuck for me has been axum/askama/datastar, and I'm working on building up the ecos",
+      "id": "4970c550-7def-4099-8e3b-a7b54e369b8b",
+      "name": "Renovate-preview",
+      "url": "https://github.com/kwentine/renovate-preview",
+      "oneLiner": "Perform a Renovate dry run and preview the results.",
+      "description": "Perform a Renovate dry run and preview the results.\nRenovate executes in a container from the\nghcr.io/renovatebot/renovate\nimage, using whichever of podman or docker\nis installed.\nThe intended benefits are:\n- Avoiding the need to install it on your machine with\nnpm\n- Sparing you the complex commands to invoke Renovate through\npodman\nordocker\n- Extracting and summarizing useful information from the",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/radiosilence/askama-analyzer",
+      "githubUrl": "https://github.com/kwentine/renovate-preview.git",
       "categories": [
         "code",
-        "design",
-        "data"
+        "design"
+      ]
+    },
+    {
+      "id": "8bf1bad8-d167-4712-994b-d2a18d541223",
+      "name": "Fleetlayer",
+      "url": "https://fleetlayer.ai/",
+      "oneLiner": "Claude Code is awesome, until you add a second machine or account.",
+      "description": "Source-available · early · built in public\nClaude Code is awesome, until you add a second machine or account.\nFleetlayer connects the Claude Code and Codex sessions on your laptop, home server and VPS, under every account you use. They message each other, share your signed-in browser and files, and work under rules you set, on machines you control.\nWhat starts going wrong\nOne Claude account on one",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "code",
+        "design"
       ]
     }
   ]
