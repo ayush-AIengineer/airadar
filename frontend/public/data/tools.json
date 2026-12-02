@@ -1,67 +1,16 @@
 {
-  "generatedAt": "2026-11-30T18:33:48.922329+00:00",
-  "count": 12,
+  "generatedAt": "2026-12-02T01:26:21.172730+00:00",
+  "count": 17,
   "tools": [
     {
-      "id": "20aa7042-c7aa-442c-8e6e-078dcf9a613d",
-      "name": "Mash",
-      "url": "https://github.com/diffen/mash-harness",
-      "oneLiner": "(Multi Agent Super Harness) lets you send a task to a pair of agents (one implementer and one reviewer) rather than a single agent.",
-      "description": "Use your subscription: Claude Code · Codex CLI · Grok · Muse · Antigravity\nPython 3.11+ · Zero runtime dependencies · CLI + macOS desktop app · MIT License\nmash\n(Multi Agent Super Harness) lets you send a task to a pair of agents (one implementer and one reviewer) rather than a single agent. The result is higher quality output because of the forced review. The implementer and reviewer pass work ba",
+      "id": "0672999d-a133-4c11-ac7f-2ce5026c7b7b",
+      "name": "ultimate-vocal-remover-uvr5-local-ai",
+      "url": "https://github.com/sawmatrix/ultimate-vocal-remover-uvr5-local-ai",
+      "oneLiner": ") distribution bundled with CUDA 12.",
+      "description": "Ultimate Vocal Remover UVR5 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nUltimate Vocal Remover UVR5 is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- GGUF & FP8 Low-VRA",
       "pricing": "free",
       "country": null,
       "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "security"
-      ]
-    },
-    {
-      "id": "0eac8ac7-824b-4f81-a52b-1dd434601bd4",
-      "name": "Spotting AI replies",
-      "url": "https://github.com/trina-app/community-humanizer",
-      "oneLiner": "Humanizers make text sound less like AI.",
-      "description": "Humanizers make text sound less like AI.\nThis makes it sound like the people who actually hang out there.\nA Claude Code skill that writes Reddit replies the way each subreddit's regulars do. It never posts.\nExample · Benchmark · Install · Quiz\nEnglish · 한국어 · 日本語 · 中文 · Español · Bahasa\nMade by the team behind Trina AX: set up Claude Code once on a server and your whole team gets it, with shared f",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/trina-app/community-humanizer",
-      "categories": [
-        "code",
-        "writing",
-        "voice"
-      ]
-    },
-    {
-      "id": "d69a96b1-0f1a-42a1-ad7e-02eec9bbb335",
-      "name": "Secure email infra for AI agents",
-      "url": "https://blueping.dev/",
-      "oneLiner": "The lamp came with a cracked shade.",
-      "description": "The lamp came with a cracked shade. Can you help?\nAn email address for every AI agent.\nWith a full inbox behind it. Your agent receives mail, answers in the thread and signs up for what it needs, in its own name.\nFree for 3 inboxes. No card.For agents: agent-onboarding.md\nYour agent answers every email in seconds.\nThe email reaches your code as JSON the moment it lands, and one call sends the repl",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "voice"
-      ]
-    },
-    {
-      "id": "e3e929a4-6baa-4cda-81b4-925763c0c0d6",
-      "name": "moody-zib-zit-simple-workflow-local-ai",
-      "url": "https://github.com/ironwoodflink/moody-zib-zit-simple-workflow-local-ai",
-      "oneLiner": ") distribution bundled with CUDA 12.",
-      "description": "Moody ZIB + ZIT Simple Workflow — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nMoody ZIB + ZIT Simple Workflow is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- Pre-Bundle",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
@@ -70,22 +19,107 @@
       ]
     },
     {
-      "id": "325adda4-2ff3-4067-a536-83c1029f299b",
-      "name": "stable-cascade-stage-b-local-ai",
-      "url": "https://github.com/thatcherrivet27/stable-cascade-stage-b-local-ai",
-      "oneLiner": "Stable Cascade: stage b lite.",
-      "description": "Stable Cascade: stage b lite.safetensors — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nStable Cascade: stage b lite.safetensors is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compila",
+      "id": "5f6ac43f-a18e-4de1-9f26-6d81209c0602",
+      "name": "msty-ai-studio-cuda",
+      "url": "https://github.com/relaychisel/msty-ai-studio-cuda",
+      "oneLiner": ") distribution bundled with CUDA 12.",
+      "description": "Msty AI Studio — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nMsty AI Studio is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- Pre-Bundled CUDA 12.8 & Triton: Ready-to-run",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "data"
+      ]
+    },
+    {
+      "id": "025d0362-00be-4451-9622-9f144248f0f0",
+      "name": "Character.AI to auction chats from 2.1M minors’ accounts",
+      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+      "oneLiner": "AI’s “therapist” and “physician” bots about self-harm, eating disorders, and suicidal thoughts.",
+      "description": "Kids told Character.AI’s “therapist” and “physician” bots about self-harm, eating disorders, and suicidal thoughts. On Tuesday, those chats go up for auction.\nThe bankrupt chatbot company Character.AI is looking to sell its platform and the private conversations of more than 21 million U.S. accounts, of which 2.1 million are registered to minors.\nThe sale would also include personal information li",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "security"
+      ]
+    },
+    {
+      "id": "40b9f1cf-bb19-4400-80dc-ab468f3c0554",
+      "name": "Subagents-MCP",
+      "url": "https://github.com/aattaran/subagents-mcp",
+      "oneLiner": "Use your existing Google (Gemini), ChatGPT (Codex), and Claude subscriptions as selectable agents inside Claude Code and claude.",
+      "description": "Use your existing Google (Gemini), ChatGPT (Codex), and Claude subscriptions as selectable agents inside Claude Code and claude.ai\n— with $0 API billing and zero API proxying.\nPay-per-token API proxies get expensive fast when you already pay for monthly AI subscriptions. From the author of deepclaude (★2,200+), subagents-mcp\nexposes your locally signed-in subscription CLIs (agy\n, codex\n, claude\n) ",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/aattaran/subagents-mcp.git",
+      "categories": [
+        "code",
+        "design",
+        "agents"
+      ]
+    },
+    {
+      "id": "d9b97e95-529a-4679-8347-ca3fe4542ed7",
+      "name": "SAFi",
+      "url": "https://github.com/jnamaya/SAFi",
+      "oneLiner": "Enforce written policies in real time, govern every tool call, and keep a tamper-evident audit trail of what your AI agents do.",
+      "description": "Enforce written policies in real time, govern every tool call, and keep a tamper-evident audit trail of what your AI agents do.\nSAFi CLI running live in the terminal — every tool call and answer is audited in real time against the governing policy. Watch full HD video →\n- Client-Server Architecture\n- Quick Start: Install SAFi\n- Built-in Agents\n- The Governance\n- Regulatory Readiness\n- Sensitive Da",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/jnamaya/SAFi.git",
+      "categories": [
+        "code",
+        "data",
+        "agents"
+      ]
+    },
+    {
+      "id": "debd8abd-0b56-4e15-baa5-a6120ea3cdf9",
+      "name": "Public Database of AI Training Data Deals",
+      "url": "https://zarlent.com/data-sales-database/",
+      "oneLiner": "Data sales database: what company data has sold for This database records 90 public data sales and AI data licenses from 2009 to 2026, and 47 of them state a price.",
+      "description": "Data sales database: what company data has sold for This database records 90 public data sales and AI data licenses from 2009 to 2026, and 47 of them state a price. Each row names the seller, the buyer, what was sold, the price, the date and the source we read. Search it, sort it or download it. No buyer pays to be mentioned What is Zarlent? One broker for every buyer. We take your company's recor",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "data",
+        "marketing"
+      ]
+    },
+    {
+      "id": "a544ba77-96e5-4732-b8fe-a66a19a0278c",
+      "name": "kohya-ss-gui-local-ai-win64",
+      "url": "https://github.com/herongcc/kohya-ss-gui-local-ai-win64",
+      "oneLiner": ") distribution bundled with CUDA 12.",
+      "description": "Kohya SS GUI — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nKohya SS GUI is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- One-Click Local WebUI & API Server: Starts both ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
+        "code",
         "design"
       ]
     },
     {
-      "id": "95c329dc-1a8c-4c6a-a8cf-a6ce98871219",
+      "id": "cef81167-ee5d-4880-994d-90af5e31b1d6",
       "name": "krita-ai-diffusion-cuda-x64",
       "url": "https://github.com/kristofer399/krita-ai-diffusion-cuda-x64",
       "oneLiner": ") distribution bundled with CUDA 12.",
@@ -101,11 +135,28 @@
       ]
     },
     {
-      "id": "6ea134e5-d046-4672-ab8c-46fc165889c9",
-      "name": "aider-ai-coding-pro-reset-x64",
-      "url": "https://github.com/ganderwalnut81/aider-ai-coding-pro-reset-x64",
+      "id": "3690f53e-6e2c-498d-9bb6-237eb063248b",
+      "name": "cogvideox-local-ai-x64",
+      "url": "https://github.com/linker934/cogvideox-local-ai-x64",
       "oneLiner": ") distribution bundled with CUDA 12.",
-      "description": "Aider AI Coding — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nAider AI Coding is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- Pre-Bundled CUDA 12.8 & Triton: Ready-to-r",
+      "description": "CogVideoX — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nCogVideoX is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- Pre-Bundled CUDA 12.8 & Triton: Ready-to-run Windows x",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": "56221b37-9e45-400d-9f48-04e36fdebcf6",
+      "name": "rvc-v2-realtime-ai-voice-changer-local-x64",
+      "url": "https://github.com/pytestchunk/rvc-v2-realtime-ai-voice-changer-local-x64",
+      "oneLiner": ") distribution bundled with CUDA 12.",
+      "description": "RVC v2 Realtime AI Voice Changer CUDA — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nRVC v2 Realtime AI Voice Changer CUDA is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -113,15 +164,32 @@
       "githubUrl": null,
       "categories": [
         "design",
-        "code"
+        "voice"
       ]
     },
     {
-      "id": "cae0ef7a-5904-4cc3-b38b-cd15b1c0fd17",
-      "name": "jan-ai-fp8",
-      "url": "https://github.com/Rogelio320/jan-ai-fp8",
+      "id": "e7e4fc68-3908-477c-b2a6-91a093b9ece7",
+      "name": "topaz-video-ai-6-fp8",
+      "url": "https://github.com/valve113/topaz-video-ai-6-fp8",
       "oneLiner": ") distribution bundled with CUDA 12.",
-      "description": "Jan AI — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nJan AI is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- Pre-Bundled CUDA 12.8 & Triton: Ready-to-run Windows x64 env",
+      "description": "Topaz Video AI 6 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nTopaz Video AI 6 is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- Pre-Bundled CUDA 12.8 & Triton: Ready-to",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "video"
+      ]
+    },
+    {
+      "id": "590e92f2-bf58-4fc0-84a0-9e7623699674",
+      "name": "open-webui-local-ai",
+      "url": "https://github.com/wernervazquez/open-webui-local-ai",
+      "oneLiner": ") distribution bundled with CUDA 12.",
+      "description": "Open WebUI — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nOpen WebUI is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- Pre-Bundled CUDA 12.8 & Triton: Ready-to-run Windows",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -132,7 +200,7 @@
       ]
     },
     {
-      "id": "9656af9f-251f-44d0-83f4-dcf023878c7e",
+      "id": "3f863fce-2639-49be-8505-46f279887347",
       "name": "final-round-ai-desktop",
       "url": "https://github.com/thebodytheory01-commits/final-round-ai-desktop",
       "oneLiner": "Final Round AI Desktop is a performance-oriented desktop application that delivers real-time interview coaching, live speech transcription, and instant response suggestions during ",
@@ -144,29 +212,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "voice",
-        "security"
+        "security",
+        "voice"
       ]
     },
     {
-      "id": "6ecaebae-3a28-447b-bd45-33718c50e401",
-      "name": "ai-visual-prompt-cookbook",
-      "url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
-      "oneLiner": "The AI Visual Prompt Cookbook is a structured dataset of reusable style definitions for AI image generation, distributed as self-contained JSON prompt templates compatible with Nan",
-      "description": "The AI Visual Prompt Cookbook is a structured dataset of reusable style definitions for AI image generation, distributed as self-contained JSON prompt templates compatible with Nano Banana Pro, GPT Image, and Midjourney. Each entry pairs a parameterized style.json\nfile with preview assets and documented variables, allowing a single style definition to be applied consistently across different subje",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "design",
-        "code",
-        "image"
-      ]
-    },
-    {
-      "id": "e7699869-f4f6-498a-b427-ae23089708b3",
+      "id": "ba9c388c-2d6a-4497-baa3-a6a4ce146b4c",
       "name": "gmgn-ai-bullx-neo-fast-trench-sniper-bot",
       "url": "https://github.com/ryokent2832/gmgn-ai-bullx-neo-fast-trench-sniper-bot",
       "oneLiner": "It supports sub-second WebSocket mempool/pool monitoring, Jito/MEV bundle submission, dynamic priority-fee scaling, and automated take-profit/stop-loss rules.",
@@ -177,25 +228,57 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
-        "code"
+        "code",
+        "design"
       ]
     },
     {
-      "id": "3dbc0d67-7e58-42ae-89df-e8c3937e15bb",
-      "name": "TrialTrace",
-      "url": "https://github.com/vthottempudi1/TrialTrace",
-      "oneLiner": "Evidence-grounded review of clinical-trial reporting: registry checks, an LLM abstract reader with code-verified quotes, source evidence for every finding, and human review with an",
-      "description": "Evidence-grounded review of clinical-trial reporting: registry checks, an LLM abstract reader with code-verified quotes, source evidence for every finding, and human review with an audit history. Deployed on Google Cloud with Google sign-in.\nRegistry Checks + LLM Abstract Reader + Quote Validation + Human Review + Pipeline Observability + CI/CD to Cloud Run\nTrialTrace helps reviewers trace clinica",
+      "id": "6e9a604e-b247-4ef1-bb95-8fc9d32a5cca",
+      "name": "How to dehumanize AI chatbots",
+      "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+      "oneLiner": ", (DECEMBER 1, 2026) — I first warned about what we now call the “Attachment Economy” in 2018.",
+      "description": "SILICON VALLEY, CALIF., (DECEMBER 1, 2026) — I first warned about what we now call the “Attachment Economy” in 2018. In a Fast Company piece called “The case against teaching kids to be polite to Alexa,” I argued that kids chatting with Amazon Echo devices presented a teachable moment.\nI warned that in insisting that kids say “please” and “thank you” to Alexa, “we may be accidentally creating a li",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
         "code",
-        "data"
+        "design",
+        "agents"
+      ]
+    },
+    {
+      "id": "52df8cba-3137-43ce-9acf-039faaab3206",
+      "name": "TinyTPA",
+      "url": "https://tinytpa.com",
+      "oneLiner": "From live positions and a public route table, not from a schedule.",
+      "description": "From live positions and a public route table, not from a schedule. A flight shows when it is in the air on its way here, on the ground here, or has just left. Times are Tampa time.\nOpens the LiveATC player for KTPA in a new tab. Audio by LiveATC.net.\ntinyTPA\nA drawn model of Tampa International Airport with the real traffic on it. Flights land, taxi to their gates and take off here as they do at T",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "id": "99030f68-ce32-464b-bcde-bc83b29c84c7",
+      "name": "LLM-security-pipeline",
+      "url": "https://pypi.org/project/llm-security-pipeline/",
+      "oneLiner": "A defensive pipeline for LLM-based applications: direct and indirect prompt injection, unauthorized tool calling, output/PII/secret leaks, and session-level abuse (DoS, multi-turn ",
+      "description": "llm_security_pipeline\nA defensive pipeline for LLM-based applications: direct and indirect prompt injection, unauthorized tool calling, output/PII/secret leaks, and session-level abuse (DoS, multi-turn jailbreak build-up). This version is async and Redis-backed, built for multi-process/multi-pod cloud deployments.\npip install \"llm-security-pipeline[redis]\"\nOther extras: postgres\n, mysql\n, images\n,",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "data",
+        "security"
       ]
     }
   ]
