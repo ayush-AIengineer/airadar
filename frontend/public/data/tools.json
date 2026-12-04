@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T06:27:04.341720+00:00",
-  "count": 28,
+  "generatedAt": "2026-12-04T14:26:04.885671+00:00",
+  "count": 19,
   "tools": [
     {
-      "id": "48207da7-2ad9-426e-977c-239f83af1e85",
+      "id": "6079de07-c2c9-485e-8cca-8b8268ab0fd0",
       "name": "Upscayl",
       "url": "https://github.com/BarrierPupa58/Upscayl",
       "oneLiner": "Upscale images 4× with AI — free, offline, no watermarks.",
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "id": "02138fa5-8079-4621-acfb-42232465171f",
+      "id": "3ba631d9-a26f-4fbf-9352-e13932d6d6a0",
       "name": "ComfyUI",
       "url": "https://github.com/PrivateInverter/ComfyUI",
       "oneLiner": "The node-based engine for local AI generation.",
@@ -36,23 +36,7 @@
       ]
     },
     {
-      "id": "bab30dab-a2de-464e-92be-e1427283f316",
-      "name": "ultimate-vocal-remover-uvr5-local-ai",
-      "url": "https://github.com/sawmatrix/ultimate-vocal-remover-uvr5-local-ai",
-      "oneLiner": ") distribution bundled with CUDA 12.",
-      "description": "Ultimate Vocal Remover UVR5 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nUltimate Vocal Remover UVR5 is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- GGUF & FP8 Low-VRA",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "design",
-        "productivity"
-      ]
-    },
-    {
-      "id": "68bf072a-2f52-4cb3-945a-0531b7fc1b72",
+      "id": "c695089e-6528-49dc-b542-4d05507da461",
       "name": "coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide",
       "url": "https://github.com/bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide",
       "oneLiner": "As AI startups like Ace Waves raise fresh capital ($10M announced November 30, 2026) to scale across the US and UK, builders and growth teams expanding into Western markets need re",
@@ -69,7 +53,7 @@
       ]
     },
     {
-      "id": "82bcd380-d9d1-46f4-9f01-5a45ce612eed",
+      "id": "9fdf0cf0-9622-4816-9241-09ef7c0ba007",
       "name": "coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
       "url": "https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
       "oneLiner": "coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
@@ -85,26 +69,28 @@
       ]
     },
     {
-      "id": "5ed1d35a-7549-4986-91c5-06e3f6802d20",
-      "name": "coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
-      "url": "https://github.com/EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
-      "oneLiner": "coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
-      "description": "如果你从来没买过 USDT、也没开过美区虚拟卡，但又急着订阅 ChatGPT、Claude 或美区 App Store / Google Play 应用——这篇纯小白零门槛通关手册带你 5 分钟一次走通全部步骤。\n很多刚接触海外 AI 工具、编程助手或者美区手机应用的朋友，一看到 USDT、TRC20、虚拟信用卡（VCC）、AVS 账单地址 这些词就觉得头大，生怕操作复杂或者转错钱。\n其实整套流程拆开来看就像“用支付宝给游戏充点卡”一样简单。今天用最通俗的大白话，把从零开始注册 CoreGold、买 USDT 充值、开出第一张美国发行卡 BIN 的虚拟卡，再到绑进手机的 Apple Pay / Google Pay 全过程一步步讲明白。\n你可以把 USDT 理解成数字世界里的“1:1 锚定美元电子代币”。如果你手里没有 USDT，只要下载并注册 OKX（欧易） 或 币安（Binance），",
-      "pricing": "paid",
+      "id": "0b9cada0-e8bf-4275-b576-2adb1e339a51",
+      "name": "Wee made weemuu",
+      "url": "https://github.com/tmlunde/weemuu",
+      "oneLiner": "A software team of your own.",
+      "description": "weemuu-wide.mp4\nA software team of your own.\nweemuu gives you a few AI colleagues on your own server. Each one has a face, a role and a way of thinking: a Tech Lead, a Designer, a Tester, Ops and more. You talk to them from your desktop or phone; they plan, build and check the work, and nothing ships without your yes. They run Claude Code on your own plan, and your keys never reach a weemuu: the s",
+      "pricing": "open_source",
       "country": null,
       "quality": 25,
-      "isOpenSource": false,
+      "isOpenSource": true,
       "githubUrl": null,
       "categories": [
-        "code"
+        "code",
+        "design",
+        "data"
       ]
     },
     {
-      "id": "67f94324-8391-4843-b77c-b6d9a96dd3f0",
-      "name": "coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
-      "url": "https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
-      "oneLiner": "On November 26, 2026, Google mandated that AI agents connecting to Google Workspace use official MCP servers or the Workspace CLI while introducing usage dashboards and upcoming Sc",
-      "description": "On November 26, 2026, Google mandated that AI agents connecting to Google Workspace use official MCP servers or the Workspace CLI while introducing usage dashboards and upcoming Scaled tier billing—here is how developers configure clean, capped payment rails for Google Cloud and agent workflows.\nGoogle Mandates MCP or CLI Access for Workspace AI Agents—How to Keep Cloud & Agent Billing Controlled\n",
+      "id": "cecb73fd-5227-4c8e-a20c-5da456fabc96",
+      "name": "Everglow",
+      "url": "https://apps.apple.com/us/app/everglow-ai-journal-diary/id6775044981",
+      "oneLiner": "Free · In‑App Purchases · Designed for iPad.",
+      "description": "Everglow: AI Journal & Diary\nPrivate, Voice, Chat & Memory\nFree · In‑App Purchases · Designed for iPad. Not verified for macOS.\nA private AI journal that remembers the people and moments in your life. Write or speak, then ask your journal anything. New: sync between your devices.\nEverglow is a private AI journal for life in motion. Write about changing friendships, a new job, or the everyday momen",
       "pricing": "paid",
       "country": null,
       "quality": 25,
@@ -113,50 +99,16 @@
       "categories": [
         "code",
         "design",
-        "agents"
+        "writing"
       ]
     },
     {
-      "id": "ff7ce071-b274-4161-b03e-667d6feaf243",
-      "name": "NexusTools",
-      "url": "https://nexustools.tech/",
-      "oneLiner": "Open 250MB logs in 12ms with Photonix and write rich WYSIWYG Markdown with NexusNote.",
-      "description": "Free AI Markdown & Large File Text Editors for Windows\nOpen 250MB logs in 12ms with Photonix and write rich WYSIWYG Markdown with NexusNote. Built-in DeepSeek AI with 100 free AI credits daily, zero setup, and native local privacy.\nPhotonix\nLightning-fast AI-native text editor\nPhotonix is a lightning-fast, lightweight AI-native text workstation for knowledge creators: open and write instantly with",
+      "id": "05c6dc92-db11-465b-8ca5-ab1acebbbd72",
+      "name": "PlugVet",
+      "url": "https://plugvet.com/",
+      "oneLiner": "Check the grade before you install a skill or plugin.",
+      "description": "Vet it before you plug it in\nCheck the grade before you install a skill or plugin.\nSearch existing grades for AI agent skills, plugins and MCP servers. See the automated checks, the source commit and the date behind each result.\nLatest: Fake 'improved' coding agent skills\n17,458 saved entries, 16,376 with a grade. Check dates 16/10/2026 to 04/12/2026, not a later verification. Ecosystem chips are ",
       "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "image",
-        "security"
-      ]
-    },
-    {
-      "id": "4f51d8aa-230a-4afc-b6cc-a88dc52584fb",
-      "name": "Arclab",
-      "url": "https://arclab.app",
-      "oneLiner": "Practice The AI-Assisted Coding Interview.",
-      "description": "Practice The AI-Assisted Coding Interview.\nCoding interviews are moving to AI-assisted rounds: you get a real codebase and an AI assistant, and the interviewer watches how you use it. Practice that here. Real tickets, an assistant in the editor, hidden tests, and a scorecard for how you work, not only whether it passed.\nA Real Codebase, An AI Assistant, A Scorecard.\nSessions: ten interviews, easy ",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "55743dbc-a5c4-4cc5-8370-6463655502e6",
-      "name": "HeyAtom turning coding agent into a voice AI Assistant",
-      "url": "https://heyatom.ai/",
-      "oneLiner": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
-      "description": "Where to?\nRound tripOne wayMulti-city\nSearch flights\nSFO → AUS · Thu, Nov 12 · 1 adult\nWed 11$251Thu 12$219Fri 13$268Sat 14$244\nDeparting flightsSort: Recommended\n6:00 AM – 1:55 PM5h 55m · 1 stop, DEN · KA 210, 1188\nfrom$231\n8:05 AM – 1:30 PM3h 25m · Nonstop · KA 1412\nfrom$259\n1:40 PM – 7:05 PM3h 25m · Nonstop · KA 1418\nfrom$287\n5:15 PM – 12:40 AM5h 25m · 1 stop, PHX · KA 644, 902\nfrom$219\nKA 1412",
-      "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
@@ -164,79 +116,45 @@
       "categories": [
         "code",
         "agents",
-        "voice"
-      ]
-    },
-    {
-      "id": "44413a0c-24fd-47e3-8f72-45376b6f696e",
-      "name": "Akshauhini",
-      "url": "https://github.com/abhineet-pandey/Akshauhini",
-      "oneLiner": "Akshauhini is a live visual monitoring tool for multi-agent applications.",
-      "description": "Akshauhini is a live visual monitoring tool for multi-agent applications. It renders your agents as characters in an animated office, where each movement reflects a real telemetry event: agents walk to tool stations, carry tasks, wait on dependencies, hand off work and react to errors.\nBehind the animation, Insights answers the questions you actually debug with: why an agent is stuck, which agent ",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "data",
-        "agents"
-      ]
-    },
-    {
-      "id": "afc39cab-8cc4-48a4-9868-d66dddb776e2",
-      "name": "NERFBench",
-      "url": "https://github.com/nanogenomic/NERFBench",
-      "oneLiner": "Audit your own Claude Code, OpenAI Codex, Google Gemini / Antigravity, Grok Build, and local open-weights (Pi & Hermes) transcripts and Git repositories for silent model downgrades",
-      "description": "Audit your own Claude Code, OpenAI Codex, Google Gemini / Antigravity, Grok Build, and local open-weights (Pi & Hermes) transcripts and Git repositories for silent model downgrades, weakened tests, stubbed or unwired code, zeroed tensors, fake completion claims, and wasted compute.\nNERFAudit is a runner-first, strictly symmetric forensic auditing toolkit paired with our 12-month, 6-harness / 7-eng",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/nanogenomic/NERFAudit.git",
-      "categories": [
-        "code",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "c194c265-c514-4b4e-a7a3-b417ebf52fbf",
-      "name": "AgentKit",
-      "url": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
-      "oneLiner": "Build, test, secure and manage AI applications from your terminal.",
-      "description": "Build, test, secure and manage AI applications from your terminal. AgentKit is a standalone CLI and JavaScript SDK for connecting models to tools, controlling what agents can do, evaluating their behaviour and managing projects as they change.\nVersion 1.0.0 · Releases · npm package · Documentation\n- Node.js 22 or 24 and npm.\n- A compatible model endpoint for live inference. The offline demonstrati",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/Zivora-Logic-Ventures/agentkit-cli.git",
-      "categories": [
-        "code",
-        "data",
-        "agents"
-      ]
-    },
-    {
-      "id": "b1e11670-8a78-4013-8511-5590f05b4ba8",
-      "name": "Mference",
-      "url": "https://github.com/NeelM0906/Mference",
-      "oneLiner": "Truly private AI, on your Mac.",
-      "description": "Truly private AI, on your Mac.\nRun several models and pick the right one for the job. Chat with your files,\nfind files by what is in them, scan images, search the web when you want to,\nand keep your calendar and to-dos in step with your Mac. Nothing leaves it\nunless you ask.\n- Runs several models, all on your Mac. Quick ones for everyday replies, Deep ones for harder work, and large mixture-of-exp",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/NeelM0906/Mference.git",
-      "categories": [
-        "code",
-        "image",
         "security"
       ]
     },
     {
-      "id": "925ac745-7980-4df2-9ba8-539ad0c3f3ed",
+      "id": "27d5b717-5324-4c01-b3ff-d92b807c5132",
+      "name": "Padar.ai",
+      "url": "https://www.padar.ai/",
+      "oneLiner": "Accelerate your development by cutting out all the bottlenecks of building with agents.",
+      "description": "Accelerate your development by cutting out all the bottlenecks of building with agents.\nFree setupfor small teams →The weekly digest reports zero completed todos for everyone. Find out why and fix it.\nFound it. completeTodo\nruns a DELETE. The digest job counts rows where completed_at\nfalls inside the week, and that column does not exist — so the count is zero by construction, for every account, ev",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "data"
+      ]
+    },
+    {
+      "id": "a3b794d8-bf96-4805-a7ba-018d75b7af2b",
+      "name": "gemlatch",
+      "url": "https://github.com/DicSeek/gemlatch",
+      "oneLiner": "host tokens waiting — or use Gemini Web directly as your local Coding Agent via official MCP Developer Mode.",
+      "description": "简体中文 | English\nLet Claude Code, Cursor, or Antigravity delegate heavy repo work to Gemini Web while spending 0\nhost tokens waiting — or use Gemini Web directly as your local Coding Agent via official MCP Developer Mode.\nGemLatch relies on Google's official Custom MCP Apps / Gemini Apps Developer Mode (gemini.google.com/devmode). Per Google's requirements, all four are mandatory or the Developer Mo",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "design"
+      ]
+    },
+    {
+      "id": "113b0c30-638e-46da-b95b-d2b723fe66fa",
       "name": "coregold-usdt-vcc-fresh-starter-clear-guide",
       "url": "https://github.com/manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide",
       "oneLiner": "coregold-usdt-vcc-fresh-starter-clear-guide",
@@ -252,7 +170,7 @@
       ]
     },
     {
-      "id": "36d140e2-78c7-4054-bf02-d1433b4dbb7b",
+      "id": "d3f3a6ec-2f1a-4962-a0e2-6735372f6def",
       "name": "coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide",
       "url": "https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide",
       "oneLiner": "coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide",
@@ -268,7 +186,7 @@
       ]
     },
     {
-      "id": "a7d78a6d-c67c-44a9-8c10-5c76193834af",
+      "id": "5096c576-affb-4cef-a893-8ccb622d6478",
       "name": "coregold-usdt-vcc-ai-content-quality-creator-tools-guide",
       "url": "https://github.com/masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide",
       "oneLiner": "coregold-usdt-vcc-ai-content-quality-creator-tools-guide",
@@ -285,7 +203,7 @@
       ]
     },
     {
-      "id": "aa3f497e-43c8-4027-bfe9-ab1127bff67d",
+      "id": "e47e65cd-79a6-447e-a8ef-5e72b0913891",
       "name": "coregold-usdt-vcc-compute-supply-chain-tools-setup-guide",
       "url": "https://github.com/sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide",
       "oneLiner": "coregold-usdt-vcc-compute-supply-chain-tools-setup-guide",
@@ -301,54 +219,7 @@
       ]
     },
     {
-      "id": "c9347164-8d75-4e5a-85f1-16d432f67175",
-      "name": "triposr-3d-local-ai",
-      "url": "https://github.com/adrianw72/triposr-3d-local-ai",
-      "oneLiner": ") distribution bundled with CUDA 12.",
-      "description": "TripoSR 3D — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nTripoSR 3D is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- One-Click Local WebUI & API Server: Starts both the ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "image",
-        "design"
-      ]
-    },
-    {
-      "id": "9f9bcca4-f7f4-424c-99de-e588208cc453",
-      "name": "uvr5-local-ai",
-      "url": "https://github.com/screedelta61/uvr5-local-ai",
-      "oneLiner": ") distribution bundled with CUDA 12.",
-      "description": "UVR5 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio\nUVR5 is a pre-configured, self-contained Windows 10/11 (x86_64\n) distribution bundled with CUDA 12.8, Triton, FlashAttention-2, and GGUF/FP8 quantization runtimes. It launches directly without global Python environment conflicts or manual C++ wheel compilation.\n- Portable Model & LoRA Directory: Keeps checkpoints, LoRAs, and w",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "design"
-      ]
-    },
-    {
-      "id": "f39c8b62-cf32-46f7-8aa4-9fae7e920ed4",
-      "name": "ai-limit-pc-trainer",
-      "url": "https://github.com/bracketclojure8141/ai-limit-pc-trainer",
-      "oneLiner": "AI Limit is a standalone 64-bit Windows trainer and runtime memory utility supporting current Steam, Epic Games, and Xbox Game Pass builds.",
-      "description": "AI Limit — Standalone 64-Bit Windows Trainer, Hotkey Overlay & Save Editor\nAI Limit is a standalone 64-bit Windows trainer and runtime memory utility supporting current Steam, Epic Games, and Xbox Game Pass builds. It uses dynamic AOB signature scanning so hotkeys and sliders keep working across minor game patches.\n- Dynamic AOB Signature Scanner: Automatically resolves memory offsets for AI Limit",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "2e3dd3ef-aa12-4d2e-b374-b2d138ed8c05",
+      "id": "6db15d49-3f66-4e52-825e-aec7f3465110",
       "name": "cosprite",
       "url": "https://github.com/gracelungu/cosprite",
       "oneLiner": "Cooperative sprite making with AI.",
@@ -365,7 +236,7 @@
       ]
     },
     {
-      "id": "085d4507-ac93-4880-afec-ef9a29d95d37",
+      "id": "c23a0c65-1db1-4338-b9e2-61d2d768c70f",
       "name": "coregold-usdt-vcc-agentic-economy-borderless-rails-guide",
       "url": "https://github.com/petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide",
       "oneLiner": "With AI Journey 2026 (Nov 26–28) spotlighting the transition toward the Agentic Economy alongside SpaceX's orbital AI data center approval, independent builders worldwide rely on b",
@@ -377,12 +248,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "agents"
+        "agents",
+        "design"
       ]
     },
     {
-      "id": "9e33cfb7-c3f9-44ba-840e-7debf0ed3d6a",
+      "id": "f10e21e8-fb15-4bd9-8176-16a7fa58e1b1",
       "name": "coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide",
       "url": "https://github.com/bensafifatima57-svg/coregold-usdt-vcc-amazon-meta-ai-shopping-cross-border-guide",
       "oneLiner": "With Amazon and Meta discussing AI shopping agent access on November 26, 2026 alongside new live-shopping AI search benchmarks, cross-border sellers and buyers need reliable US BIN",
@@ -399,7 +270,7 @@
       ]
     },
     {
-      "id": "2b4ac508-c8b7-4ac6-9abc-1b2ef490b620",
+      "id": "dd39d16d-73ad-47eb-9473-97476f865580",
       "name": "coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide",
       "url": "https://github.com/kamdavad2152-bit/coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide",
       "oneLiner": "coregold-usdt-vcc-ai-shopping-amazon-meta-cross-border-guide",
@@ -415,28 +286,28 @@
       ]
     },
     {
-      "id": "3073c7ed-9a62-416e-a02e-b250fec20473",
-      "name": "coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide",
-      "url": "https://github.com/blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide",
-      "oneLiner": "Independent e-commerce sellers running Shopify stores juggle monthly platform fees, themes, email marketing apps, and sample orders—here is how CoreGold keeps per-store software ac",
-      "description": "Independent e-commerce sellers running Shopify stores juggle monthly platform fees, themes, email marketing apps, and sample orders—here is how CoreGold keeps per-store software accounting clean and stops zombie plugin renewals.\nShopify & Independent E-Commerce Sellers: Clean Store-by-Store App & Plugin Billing\nAs AI storefront builders, product-page generators, and automated support apps accelera",
+      "id": "a794c4ba-d2ab-479f-ba86-0c9a729992c5",
+      "name": "Oh-My-CPA",
+      "url": "https://github.com/WizisCool/oh-my-cpa",
+      "oneLiner": "with desktop and mobile layouts.",
+      "description": "Management · Routing · Observability · Agent & MCP\nLive Demo · Documentation · API Reference · Quick Start · Features · 简体中文\nOh My CPA (OMC) is a self-hosted web console and observability layer for\nCLIProxyAPI v8+, built on shadcn/ui\nwith desktop and mobile layouts. OMC centralizes API connections, OAuth accounts, visual\nrouting, a plugin ecosystem, live request records, OpenRouter-backed pricing ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/WizisCool/oh-my-cpa",
       "categories": [
         "code",
-        "design",
-        "marketing"
+        "data",
+        "security"
       ]
     },
     {
-      "id": "a9fc14a7-4fe8-4019-bea9-35eeabac9a44",
-      "name": "Sanders Declares a National Emergency on AI",
-      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
-      "oneLiner": ") today delivered remarks on the floor of the U.",
-      "description": "Demands a Pause on Advanced AI and a Ban on Superintelligence\nWASHINGTON, Dec. 2 – Sen. Bernie Sanders (I-Vt.) today delivered remarks on the floor of the U.S. Senate on the growing number of leading experts warning that AI could escape human control and the urgent need for Congress to pass legislation that pauses advanced AI and bans superintelligence. You can watch the Senator’s remarks here and",
+      "id": "9b6ea657-52cc-4e51-b6d8-6c3040a1e96d",
+      "name": "Six Sides",
+      "url": "https://cl3m.github.io/six-sides/",
+      "oneLiner": "The world's basalt columns, pinned, photographed and sourced, so you can go and stand among them.",
+      "description": "The world's basalt columns, pinned, photographed and sourced, so you can go and stand among them.\nA thick flow fills a valley and stops. Still, deep and slow to cool: the perfect setup.\nAlready solid but still glowing, it contracts as it cools. Cracks open from the top and bottom and creep inward.\nCracks that meet at 120° release the most strain for the least effort. Like a honeycomb, six sides is",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -444,25 +315,7 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "research"
-      ]
-    },
-    {
-      "id": "06574ef4-82b8-4141-8a7a-b986ce59f4c7",
-      "name": "Post Quantum WireGuard",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "oneLiner": "charting a path forward.",
-      "description": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth\nJason A. Donenfeld\njason at zx2c4.com\nWed Dec 2 21:05:49 UTC 2026\nHey folks,\nIf you've been following the Internet lately, I'm sure you've noticed\nthe recent chatter [1] about mathematical advances via AI that might\nimpact cryptographic security. I wanted to email you all to let you\nknow that the WireGuard Project is aware ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "security",
-        "design"
+        "image"
       ]
     }
   ]
