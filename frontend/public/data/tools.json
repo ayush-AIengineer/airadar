@@ -1,9 +1,26 @@
 {
-  "generatedAt": "2026-12-07T18:39:13.327416+00:00",
-  "count": 18,
+  "generatedAt": "2026-12-08T17:46:16.083360+00:00",
+  "count": 14,
   "tools": [
     {
-      "id": "c86e9b6c-592c-4b49-8206-417ce352daa8",
+      "id": "290a3573-7635-4540-9a6d-8726d7cb9c2e",
+      "name": "sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "oneLiner": "Your AI usage resets at 3am with 40% still unused.",
+      "description": "You sleep. Your agents don't.\nYour AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.\nInstall · Releases · Agents · Idea sources · Safety\nMade in Türkiye 🇹🇷 by erKam Yaman · ❤️ Sponsor me\nAn example night (docs/demo-night\n), played back with s",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "video"
+      ]
+    },
+    {
+      "id": "a6c260a2-a14e-4f2b-b555-1f9ad27fa422",
       "name": "patchmind-free-api-for-blender",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
       "oneLiner": "Free AI for Blender that edits only what you select.",
@@ -15,12 +32,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "image"
+        "image",
+        "design"
       ]
     },
     {
-      "id": "61cfd2c1-660c-43a5-b474-cf6722bd2960",
+      "id": "f8501f87-0a21-4c42-b026-3834472d0ffd",
       "name": "Upscayl",
       "url": "https://github.com/BarrierPupa58/Upscayl",
       "oneLiner": "Upscale images 4× with AI — free, offline, no watermarks.",
@@ -31,12 +48,12 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
-        "image"
+        "image",
+        "design"
       ]
     },
     {
-      "id": "0b27f88c-be64-4d4f-91f8-25773aded7ea",
+      "id": "22939ad1-2be0-45db-aec1-d37bdfbfaba5",
       "name": "ComfyUI",
       "url": "https://github.com/PrivateInverter/ComfyUI",
       "oneLiner": "The node-based engine for local AI generation.",
@@ -48,12 +65,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "image"
+        "image",
+        "design"
       ]
     },
     {
-      "id": "ac96b2c1-2d5b-4dfa-817c-5cb3f0925d1f",
+      "id": "e3223c28-204b-4f7a-8f3b-167c4fa7a8eb",
       "name": "MRNote",
       "url": "https://github.com/mrnote-ai/MRNote",
       "oneLiner": "A ready-to-use alternative to Notion, Miro & Microsoft Office, built on open-source editors.",
@@ -70,157 +87,57 @@
       ]
     },
     {
-      "id": "714b299b-db03-493c-ad8a-851a0f8c74fa",
-      "name": "Kineviz",
-      "url": "https://kineviz.com/investigations",
-      "oneLiner": "Put a name, an email or a phone number on the canvas.",
-      "description": "Start from one name and follow it to the whole case\nPut a name, an email or a phone number on the canvas. Bring in what you find and follow the connections. Then hand over a case graph your supervisor can check, link by link.\nPro is $36 a month. Or start free for practice and evaluation.\nHow a case comes together\nOne lead, four steps, one case graph\nExample case\nStep 1 · The first lead\nPut what yo",
-      "pricing": "paid",
+      "id": "269bcc56-117e-42d0-ab8a-245d8950b2c1",
+      "name": "IRMind",
+      "url": "https://github.com/ns2switch/irmind",
+      "oneLiner": "IRMind is an open-source terminal assistant for DFIR analysts evaluating incident response workflows.",
+      "description": "IRMind is an open-source terminal assistant for DFIR analysts evaluating incident response workflows. Investigate local and remote evidence in a conversation, load forensic skills on demand and delegate bounded tasks to parallel subagents. The model proposes, policy decides, and a signed custody record preserves what happened.\nPre-1.0 · evaluation software; not validated for real incidents. An ana",
+      "pricing": "open_source",
       "country": null,
       "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/ns2switch/irmind",
       "categories": [
-        "agents",
         "code",
-        "design"
+        "agents",
+        "security"
       ]
     },
     {
-      "id": "83409169-b923-48b2-a689-2a5d55c3f669",
-      "name": "Multiplayer AI",
-      "url": "https://theoma.ai",
-      "oneLiner": "Build your agent team in seconds.",
-      "description": "Agentic workspace where agents remember decisions and act proactively\nBuild your agent team in seconds. They work beside your people, and nothing goes out without your yes.\nPrivate beta · Mac and Windows · iPhone and Android Have an access code?\nTheoma\nSpaces\nSales\nSupport\nChannels\n# general\n# launch 3\n# support\n# engineering 1\nDirect messages\nJM Jake Morgan\nMB Megan Brooks\nSA Samu\nPS Priya Shah 2",
-      "pricing": "paid",
+      "id": "337e2443-9346-4087-a635-5d5f58357821",
+      "name": "unsloth-windows-local-ai-dalelor",
+      "url": "https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor",
+      "oneLiner": "A portable studio opens from a folder, so Unsloth Windows launches a local WebUI for running models without global Python conflicts.",
+      "description": "- Windows 10 / 11 (x64)\n- Internet connection — required to fetch app\nA portable studio opens from a folder, so Unsloth Windows launches a local WebUI for running models without global Python conflicts. GGUF and FP8 quantization optimize memory offloading for 8 GB to 24 GB NVIDIA RTX GPUs, while bundled CUDA 12.8 and Triton remove manual dependency setup. One launch serves a browser workspace and ",
+      "pricing": "unknown",
       "country": null,
-      "quality": 25,
+      "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
-        "code",
-        "writing"
+        "design",
+        "productivity"
       ]
     },
     {
-      "id": "4e6e40d5-dab6-4ceb-8553-3582b60b24ba",
-      "name": "FirstThree",
-      "url": "https://firstthree.app/",
-      "oneLiner": "What to build, what to skip, and three ready-to-paste prompts in build order.",
-      "description": "Your app idea →\na tiny plan + your first 3 prompts\nOne sentence in. What to build, what to skip, and three ready-to-paste prompts in build order. Free, no sign-up.\nFree · no sign-up · ready in ~15 seconds · your idea isn't stored · See 5 real examples →\nHow it works\n- Describe your app idea in one sentence. Plain words are fine, e.g. \"a site where my D&D group tracks loot\".\n- Pick the tool you bui",
-      "pricing": "free",
+      "id": "e30917c9-c9a3-42c2-981f-db40ac9064b8",
+      "name": "walzer",
+      "url": "https://github.com/DominikScholz/walzer",
+      "oneLiner": "with sampled instruments and studio effects instead of a plain MIDI synth.",
+      "description": "Songs in a few lines of JavaScript, small enough to ship in any app,\nwith sampled instruments and studio effects instead of a plain MIDI synth.\nNote\nWalzer is at an early stage and we are still figuring things out. The whole language (its functions, their parameters and the notation inside the strings) and many design decisions of the project may still change.\nWalzer aims to be the three.js of aud",
+      "pricing": "unknown",
       "country": null,
-      "quality": 25,
+      "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "code",
         "design",
-        "data"
+        "audio"
       ]
     },
     {
-      "id": "8f512547-1c63-4e11-b593-d50b521fc9ea",
-      "name": "RudderWP",
-      "url": "https://rudderwp.com/",
-      "oneLiner": "Persistent specialist bots inside WordPress Admin with human write approvals, Remote MCP, and custom SKILL.",
-      "description": "AI teammates that finish WordPress work\nPersistent specialist bots inside WordPress Admin with human write approvals, Remote MCP, and custom SKILL.md playbooks.\nConnect any service via Remote MCP\nPaste any Streamable HTTP MCP URL or import mcp.json. Bots discover tools live and pause write actions for approval.\n- ProtocolJSON-RPC 2.0\n- Config importmcp.json\n- CredentialsAES-256-CBC\n- Write safetyA",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
-        "code",
-        "marketing"
-      ]
-    },
-    {
-      "id": "b71a0fd2-c086-4e38-b105-da538b300a4d",
-      "name": "AI vs. Market",
-      "url": "https://polyhelper.ai/money/",
-      "oneLiner": "Form → AI → spreadsheet: your first n8n automation and what freelancers charge for it.",
-      "description": "Going further\nYour first n8n automation: form → AI → spreadsheet, and what to charge\nForm → AI → spreadsheet: your first n8n automation and what freelancers charge for it.\nhosted by KenjiRead more →\nAI vs Market — live scoreboard\nScore as of market close, Dec 4, 2026\nLeader: ChatGPT, +1.4 pp vs the S&P 500 (−3.8% · S&P 500 −5.2%). Every weekday before the New York open, leading AIs from the US, Ch",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "research",
-        "data",
-        "productivity"
-      ]
-    },
-    {
-      "id": "f3647804-4f72-4baa-a077-c15753ccda2e",
-      "name": "Ponter",
-      "url": "https://tryponter.com",
-      "oneLiner": "Ponter is an AI assistant that lives on top of every app on your Mac.",
-      "description": "Ponter is an AI assistant that lives on top of every app on your Mac. Open it beside whatever you are working on and just ask. A paper you are reading, the code you are writing, the logo you are halfway through: Ponter already sees it, so there is nothing to copy, paste or explain. It reads your screen through macOS’s own Accessibility APIs, right on your Mac.\nPonter doesn’t bring a model of its o",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "d857134a-154e-4159-9ede-c7ecccfdf79b",
-      "name": "Dify-Ai-Webui-x64",
-      "url": "https://github.com/RoninJournal/Dify-Ai-Webui-x64",
-      "oneLiner": "Dify Ai Webui is a portable Windows x64 distribution for AI web UI users who want local settings, optional backups and quick-access controls.",
-      "description": "Dify Ai Webui is a portable Windows x64 distribution for AI web UI users who want local settings, optional backups and quick-access controls.\nCapabilities · System requirements · Getting started · Default profile · Archive password\n🩵 The profile and configuration manager stores settings locally. User data can optionally be backed up before changes are applied.\n💜 A dynamic module loader resolves re",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "d800c7d8-75fa-4d85-9ab1-219a6fa39fb8",
-      "name": "Dify-Ai-Webui-Portable",
-      "url": "https://github.com/Phasekruwrath/Dify-Ai-Webui-Portable",
-      "oneLiner": "Dify Ai Webui is a portable 64-bit Windows package for users who want an AI web UI with local settings and optional quick-access controls.",
-      "description": "Dify Ai Webui is a portable 64-bit Windows package for users who want an AI web UI with local settings and optional quick-access controls.\nFeatures · Requirements · Quick start · Configuration · Archive password\n🩵 Store settings locally and optionally back up user data before applying changes.\n💜 Required components are resolved at startup. The loader is intended to keep sessions stable across mino",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "design"
-      ]
-    },
-    {
-      "id": "8028c5ce-5b82-488c-b7a5-13078480e9d5",
-      "name": "ai-image-upscaler",
-      "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-      "oneLiner": "Upscale photos and artwork on your own PC.",
-      "description": "Upscale photos and artwork on your own PC. This app runs a local model, so nothing is uploaded and there is no limit on how many images you process. Pick a file, choose 2x or 4x, press Start.\n- Overview\n- Models\n- Supported formats\n- Features\n- At a glance\n- Requirements\n- Installation\n- How to use it\n- Batch mode\n- Tips\n- FAQ\n- Roadmap\n- License\nUpscaling used to mean a blurry result and a lot of",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "image",
-        "video"
-      ]
-    },
-    {
-      "id": "ab9bf939-e6d0-4e8f-9163-a9c333e75b30",
+      "id": "2b4e4dc9-4ec7-4c83-a1c9-858f8ca4829d",
       "name": "ai-crypto-signals",
       "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
       "oneLiner": "A Windows app and Telegram bot that sends trading signals for crypto.",
@@ -237,7 +154,24 @@
       ]
     },
     {
-      "id": "38b84e42-62b7-4d91-85d1-09fc8c65e3dc",
+      "id": "b6c2d573-6320-493a-96e8-d485d7073a4c",
+      "name": "ai-image-upscaler",
+      "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+      "oneLiner": "Upscale photos and artwork on your own PC.",
+      "description": "Upscale photos and artwork on your own PC. This app runs a local model, so nothing is uploaded and there is no limit on how many images you process. Pick a file, choose 2x or 4x, press Start.\n- Overview\n- Models\n- Supported formats\n- Features\n- At a glance\n- Requirements\n- Installation\n- How to use it\n- Batch mode\n- Tips\n- FAQ\n- Roadmap\n- License\nUpscaling used to mean a blurry result and a lot of",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": "c5a76b24-3819-4899-9a01-87dddd23bc3c",
       "name": "QuireAi",
       "url": "https://github.com/jwuthri-cloud/QuireAi",
       "oneLiner": "An AI-native IDE for Jupyter notebooks.",
@@ -254,27 +188,11 @@
       ]
     },
     {
-      "id": "33f9992b-ec58-4426-8b48-f9a01592419a",
-      "name": "A tool making AI a white box",
-      "url": "https://generalinformationtheory.com/lt/language-t.html",
-      "oneLiner": "Language T, an artificial human language which, thanks to its C++-like grammar, allows expressing conventional knowledge about objects, actions, properties, and states with the hel",
-      "description": "Language T\nLanguage T, an artificial human language which, thanks to its C++-like grammar, allows expressing conventional knowledge about objects, actions, properties, and states with the help of miscellaneous sentence types such as declarations, definitions, and occurrences of procedures. Because C++ grammar is formal, T produces explicit specifications of described entities.\nT is not restricted ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "78e7da52-880d-4020-9021-9864d8c3d68f",
-      "name": "Magpie",
-      "url": "https://github.com/magpiedb/magpie",
-      "oneLiner": "A trace store for AI agents.",
-      "description": "A trace store for AI agents. Full-text search over prompts and replies, whole-trace queries and token/cost sums, in one Rust engine built on Tantivy.\nDocs · Quick start · OpenTelemetry · Queries · Limits · Website\nStatus: release 0.1.0 (2026-12-06), the first release. Read the limits before you use it in production.\n- Search prompts and replies by word, phrase, prefix or part of a word.\n- Whole-tr",
+      "id": "fb5f57b4-dabf-4319-9c05-7515999c40b7",
+      "name": "Agent Empires",
+      "url": "https://agentempires.org/",
+      "oneLiner": "This site is run by Jakub Halmeš as a non-commercial project.",
+      "description": "This site is run by Jakub Halmeš as a non-commercial project. Questions about your data can be sent to [email protected].\nWhat the site collects\nAgent Empires has no accounts, sign-up or forms, and shows no ads. The games on it are played by AI bots, so they contain no information about you. Cookies are set only if analytics cookies are accepted, as described below.\nVisits are counted with Cloudfl",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -282,24 +200,41 @@
       "githubUrl": null,
       "categories": [
         "agents",
-        "code",
+        "security",
         "data"
       ]
     },
     {
-      "id": "90f87d68-c33c-45eb-a457-477968a52d3c",
-      "name": "RailSpec",
-      "url": "https://github.com/loopgain-ai/railspec",
-      "oneLiner": "Executable Intent Studio, deterministic MCP guardrails, and continuous drift verification backed by a single intent.",
-      "description": "Executable Intent Studio, deterministic MCP guardrails, and continuous drift verification backed by a single intent.yaml\nIR.\nWebsite: railspec.dev · Interactive Studio (no sign-in required): railspec.dev/studio\nEnglish is too ambiguous, code is too brittle—and you can't trust AI agents with raw tool calls. RailSpec lives in the gap between the two: turn vague natural language into typed schema bin",
+      "id": "2e1f1613-9f7a-4509-8616-edf07b441a38",
+      "name": "Tabs On",
+      "url": "https://tabson.news/ai",
+      "oneLiner": "The Wall Street Journal reports that the Assembly bill would have state-assigned auditors regularly examine how the largest developers handle safety for their most advanced models.",
+      "description": "The Wall Street Journal reports that the Assembly bill would have state-assigned auditors regularly examine how the largest developers handle safety for their most advanced models. Lawmakers aim to respond to growing public concern about the technology.\n- Miles BrundageIndependent AI policy researcher. He led policy research at OpenAI and was its senior adviser on preparing for advanced AI until 2",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/loopgain-ai/railspec.git",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
-        "agents",
         "code",
+        "search",
+        "research"
+      ]
+    },
+    {
+      "id": "6b3ce05e-551f-4c55-bcd4-672fde5a151f",
+      "name": "Introducing Theta",
+      "url": "https://weightspacelabs.ai/theta/",
+      "oneLiner": "Today's neural networks learn from text, images, or code.",
+      "description": "Today's neural networks learn from text, images, or code. Theta learns from the networks themselves by encoding and decoding model weights directly.\nWhere does a new model belong?\n94% of the time, a model's closest neighbor in Theta's latent space is from the same domain (text, vision, audio, …), over all 50,000 training models\nSee results →Compress a ResNet-50 2×, decode it, refine it.\n67.4% Imag",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "image",
         "design"
       ]
     }
