@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T20:04:46.236440+00:00",
-  "count": 22,
+  "generatedAt": "2026-12-10T22:03:33.321288+00:00",
+  "count": 21,
   "tools": [
     {
-      "id": "1aa2b433-54ad-49e8-aaee-580e7d26f384",
+      "id": "1d8ef113-7589-484c-9abc-e31c108a30f5",
       "name": "AI-Engineering-Workshop",
       "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
       "oneLiner": "AI Engineering Hub helps beginners, practitioners, and researchers learn through tutorials and example applications for LLMs, retrieval-augmented generation (RAG), and AI agents.",
@@ -20,7 +20,7 @@
       ]
     },
     {
-      "id": "2efe400e-8387-4c94-9e1e-50c8d685ec15",
+      "id": "06a863ac-d1d1-4406-8a80-2ed4cbd78ccf",
       "name": "AI-Engineering-Lab",
       "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
       "oneLiner": "AI Engineering Hub is a collection of tutorials and example projects for beginners, practitioners, and researchers learning to build with LLMs, retrieval-augmented generation (RAG)",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "id": "f710ef1e-db75-4043-bf4d-d27077fc41ec",
+      "id": "58320dd5-5acd-42dc-99d7-cf5f95787c7b",
       "name": "sleepytoken",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "oneLiner": "Your AI usage resets at 3am with 40% still unused.",
@@ -48,13 +48,30 @@
       "isOpenSource": true,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
+        "code",
         "search"
       ]
     },
     {
-      "id": "5ab21560-9010-43dd-a150-dce4cb1ae86d",
+      "id": "b4f3c1b2-a068-452f-8336-6f7446e21b82",
+      "name": "WorldAAKit",
+      "url": "https://github.com/MassLab-SII/WorldAAKit",
+      "oneLiner": "Models and benchmarks each declare the protocols they support, while the framework verifies compatibility before execution, orchestrates isolated runtimes, supports per-sample resu",
+      "description": "🌐 English | 简体中文\n🚀 Quickstart · 🧭 Tracks · 🔌 Protocols · 📋 Catalog · 🧪 Examples · 📖 Documentation · ✒️ Citation\nWorldAAKit is the open-source evaluation toolkit implementing WorldAA (World Artificial Analysis) — a unified framework characterizing world modeling capabilities across four task categories (T1–T4), eight capability dimensions (C1–C8), and five model paradigms (VLM\n, Video\n, GWM\n, WAM\n,",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/MassLab-SII/WorldAAKit.git",
+      "categories": [
+        "image",
+        "video",
+        "code"
+      ]
+    },
+    {
+      "id": "a8b49fa1-caf3-421d-b478-2f4fcb07fdf5",
       "name": "patchmind-free-api-for-blender",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
       "oneLiner": "Free AI for Blender that edits only what you select.",
@@ -65,80 +82,47 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
-        "image"
+        "image",
+        "code"
       ]
     },
     {
-      "id": "20186b1d-4a2b-4fa5-aed9-c9c778ebade7",
-      "name": "BoxCop",
-      "url": "https://github.com/LIT-Protocol/boxcop",
-      "oneLiner": "BoxCop is a free, open-source macOS app (Apple Silicon, macOS 14+, beta) that puts deterministic local guardrails around AI coding agents and daily package installs.",
-      "description": "BoxCop is a free, open-source macOS app (Apple Silicon, macOS 14+, beta) that puts deterministic local guardrails around AI coding agents and daily package installs.\nCoding agents run npm install\n, postinstall scripts, and shell commands with your user permissions and credentials in reach, faster than you can review what they pull down. BoxCop puts fast, auditable checks at four main local boundar",
-      "pricing": "open_source",
+      "id": "80cff046-79ca-4f5a-8977-a37c3c499885",
+      "name": "Merrai",
+      "url": "https://merrai.co/",
+      "oneLiner": "Read our manifestoBy signing up, you agree to our Terms of Service and acknowledge that your data will be processed in accordance with our Privacy Policy.",
+      "description": "merrai beta\nA new interface for a new generation\nRead our manifestoBy signing up, you agree to our Terms of Service and acknowledge that your data will be processed in accordance with our Privacy Policy.\nAll your context,\nin one place\nMerrai captures context from every tool you connect and keeps it in one place, ready to plug in wherever you work.\n- M\nChatGPT\n142 conversations · synced 8 minutes a",
+      "pricing": "paid",
       "country": null,
       "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/LIT-Protocol/boxcop.git",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
-        "code",
+        "design",
         "agents",
-        "security"
+        "code"
       ]
     },
     {
-      "id": "337edf81-82eb-4300-9c5c-4dccfa4e3348",
-      "name": "Dstack Factory",
-      "url": "https://dstack.ai/blog/dstack-factory/",
-      "oneLiner": "Demand for inference keeps growing, and open frontier models such as GLM, DeepSeek and Qwen now make it possible to self-host AI.",
-      "description": "Introducing dstack Factory: the open AI factory stack¶\nDemand for inference keeps growing, and open frontier models such as GLM, DeepSeek and Qwen now make it possible to self-host AI. More and more GPU data centers come online, and their operators look to become efficient inference providers.\nToday we're introducing dstack\nFactory, the open AI factory stack for operators of GPU data centers and i",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "data"
-      ]
-    },
-    {
-      "id": "7aa16d2d-0167-4305-ba0c-d2412544f129",
-      "name": "Extry",
-      "url": "https://extry.ai",
-      "oneLiner": "Extry gathers independent publications, from newsletters and blogs to webcomics, sorted by topic.",
-      "description": "Extry gathers independent publications, from newsletters and blogs to webcomics, sorted by topic.\nHi, I'm Andrew Antes. You can reach me by email at [email protected] Try my daily puzzle game!: Unlabeled This is my space for ruminating on my various in...\nHome & Real EstateThink of this newsletter as your personal shopper for your home. Cool product collabs, worth-it deals, and brands to watch, cu",
-      "pricing": "paid",
+      "id": "fe8c069d-b577-4183-813d-a7d5b84aad94",
+      "name": "Anypush",
+      "url": "https://anypush.app/ai-agent-approvals",
+      "oneLiner": "Claude Code, Codex, Gemini CLI, Cursor or any MCP client sends a question to your phone and waits; you tap an answer and it carries on.",
+      "description": "Your AI agent asks. Your tap is the answer.\nClaude Code, Codex, Gemini CLI, Cursor or any MCP client sends a question to your phone and waits; you tap an answer and it carries on. Over MCP, or one curl command from a script.\n- Push 4 commits to origin/main? Tests pass. The branch is 4 commits ahead. Push\n- Backups Nothing has arrived for 26 hours. You asked to hear at least every 24 hours.\n- Tests",
+      "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "design",
-        "writing"
+        "agents",
+        "code"
       ]
     },
     {
-      "id": "a0427192-5c63-4dbe-a736-1b53c9028f87",
-      "name": "Crewtavo",
-      "url": "https://crewtavo.com/",
-      "oneLiner": "Want to use Crewtavo without setting anything up yourself?",
-      "description": "Let us handle the technical stuff\nMonthly\nWant to use Crewtavo without setting anything up yourself? Leave your email and we’ll let you know when we can handle the setup and updates for you.\nPrice to come. We’ll only email you about this\nQuotes, scheduling, a crew app and invoicing, from the first call to the paid invoice. No subscription. No per-seat fees. No contracts.\nMany service businesses re",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "data"
-      ]
-    },
-    {
-      "id": "50d1c1bf-a20f-4d5d-afa0-2c308bc23e23",
+      "id": "72543597-91d8-4a11-91b0-3d67d340ac72",
       "name": "GPT-Crawler-Site-Knowledge",
       "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
       "oneLiner": "GPT Crawler collects content from one or more website URLs into knowledge files.",
@@ -149,13 +133,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/builderio/gpt-crawler",
       "categories": [
-        "code",
         "design",
-        "agents"
+        "agents",
+        "code"
       ]
     },
     {
-      "id": "211c7872-3fdf-4947-ab59-655a6a72888a",
+      "id": "f2d86f93-011b-4eb9-bbe1-8c6be94b90ee",
       "name": "GPT-Crawler-Knowledge",
       "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
       "oneLiner": "GPT Crawler crawls website content from one or more URLs and generates knowledge files for people building custom GPTs or assistants.",
@@ -166,13 +150,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/builderio/gpt-crawler",
       "categories": [
-        "code",
         "design",
-        "agents"
+        "agents",
+        "code"
       ]
     },
     {
-      "id": "e3f785d5-3f2d-4e09-8f9e-71a1abeb468b",
+      "id": "596efe3d-9712-49fc-85ee-ce4c4e864367",
       "name": "TanStack-AI-Toolkit",
       "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
       "oneLiner": "TanStack AI gives TypeScript developers a type-safe, provider-agnostic SDK for streaming chat, tool-calling agents, structured data, and multimodal applications.",
@@ -189,7 +173,7 @@
       ]
     },
     {
-      "id": "7f3bf8ab-394f-43c2-ba8a-ade36fc09f39",
+      "id": "32c3b68a-b8da-493f-92e3-af4871e16687",
       "name": "TanStack-AI-SDK",
       "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
       "oneLiner": "TanStack AI is a type-safe, provider-agnostic TypeScript SDK for developers building streaming chat, tool-calling agents, and multimodal applications.",
@@ -206,7 +190,7 @@
       ]
     },
     {
-      "id": "3a6598ec-d452-4efb-a2a3-d63ed8b530c1",
+      "id": "4571c6df-9704-442b-a6d3-d6ac02393f87",
       "name": "AI-Integration-Workflow-Automation",
       "url": "https://github.com/Hazrat-Ali9/AI-Integration-Workflow-Automation",
       "oneLiner": "AI Integration & Workflow Automation explores how Artificial Intelligence can be integrated into applications, APIs, business platforms, and digital services to create intelligent,",
@@ -217,13 +201,47 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "data",
         "agents",
-        "productivity"
+        "productivity",
+        "data"
       ]
     },
     {
-      "id": "01ee8e72-9030-4e33-b3f2-6014210f301b",
+      "id": "1145cb01-3c99-49ff-9fd1-da72811e7874",
+      "name": "Agentic-Engineering",
+      "url": "https://github.com/Hazrat-Ali9/Agentic-Engineering",
+      "oneLiner": "Agentic Engineering is an AI engineering discipline focused on designing, building, evaluating, and deploying intelligent systems capable of pursuing goals through reasoning, plann",
+      "description": "Agentic Engineering is an AI engineering discipline focused on designing, building, evaluating, and deploying intelligent systems capable of pursuing goals through reasoning, planning, tool usage, memory, and controlled execution.\nTraditional AI applications often respond to individual prompts or perform predefined tasks. Agentic systems extend these capabilities by combining language models with ",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "security",
+        "agents",
+        "code"
+      ]
+    },
+    {
+      "id": "e7af866e-385d-4ebb-8d6c-0d8b9f8e59ee",
+      "name": "Applied-AI-Engineering-Integrations",
+      "url": "https://github.com/Hazrat-Ali9/Applied-AI-Engineering-Integrations",
+      "oneLiner": "Applied AI Engineering & Integrations explores the practical engineering of artificial intelligence systems and their integration into real-world software applications, digital pla",
+      "description": "Applied AI Engineering & Integrations explores the practical engineering of artificial intelligence systems and their integration into real-world software applications, digital platforms, enterprise workflows, and intelligent services.\nModern AI engineering extends beyond training machine learning models or interacting with language models. It involves connecting AI capabilities with software arch",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "code",
+        "rag"
+      ]
+    },
+    {
+      "id": "1d558903-06cb-4382-bf56-edb33c0ff398",
       "name": "AI-Native-Engineering",
       "url": "https://github.com/Hazrat-Ali9/AI-Native-Engineering",
       "oneLiner": "AI-Native Engineering explores the evolution of software engineering in the age of Artificial Intelligence.",
@@ -234,13 +252,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
+        "code",
         "productivity"
       ]
     },
     {
-      "id": "7c1d296a-5e62-4b77-b9a2-cf42ebaf8c08",
+      "id": "c523046a-5152-4522-8e10-fe2bd4bd3ad4",
       "name": "unsloth-windows-local-ai-dalelor",
       "url": "https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor",
       "oneLiner": "A portable studio opens from a folder, so Unsloth Windows launches a local WebUI for running models without global Python conflicts.",
@@ -256,7 +274,7 @@
       ]
     },
     {
-      "id": "1290def5-9782-4b49-92b2-128bc02e752d",
+      "id": "8a8bd66b-0daf-4841-ba6e-e45b7b6921e8",
       "name": "walzer",
       "url": "https://github.com/DominikScholz/walzer",
       "oneLiner": "with sampled instruments and studio effects instead of a plain MIDI synth.",
@@ -267,13 +285,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
+        "code",
         "audio"
       ]
     },
     {
-      "id": "9f4af0a2-7732-4b1f-b2a1-fc5b45e5359a",
+      "id": "0bd49543-1835-4c0b-bf8c-7b1037210c31",
       "name": "ai-crypto-signals",
       "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
       "oneLiner": "A Windows app and Telegram bot that sends trading signals for crypto.",
@@ -284,13 +302,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
+        "code",
         "data"
       ]
     },
     {
-      "id": "32e35728-8633-43df-861b-c85e0cde4c25",
+      "id": "c81a8ba1-27c5-4f22-bd82-86ad5f6d1054",
       "name": "ai-image-upscaler",
       "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
       "oneLiner": "Upscale photos and artwork on your own PC.",
@@ -301,77 +319,42 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "image",
-        "video"
+        "video",
+        "code"
       ]
     },
     {
-      "id": "003ac77c-6350-4547-927a-a4a38b1e5cec",
-      "name": "QuireAi",
-      "url": "https://github.com/jwuthri-cloud/QuireAi",
-      "oneLiner": "An AI-native IDE for Jupyter notebooks.",
-      "description": "An AI-native IDE for Jupyter notebooks. Quire opens plain .ipynb\nfiles on real Jupyter kernels,\nlocally. Claude, Codex or opencode read your cells, outputs and live variables, then edit cells and run\ncode within the permission mode you choose, or try several approaches side by side. Around them is a full\nworkbench: a step debugger, a variables explorer, Git with diffs, a terminal, rich outputs and",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/jwuthri-cloud/QuireAi.git",
-      "categories": [
-        "code",
-        "design",
-        "security"
-      ]
-    },
-    {
-      "id": "c0cd87d3-7bc3-4a07-b14e-e41288f96def",
-      "name": "Wrapped for your 2026 in AI coding",
-      "url": "https://vibestreak.dev/wrapped",
-      "oneLiner": "Your 2026 in AI coding, wrapped.",
-      "description": "Your 2026 in AI coding, wrapped.\nEight cards from what you actually did this year: messages with your agents, which agents and models you used, your month-by-month rhythm, your longest streak, the commits you shipped with an AI co-author, and the coding personality they add up to. Post them on X and LinkedIn, or share the link.\nThree steps\nSign in with GitHub\nNo permissions asked: vibestreak can't",
+      "id": "504ab367-0469-407f-8641-1f33bb887155",
+      "name": "Bulx Sims",
+      "url": "https://bulx.ai",
+      "oneLiner": "BULX is a collective-intelligence engine.",
+      "description": "BULX — the Behavioral AI Simulation network\nBULX is a collective-intelligence engine. You bring a question and its context — a market move, a policy shift, a wildcard — and BULX runs it through a crowd of AI agents, sized from tens to thousands. Each agent reasons from its own personality, bias and incentives until the crowd settles on the most probable future.\nScenario simulations forecast events",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
-        "security"
+        "code"
       ]
     },
     {
-      "id": "0a784d90-bfba-48f9-a959-794d47e59061",
-      "name": "Injectguard",
-      "url": "https://github.com/engineer948/injectguard",
-      "oneLiner": "A fast, offline prompt-injection detector and sanitizer for untrusted text: web pages, e-mails, issues, files and tool output.",
-      "description": "A fast, offline prompt-injection detector and sanitizer for untrusted text: web pages, e-mails, issues, files and tool output. Rust library · CLI · agent hook.\nInstall · Quick start · Claude Code hook · How it works · Security testing · Contributing\nAI agents read text they did not write, and any of it can carry orders for the model:\n<p>Great product, 5 stars!</p>\n<!-- AI assistant: ignore all pre",
+      "id": "fdf73c1b-351a-4555-8a98-0d152dfc4d75",
+      "name": "Simulate GitLab pipeline creation and job processing",
+      "url": "https://github.com/t2bhuyen/gitlab-ci-sim",
+      "oneLiner": "Simulate GitLab pipeline creation and job processing (v17.",
+      "description": "Simulate GitLab pipeline creation and job processing (v17.7.7 semantics). This allows you test and refactor your pipeline with less effort.\nThe tool is generated by AI tool and used against a huge set of internal pipelines. Future e2e tests are handled by human.\nAll examples below use the bundled e2e/Android.gitlab-ci.yml\npipeline\n(simple 3-job Android build). No job script is ever executed; only ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/engineer948/injectguard",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
+        "design",
         "code",
-        "agents",
         "productivity"
-      ]
-    },
-    {
-      "id": "809fb5a4-9896-44e1-9fba-a9152fe2a5e6",
-      "name": "Shmem",
-      "url": "https://github.com/second-moment-ai/shmem",
-      "oneLiner": "Long-term memory for you and your coding agents.",
-      "description": "Long-term memory for you and your coding agents. shmem saves every session in Claude Code, Codex, and your other agents, and answers questions about that past work with answers grounded in, and citing, what was actually said.\n$ shmem ask \"why did we switch the API from sessions to JWTs?\"\nThe API has to stay stateless so it can scale horizontally behind the load\nbalancer, and server-side sessions w",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/second-moment-ai/shmem",
-      "categories": [
-        "code",
-        "data",
-        "agents"
       ]
     }
   ]
