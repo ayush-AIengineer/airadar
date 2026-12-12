@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T22:57:35.666143+00:00",
-  "count": 19,
+  "generatedAt": "2026-12-12T21:42:02.734739+00:00",
+  "count": 15,
   "tools": [
     {
-      "id": "d9ab42fd-0946-4d09-ab2a-f4e3e4daaad1",
+      "id": "7213256c-7c6e-499c-ac24-1901730e4353",
       "name": "AI-Engineering-Workshop",
       "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
       "oneLiner": "AI Engineering Hub helps beginners, practitioners, and researchers learn through tutorials and example applications for LLMs, retrieval-augmented generation (RAG), and AI agents.",
@@ -15,12 +15,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "rag",
-        "research"
+        "research",
+        "rag"
       ]
     },
     {
-      "id": "dd1bda4b-c2ec-4eb3-8093-7023c97489e2",
+      "id": "4c1a959d-c4d2-4716-95d9-4745f7dadffc",
       "name": "AI-Engineering-Lab",
       "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
       "oneLiner": "AI Engineering Hub is a collection of tutorials and example projects for beginners, practitioners, and researchers learning to build with LLMs, retrieval-augmented generation (RAG)",
@@ -32,12 +32,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "rag",
-        "research"
+        "research",
+        "rag"
       ]
     },
     {
-      "id": "0a64f9dd-7967-4238-85f3-b972eea5f499",
+      "id": "ad5f476c-2826-4ead-8b55-e6ed2c8bd2cf",
       "name": "sleepytoken",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "oneLiner": "Your AI usage resets at 3am with 40% still unused.",
@@ -48,13 +48,13 @@
       "isOpenSource": true,
       "githubUrl": null,
       "categories": [
-        "agents",
         "code",
+        "agents",
         "search"
       ]
     },
     {
-      "id": "010db4cb-1c3d-49f9-9c00-dd5e27bc95d5",
+      "id": "35cfe3d1-9fdd-4871-81e0-da63d6473131",
       "name": "WorldAAKit",
       "url": "https://github.com/MassLab-SII/WorldAAKit",
       "oneLiner": "Models and benchmarks each declare the protocols they support, while the framework verifies compatibility before execution, orchestrates isolated runtimes, supports per-sample resu",
@@ -66,12 +66,12 @@
       "githubUrl": "https://github.com/MassLab-SII/WorldAAKit.git",
       "categories": [
         "code",
-        "video",
-        "image"
+        "image",
+        "video"
       ]
     },
     {
-      "id": "94e7e0c0-63ae-4a55-9333-21d36c4c3ca5",
+      "id": "a8cfed6d-2191-4b0a-9412-650b2e2f7a0a",
       "name": "patchmind-free-api-for-blender",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
       "oneLiner": "Free AI for Blender that edits only what you select.",
@@ -88,28 +88,11 @@
       ]
     },
     {
-      "id": "81796da0-d56c-4cd0-8cf6-fc5b6022f088",
-      "name": "Google raises Gemini 4 prices by 25%",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "oneLiner": "> ## AI Agent Context > - Full documentation index: https://aistudio.",
-      "description": "> ## AI Agent Context > - Full documentation index: https://aistudio.google.com/llms.txt > - Gemini Docs MCP server (consistent live info): https://gemini-api-docs-mcp.dev > - Coding agent skills & setup guide: https://aistudio.google.com/docs/coding-agents.md > - Step-by-step agent setup instructions: https://aistudio.google.com/docs/agent-setup-prompt.md # Release notes This page documents updat",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/googleapis/java-genai",
-      "categories": [
-        "code",
-        "rag",
-        "voice"
-      ]
-    },
-    {
-      "id": "67f6c5f9-ca2d-416f-a1d5-c82f4e113adb",
-      "name": "I audited 100 top domains' robots.txt and /llms.txt (CSV",
-      "url": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
-      "oneLiner": "AI Crawler Blocking & llms.",
-      "description": "December 10, 2026·10 min read·By Faizan Ali\nUpdated\nAI Crawler Blocking & llms.txt Adoption: 100-Domain Study (Dec 2026)\nLive December 2026 audit of 100 top Tech, AI, SaaS, SEO, and News domains: 50% publish /llms.txt, ClaudeBot is blocked more than GPTBot, plus open CSV/JSON data.\nOn December 10, 2026, we ran a live, reproducible HTTP audit of /robots.txt\n, /llms.txt\n, and /llms-full.txt\nacross 1",
+      "id": "3b0c19bf-004f-4799-8d5d-be6b5ffc6c5f",
+      "name": "Zerogravity",
+      "url": "https://github.com/abird-ai/zerogravity",
+      "oneLiner": "The inference stack you can program live.",
+      "description": "The inference stack you can program live.\nRun models and program every layer of inference — from pipelines and kernels to memory and scheduling. Use the Rust SDK or let your agent inspect, measure and improve the stack through MCP.\nOne native runtime. From local models to distributed fleets.\nQuick start · Rust SDK · Make it yours · Live programming · Architecture · Roadmap\nUse the zerogravity\nexec",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
@@ -117,63 +100,29 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "writing"
-      ]
-    },
-    {
-      "id": "20434293-3895-492e-a6b5-b828c9bc701a",
-      "name": "HeadStart",
-      "url": "https://headstart.decoupled.cam/announcement/",
-      "oneLiner": "Hey, I'm Loop, and I'd like looking around with your head to feel as normal in games as using a mouse or a joypad.",
-      "description": "HeadStart: Webcam head tracking for 100+ PC games\nHey, I'm Loop, and I'd like looking around with your head to feel as normal in games as using a mouse or a joypad.\nToday I'm releasing HeadStart, a free application that lets you look around independently of where you're moving and aiming in over 100 PC games on Windows and Linux, using nothing more than the webcam on your monitor or the phone in y",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/itsloopyo/headshot-runtime",
-      "categories": [
-        "code",
-        "audio",
-        "productivity"
-      ]
-    },
-    {
-      "id": "e067a609-1214-4fe1-9f3b-a863e4bdd86e",
-      "name": "Local agent memory that learns from agent trajectories",
-      "url": "https://github.com/A79-ai/ampup-memory",
-      "oneLiner": "The memory for agents that gets better with use: it learns advice from successful runs and serves it before the next one.",
-      "description": "The memory for agents that gets better with use: it learns advice from successful runs and serves it before the next one.\nDocs · Website · Quickstart · Benchmarks\n- ORCA-bench: root-cause accuracy 6.3% → 35.2% (+28.9 pts, 95% CI [+20.4, +37.5]) at 26.3% lower cost per task (Claude Haiku 5.5, advice learned from 454 runs).\n- CRMArena-Pro: CRM questions answered right 57.6% → 76.7% (+19.1 pts, 95% C",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/A79-ai/ampup-memory",
-      "categories": [
         "agents",
-        "code",
-        "rag"
+        "design"
       ]
     },
     {
-      "id": "c2c1696e-3c0a-42a9-9cff-e03c9a5dda16",
+      "id": "660d6178-14cb-4a0a-8b03-12addce510ed",
       "name": "local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-      "oneLiner": "model into a browser chat — no install, no cloud, no API keys.",
-      "description": "A portable Windows .exe\nthat turns any .gguf\nmodel into a browser chat — no install, no cloud, no API keys.\nQuick Start · The files · How it works · Models · Troubleshooting\nA single portable Windows executable for running GGUF language models locally. You launch it, pick a .gguf\nfile you already downloaded, and it opens a familiar chat interface in your usual browser — complete with text input, s",
+      "oneLiner": "A portable Windows app that turns any .",
+      "description": "A portable Windows app that turns any .gguf\nmodel into an autonomous local browser agent — completely offline, with zero installs and no API keys.\nA single portable Windows executable that launches an autonomous AI agent right in your web browser.\nVersion 1.1.0 is a major update: we completely redesigned the interface and shifted the core concept from a simple chat window to a fully-fledged AI Age",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
+        "agents",
         "design",
         "data"
       ]
     },
     {
-      "id": "c7aba875-f07c-47ba-885d-a5419fdd5a01",
+      "id": "5b9bfa14-f3c0-4217-ab7b-cfda89407e6c",
       "name": "GPT-Crawler-Site-Knowledge",
       "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
       "oneLiner": "GPT Crawler collects content from one or more website URLs into knowledge files.",
@@ -184,13 +133,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/builderio/gpt-crawler",
       "categories": [
-        "agents",
         "code",
+        "agents",
         "design"
       ]
     },
     {
-      "id": "b6372fd0-a1d0-4ee7-886d-f1612c5608db",
+      "id": "62b521b2-d306-4bfd-bdb4-613e2501a045",
       "name": "GPT-Crawler-Knowledge",
       "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
       "oneLiner": "GPT Crawler crawls website content from one or more URLs and generates knowledge files for people building custom GPTs or assistants.",
@@ -201,13 +150,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/builderio/gpt-crawler",
       "categories": [
-        "agents",
         "code",
+        "agents",
         "design"
       ]
     },
     {
-      "id": "7abbed20-e417-44b1-9cfe-65d603ac684e",
+      "id": "0143b4e7-8fe9-481f-a191-841810bd2e72",
       "name": "TanStack-AI-Toolkit",
       "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
       "oneLiner": "TanStack AI gives TypeScript developers a type-safe, provider-agnostic SDK for streaming chat, tool-calling agents, structured data, and multimodal applications.",
@@ -224,7 +173,7 @@
       ]
     },
     {
-      "id": "4e98c5ca-beaf-4410-a761-8c92feb57391",
+      "id": "3158a532-6986-47e3-a1c4-2193c8972b9c",
       "name": "TanStack-AI-SDK",
       "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
       "oneLiner": "TanStack AI is a type-safe, provider-agnostic TypeScript SDK for developers building streaming chat, tool-calling agents, and multimodal applications.",
@@ -236,12 +185,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "voice",
-        "search"
+        "search",
+        "voice"
       ]
     },
     {
-      "id": "1bf4d29e-8567-4acd-8c96-647fcac1e59d",
+      "id": "70ddf7e8-6e43-45f3-886b-75082331fbc2",
       "name": "unsloth-windows-local-ai-dalelor",
       "url": "https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor",
       "oneLiner": "A portable studio opens from a folder, so Unsloth Windows launches a local WebUI for running models without global Python conflicts.",
@@ -257,7 +206,7 @@
       ]
     },
     {
-      "id": "e1ae63c3-dd6a-45cd-a634-8f702e0b49bc",
+      "id": "7af84184-1125-4007-9b5f-fd259269f900",
       "name": "walzer",
       "url": "https://github.com/DominikScholz/walzer",
       "oneLiner": "with sampled instruments and studio effects instead of a plain MIDI synth.",
@@ -274,11 +223,28 @@
       ]
     },
     {
-      "id": "63405ccf-18a4-423e-b859-2493725d33fd",
-      "name": "ai-crypto-signals",
-      "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-      "oneLiner": "A Windows app and Telegram bot that sends trading signals for crypto.",
-      "description": "A Windows app and Telegram bot that sends trading signals for crypto. It reads price, volume and order book data, runs a small local model and posts entries with take profit and stop loss. Every signal carries a confidence score so you can filter the weaker ones.\n- Overview\n- Features\n- Signal format\n- At a glance\n- Requirements\n- Installation\n- Telegram setup\n- How signals are made\n- Confidence s",
+      "id": "dd262a00-27aa-44c6-87d0-b016e3fc29a2",
+      "name": "AI-powered cyberattacks can be disrupted by Tetris",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "oneLiner": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine",
+      "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.\nThe test was designed by cybersecurity threat deception company Tracebit, which used “game lures” modeled after Tetris, Space Invaders, Breakout, Pong, NetHack, an",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "design"
+      ]
+    },
+    {
+      "id": "df840e7d-275b-4cc6-8644-887e337d7094",
+      "name": "Supacsv",
+      "url": "https://github.com/CyrusNuevoDia/supacsv",
+      "oneLiner": "Fast, zero-dependency, SIMD-accelerated RFC 4180 CSV/TSV libraries for JavaScript/TypeScript and Python.",
+      "description": "Fast, zero-dependency, SIMD-accelerated RFC 4180 CSV/TSV libraries for JavaScript/TypeScript and Python.\nLive Browser Demo & Benchmarks →\n- JavaScript & TypeScript (\nts/\n): 2.5×–19.5× faster parsing, 1.2×–19.2× faster streaming, and 3.9×–13.3× faster UTF-8 byte encoding (bytes\n/stream.bytes\n), crossing 1.3 GB/s on Bun and holding 60fps in Chrome with inline WebAssembly SIMD128 and Web Workers. - P",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -288,40 +254,6 @@
         "code",
         "design",
         "data"
-      ]
-    },
-    {
-      "id": "3a9fb28c-a77a-4523-a376-66df8d09d366",
-      "name": "ai-image-upscaler",
-      "url": "https://github.com/Onyxoacolander/ai-image-upscaler",
-      "oneLiner": "Upscale photos and artwork on your own PC.",
-      "description": "Upscale photos and artwork on your own PC. This app runs a local model, so nothing is uploaded and there is no limit on how many images you process. Pick a file, choose 2x or 4x, press Start.\n- Overview\n- Models\n- Supported formats\n- Features\n- At a glance\n- Requirements\n- Installation\n- How to use it\n- Batch mode\n- Tips\n- FAQ\n- Roadmap\n- License\nUpscaling used to mean a blurry result and a lot of",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "video",
-        "image"
-      ]
-    },
-    {
-      "id": "773a1399-e5ec-4fbb-b4cf-710d8f390759",
-      "name": "Epicenter",
-      "url": "https://github.com/kakiadev/epicenter",
-      "oneLiner": "Agent skills that keep your AI on the core of what you are building, instead of building everything it can.",
-      "description": "Stay on the one thing. Agent skills that keep your AI on the core of what you are building, instead of building everything it can.\nCoding agents made features cheap. Ask for an invoicing app and you get accounts, a settings page, dark mode, three export formats and a dashboard, all half working, before a single invoice comes out right. You can't do everything, but now it is very easy to start ever",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
-        "code",
-        "design"
       ]
     }
   ]
