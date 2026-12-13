@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T21:42:02.734739+00:00",
-  "count": 15,
+  "generatedAt": "2026-12-13T20:59:36.869050+00:00",
+  "count": 20,
   "tools": [
     {
-      "id": "7213256c-7c6e-499c-ac24-1901730e4353",
+      "id": "e0f8eee2-ad8b-49e5-b4c4-8551e3fd74fb",
       "name": "AI-Engineering-Workshop",
       "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
       "oneLiner": "AI Engineering Hub helps beginners, practitioners, and researchers learn through tutorials and example applications for LLMs, retrieval-augmented generation (RAG), and AI agents.",
@@ -20,7 +20,7 @@
       ]
     },
     {
-      "id": "4c1a959d-c4d2-4716-95d9-4745f7dadffc",
+      "id": "47fdaec6-82eb-49ff-9f8e-ddbd1b75708e",
       "name": "AI-Engineering-Lab",
       "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
       "oneLiner": "AI Engineering Hub is a collection of tutorials and example projects for beginners, practitioners, and researchers learning to build with LLMs, retrieval-augmented generation (RAG)",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "id": "ad5f476c-2826-4ead-8b55-e6ed2c8bd2cf",
+      "id": "c4f99b3c-eb21-4512-8af3-febe939b62c8",
       "name": "sleepytoken",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "oneLiner": "Your AI usage resets at 3am with 40% still unused.",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "id": "35cfe3d1-9fdd-4871-81e0-da63d6473131",
+      "id": "384f7484-e80a-475f-9285-23aa8062430a",
       "name": "WorldAAKit",
       "url": "https://github.com/MassLab-SII/WorldAAKit",
       "oneLiner": "Models and benchmarks each declare the protocols they support, while the framework verifies compatibility before execution, orchestrates isolated runtimes, supports per-sample resu",
@@ -65,13 +65,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/MassLab-SII/WorldAAKit.git",
       "categories": [
-        "code",
         "image",
-        "video"
+        "video",
+        "code"
       ]
     },
     {
-      "id": "a8cfed6d-2191-4b0a-9412-650b2e2f7a0a",
+      "id": "15538b53-88f5-4318-b90d-36c8d357d292",
       "name": "patchmind-free-api-for-blender",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
       "oneLiner": "Free AI for Blender that edits only what you select.",
@@ -82,21 +82,21 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
+        "image",
         "code",
-        "design",
-        "image"
+        "design"
       ]
     },
     {
-      "id": "3b0c19bf-004f-4799-8d5d-be6b5ffc6c5f",
-      "name": "Zerogravity",
-      "url": "https://github.com/abird-ai/zerogravity",
-      "oneLiner": "The inference stack you can program live.",
-      "description": "The inference stack you can program live.\nRun models and program every layer of inference — from pipelines and kernels to memory and scheduling. Use the Rust SDK or let your agent inspect, measure and improve the stack through MCP.\nOne native runtime. From local models to distributed fleets.\nQuick start · Rust SDK · Make it yours · Live programming · Architecture · Roadmap\nUse the zerogravity\nexec",
-      "pricing": "open_source",
+      "id": "4ece2b4b-a2ab-47d4-b79d-eb9bac9595ad",
+      "name": "ShipSite",
+      "url": "https://shipsite.sh/",
+      "oneLiner": "Send files, get a live URL.",
+      "description": "One API call. Send files, get a live URL. Built for your AI — no git, no build steps, no dashboards.\nThe free plan starts when you confirm your email address. The 24-hour limit is only for a site deployed with no account: a way to try it first, and a free account keeps that site. More sites than your plan includes are $0.10 a day each.\nNo agent and no account needed. Paste a page from ChatGPT or C",
+      "pricing": "free_trial",
       "country": null,
       "quality": 25,
-      "isOpenSource": true,
+      "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "code",
@@ -105,7 +105,75 @@
       ]
     },
     {
-      "id": "660d6178-14cb-4a0a-8b03-12addce510ed",
+      "id": "20396e1b-8c0f-4235-b2eb-8302169d0630",
+      "name": "Provost",
+      "url": "https://github.com/vizentro-labs/provost",
+      "oneLiner": "An open-core IT service desk: tickets, a self-service portal, SLAs, knowledge, assets and an API with an MCP server.",
+      "description": "An open-core IT service desk: tickets, a self-service portal, SLAs, knowledge, assets and an API with an MCP server.\nNote\nA hosted version of Provost is a work in progress. For now, you run it yourself: see Installation.\nProvost is a Go service backed by PostgreSQL. The React console and portal are built into the same binary, so a deployment is one process and one database.\nIt is early software (v",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "design",
+        "data"
+      ]
+    },
+    {
+      "id": "23af180e-05df-412b-b705-18b429a792a9",
+      "name": "Pointy",
+      "url": "https://trypointy.online",
+      "oneLiner": "How is this different from ChatGPT's or Claude's screenshot button?",
+      "description": "How is this different from ChatGPT's or Claude's screenshot button?\nThose take a picture of a window, and you explain the rest in a separate chat. With Pointy you point at the exact line, cell or error, and a short answer appears right at your pointer, in the window you're already in.\nWhat about bigger questions?\nPress ⇧↵ instead of ↵ and Pointy researches it in the background while you keep worki",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "search",
+        "research"
+      ]
+    },
+    {
+      "id": "fd6be117-373a-4bd4-bb0d-06acc1a8261a",
+      "name": "Open-source CAD for AI agents",
+      "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
+      "oneLiner": "mostly by letting three AI agents work and reading their notes.",
+      "description": "I vibecoded a steam engine, an RC plane and an espresso machine in one evening\nby Tobias Jacob ·\nI designed a model steam engine, a radio-controlled aeroplane and an espresso machine in one evening,\nmostly by letting three AI agents work and reading their notes. Every custom part has a manufacturing drawing with\ndimensions, tolerances and fits. There is a bill of materials and step-by-step assembl",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "video",
+        "code",
+        "agents"
+      ]
+    },
+    {
+      "id": "a884efd6-2b33-4d19-9a7f-94886077dbcf",
+      "name": "AI Character Swap",
+      "url": "https://aicharacterswap.org",
+      "oneLiner": "Upload a short video clip and one or two character photos.",
+      "description": "Leather-jacket character swap\n01Source Video\n02Character Photo\n03Swapped AI Video\nAI VIDEO CHARACTER SWAP · FULL-BODY REPLACEMENT\nUpload a short video clip and one or two character photos. Replace the entire performer—face, hair, outfit, and body—while keeping original motion, camera, and audio.\nVERIFIED BEFORE & AFTER\nInspect a real production swap side by side—the original source footage, the up",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "audio",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": "9a2f6ebd-c705-43b4-9a02-781a19029278",
       "name": "local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
       "oneLiner": "A portable Windows app that turns any .",
@@ -122,7 +190,7 @@
       ]
     },
     {
-      "id": "5b9bfa14-f3c0-4217-ab7b-cfda89407e6c",
+      "id": "99b134f7-f68d-4aff-bc33-dfd102dda18f",
       "name": "GPT-Crawler-Site-Knowledge",
       "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
       "oneLiner": "GPT Crawler collects content from one or more website URLs into knowledge files.",
@@ -139,7 +207,7 @@
       ]
     },
     {
-      "id": "62b521b2-d306-4bfd-bdb4-613e2501a045",
+      "id": "4a1b00e1-a6b7-416d-bca2-0955e7bbc86b",
       "name": "GPT-Crawler-Knowledge",
       "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
       "oneLiner": "GPT Crawler crawls website content from one or more URLs and generates knowledge files for people building custom GPTs or assistants.",
@@ -156,7 +224,7 @@
       ]
     },
     {
-      "id": "0143b4e7-8fe9-481f-a191-841810bd2e72",
+      "id": "ff30b3ef-c203-4dba-a8c9-47dc80d3bd6d",
       "name": "TanStack-AI-Toolkit",
       "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
       "oneLiner": "TanStack AI gives TypeScript developers a type-safe, provider-agnostic SDK for streaming chat, tool-calling agents, structured data, and multimodal applications.",
@@ -168,12 +236,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "data",
-        "search"
+        "search",
+        "data"
       ]
     },
     {
-      "id": "3158a532-6986-47e3-a1c4-2193c8972b9c",
+      "id": "3e5857a4-cae6-4e15-afcd-d0e55497516a",
       "name": "TanStack-AI-SDK",
       "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
       "oneLiner": "TanStack AI is a type-safe, provider-agnostic TypeScript SDK for developers building streaming chat, tool-calling agents, and multimodal applications.",
@@ -190,7 +258,7 @@
       ]
     },
     {
-      "id": "70ddf7e8-6e43-45f3-886b-75082331fbc2",
+      "id": "e25aca5b-c219-4dfc-ae87-10f9a48677e6",
       "name": "unsloth-windows-local-ai-dalelor",
       "url": "https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor",
       "oneLiner": "A portable studio opens from a folder, so Unsloth Windows launches a local WebUI for running models without global Python conflicts.",
@@ -206,7 +274,7 @@
       ]
     },
     {
-      "id": "7af84184-1125-4007-9b5f-fd259269f900",
+      "id": "a2e993d2-ada5-4e47-abe4-fc7977648352",
       "name": "walzer",
       "url": "https://github.com/DominikScholz/walzer",
       "oneLiner": "with sampled instruments and studio effects instead of a plain MIDI synth.",
@@ -217,17 +285,51 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
+        "audio",
         "code",
-        "design",
-        "audio"
+        "design"
       ]
     },
     {
-      "id": "dd262a00-27aa-44c6-87d0-b016e3fc29a2",
-      "name": "AI-powered cyberattacks can be disrupted by Tetris",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "oneLiner": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine",
-      "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.\nThe test was designed by cybersecurity threat deception company Tracebit, which used “game lures” modeled after Tetris, Space Invaders, Breakout, Pong, NetHack, an",
+      "id": "ea9ba1c2-724c-4b35-9d93-36d75c5c3025",
+      "name": "AI Hulud",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "oneLiner": "AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load.",
+      "description": "AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load. Using stolen GitHub tokens, it planted agent configuration files for Claude, Gemini and Cursor in repositories its victims already own, so that the agent runs a 7 MB credential stealer the moment a developer opens the folder. On the night of 7 December alone the files landed in 345 reposito",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "marketing"
+      ]
+    },
+    {
+      "id": "99b67fc2-8290-43ea-b65e-946a86a27db1",
+      "name": "Mythra",
+      "url": "https://github.com/Subsidy2032/Mythra",
+      "oneLiner": "Mythra makes short films and commercials from a premise.",
+      "description": "Mythra makes short films and commercials from a premise. It writes a script and makes reference images, voices, music, sound effects and video clips with AI models, then puts them together scene by scene. You can review and edit each step: accept a take or ask for another, rewrite the script, ask for changes to an image or a video, and recut a scene in the editor.\nYou need Docker with Compose.\ngit",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/Subsidy2032/Mythra.git",
+      "categories": [
+        "audio",
+        "video",
+        "data"
+      ]
+    },
+    {
+      "id": "7d8c5523-0572-4939-863e-72ea9e4e4e98",
+      "name": "AI-Orchestrator",
+      "url": "https://github.com/cilesizemre/ai-orchestrator",
+      "oneLiner": "Multiple AI coding agents.",
+      "description": "Multiple AI coding agents. One command center.\nUse the macOS app or CLI to choose a coordinator, set the order of coding agents, and review their changes in one session. Codex or Antigravity can plan and review the work. If an implementer hits its quota, the next one can take over in a fresh copy of your checkout.\nInstall on macOS · Try it without signing in · Supported providers\nDemo with simulat",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -237,23 +339,6 @@
         "code",
         "agents",
         "design"
-      ]
-    },
-    {
-      "id": "df840e7d-275b-4cc6-8644-887e337d7094",
-      "name": "Supacsv",
-      "url": "https://github.com/CyrusNuevoDia/supacsv",
-      "oneLiner": "Fast, zero-dependency, SIMD-accelerated RFC 4180 CSV/TSV libraries for JavaScript/TypeScript and Python.",
-      "description": "Fast, zero-dependency, SIMD-accelerated RFC 4180 CSV/TSV libraries for JavaScript/TypeScript and Python.\nLive Browser Demo & Benchmarks →\n- JavaScript & TypeScript (\nts/\n): 2.5×–19.5× faster parsing, 1.2×–19.2× faster streaming, and 3.9×–13.3× faster UTF-8 byte encoding (bytes\n/stream.bytes\n), crossing 1.3 GB/s on Bun and holding 60fps in Chrome with inline WebAssembly SIMD128 and Web Workers. - P",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "data"
       ]
     }
   ]
