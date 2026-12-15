@@ -1,9 +1,41 @@
 {
-  "generatedAt": "2026-12-13T20:59:36.869050+00:00",
-  "count": 20,
+  "generatedAt": "2026-12-15T00:47:03.747032+00:00",
+  "count": 21,
   "tools": [
     {
-      "id": "e0f8eee2-ad8b-49e5-b4c4-8551e3fd74fb",
+      "id": "428393b9-f213-42a9-b500-afd6ed312ae1",
+      "name": "noleash",
+      "url": "https://github.com/STARMEXXX/noleash",
+      "oneLiner": "The strongest uncensored AI your computer can run.",
+      "description": "The strongest uncensored AI your computer can run. It installs with one command, runs offline,\nlives in your Telegram and writes posts in your voice.\nCloud assistants refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Running an uncensored model yourself means comparing hundreds of models against your memory, then fixing Ollama's 4K default context so long chats",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/STARMEXXX/noleash",
+      "categories": [
+        "code",
+        "agents",
+        "writing"
+      ]
+    },
+    {
+      "id": "4f02b500-3559-4328-9768-3b653f3a6543",
+      "name": "llm-jailbreak-hub",
+      "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+      "oneLiner": "Download requirement — an active internet connection.",
+      "description": "- Installation\n- Requirements\n- Overview\n- Visual Preview\n- Features at a Glance\n- Startup Help\n- Disclaimer & Legal Notice\n- Multilingual Support & Responsive UI\n- Windows 10 / 11 (x64)\nDownload requirement — an active internet connection.\nOur review workflow starts with JailbreakHub’s curated prompt set to probe a model’s handling of prompt injection, role framing, and social engineering. The co",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "id": "4e10b8ed-7d85-4d10-bcc9-3ade1fea48d6",
       "name": "AI-Engineering-Workshop",
       "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
       "oneLiner": "AI Engineering Hub helps beginners, practitioners, and researchers learn through tutorials and example applications for LLMs, retrieval-augmented generation (RAG), and AI agents.",
@@ -15,12 +47,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "research",
-        "rag"
+        "rag",
+        "research"
       ]
     },
     {
-      "id": "47fdaec6-82eb-49ff-9f8e-ddbd1b75708e",
+      "id": "b09eda43-90dc-43b3-b20c-d36050042b88",
       "name": "AI-Engineering-Lab",
       "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
       "oneLiner": "AI Engineering Hub is a collection of tutorials and example projects for beginners, practitioners, and researchers learning to build with LLMs, retrieval-augmented generation (RAG)",
@@ -32,16 +64,16 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "research",
-        "rag"
+        "rag",
+        "research"
       ]
     },
     {
-      "id": "c4f99b3c-eb21-4512-8af3-febe939b62c8",
-      "name": "sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "oneLiner": "Your AI usage resets at 3am with 40% still unused.",
-      "description": "You sleep. Your agents don't.\nYour AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.\nInstall · Releases · Agents · Idea sources · Safety\nMade in Türkiye 🇹🇷 by erKam Yaman · ❤️ Sponsor me\nAn example night (docs/demo-night\n), played back with s",
+      "id": "9edeb008-a0c2-496a-aaeb-55ed840e8461",
+      "name": "bimproxy-mcp",
+      "url": "https://github.com/bimproxy/bimproxy-mcp",
+      "oneLiner": "An MCP server and Revit add-in that give AI assistants such as Claude safe, anonymized access to the Revit model you have open.",
+      "description": "An MCP server and Revit add-in that give AI assistants such as Claude safe, anonymized access to the Revit model you have open. Free and open source (Apache-2.0), Windows only. Website: bimproxy.com.\nVersion 0.3.0. Revit 2027 is tested; Revit 2024, 2025 and 2026 are built but not tested in this release (see Support).\nYou ask your AI assistant a question about the model open in Revit (\"List the lev",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
@@ -49,84 +81,50 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "agents",
-        "search"
-      ]
-    },
-    {
-      "id": "384f7484-e80a-475f-9285-23aa8062430a",
-      "name": "WorldAAKit",
-      "url": "https://github.com/MassLab-SII/WorldAAKit",
-      "oneLiner": "Models and benchmarks each declare the protocols they support, while the framework verifies compatibility before execution, orchestrates isolated runtimes, supports per-sample resu",
-      "description": "🌐 English | 简体中文\n🚀 Quickstart · 🧭 Tracks · 🔌 Protocols · 📋 Catalog · 🧪 Examples · 📖 Documentation · ✒️ Citation\nWorldAAKit is the open-source evaluation toolkit implementing WorldAA (World Artificial Analysis) — a unified framework characterizing world modeling capabilities across four task categories (T1–T4), eight capability dimensions (C1–C8), and five model paradigms (VLM\n, Video\n, GWM\n, WAM\n,",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/MassLab-SII/WorldAAKit.git",
-      "categories": [
-        "image",
-        "video",
-        "code"
-      ]
-    },
-    {
-      "id": "15538b53-88f5-4318-b90d-36c8d357d292",
-      "name": "patchmind-free-api-for-blender",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "oneLiner": "Free AI for Blender that edits only what you select.",
-      "description": "Free AI for Blender that edits only what you select.\nDraw a rectangle, pick a few faces or click one object, describe the change, and Patchmind rewrites just that part: new texture, new material, sculpted detail or a swapped piece of clothing. Everything outside your selection stays exactly as it was. No API key, no account, no setup.\nInstall · What it does · Selection modes · Features · Screensho",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "image",
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "4ece2b4b-a2ab-47d4-b79d-eb9bac9595ad",
-      "name": "ShipSite",
-      "url": "https://shipsite.sh/",
-      "oneLiner": "Send files, get a live URL.",
-      "description": "One API call. Send files, get a live URL. Built for your AI — no git, no build steps, no dashboards.\nThe free plan starts when you confirm your email address. The 24-hour limit is only for a site deployed with no account: a way to try it first, and a free account keeps that site. More sites than your plan includes are $0.10 a day each.\nNo agent and no account needed. Paste a page from ChatGPT or C",
-      "pricing": "free_trial",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "20396e1b-8c0f-4235-b2eb-8302169d0630",
-      "name": "Provost",
-      "url": "https://github.com/vizentro-labs/provost",
-      "oneLiner": "An open-core IT service desk: tickets, a self-service portal, SLAs, knowledge, assets and an API with an MCP server.",
-      "description": "An open-core IT service desk: tickets, a self-service portal, SLAs, knowledge, assets and an API with an MCP server.\nNote\nA hosted version of Provost is a work in progress. For now, you run it yourself: see Installation.\nProvost is a Go service backed by PostgreSQL. The React console and portal are built into the same binary, so a deployment is one process and one database.\nIt is early software (v",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
         "design",
-        "data"
+        "agents"
       ]
     },
     {
-      "id": "23af180e-05df-412b-b705-18b429a792a9",
-      "name": "Pointy",
-      "url": "https://trypointy.online",
-      "oneLiner": "How is this different from ChatGPT's or Claude's screenshot button?",
-      "description": "How is this different from ChatGPT's or Claude's screenshot button?\nThose take a picture of a window, and you explain the rest in a separate chat. With Pointy you point at the exact line, cell or error, and a short answer appears right at your pointer, in the window you're already in.\nWhat about bigger questions?\nPress ⇧↵ instead of ↵ and Pointy researches it in the background while you keep worki",
+      "id": "bb9fe203-8935-43b5-85da-07830b6c285b",
+      "name": "AI Keyboard for Android",
+      "url": "https://www.aikeyboard.in/",
+      "oneLiner": "Write smarter with powerful AI tools built directly into your keyboard.",
+      "description": "Write smarter with powerful AI tools built directly into your keyboard. Improve your messages change your tone and communicate with confidence without switching apps.\nGet lightning-fast text predictions and smart AI completions everywhere.\nSeamlessly translate and type across more than 65+ global languages.\nSlide to control your cursor precisely and double-tap to select text.\nWrite better replies ",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "audio",
+        "voice"
+      ]
+    },
+    {
+      "id": "119365f8-58e8-42ed-81c0-9082f9ab0e78",
+      "name": "AirBridge",
+      "url": "https://shazanzaidi.com/airbridge/",
+      "oneLiner": "Copy on your phone, paste on your laptop.",
+      "description": "AirBridge v3.6, free and open source\nAirBridge\nCopy on your phone, paste on your laptop. Push your mouse off the edge of the Mac and keep going on the Windows PC. See who's calling your Android without reaching for it.\nAirBridge does what Apple's devices do for each other, for the devices you actually own. It runs on your own Wi-Fi. No account, no cloud, no server, nothing collected.\n15 stars and ",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "audio"
+      ]
+    },
+    {
+      "id": "df8a69f8-f251-4a4a-9ca4-a7374beda240",
+      "name": "We scanned 105 indie and AI-built apps",
+      "url": "https://www.vladz.ai/studies/nextjs-ssr-vs-lovable-bolt-vite-spa-launch-benchmarks",
+      "oneLiner": "We Scanned 105 Indie and Vibe-Coded Apps: Next.",
+      "description": "Empirical Study\nWe Scanned 105 Indie and Vibe-Coded Apps: Next.js SSR vs. Lovable, Bolt, and Vite SPAs\nExpanding our launch benchmark to 105 deduplicated founder sites reveals a sharp architecture split: Next.js SSR eliminated blank JavaScript shells (0.0% vs. 23.5% on Lovable, Bolt, and Vite SPAs) and cut missing Privacy links in half, yet still shipped missing browser security headers (69.2%) an",
       "pricing": "paid",
       "country": null,
       "quality": 25,
@@ -134,46 +132,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "search",
-        "research"
+        "design",
+        "marketing"
       ]
     },
     {
-      "id": "fd6be117-373a-4bd4-bb0d-06acc1a8261a",
-      "name": "Open-source CAD for AI agents",
-      "url": "https://workpiece.dev/blog/three-machines-in-an-evening",
-      "oneLiner": "mostly by letting three AI agents work and reading their notes.",
-      "description": "I vibecoded a steam engine, an RC plane and an espresso machine in one evening\nby Tobias Jacob ·\nI designed a model steam engine, a radio-controlled aeroplane and an espresso machine in one evening,\nmostly by letting three AI agents work and reading their notes. Every custom part has a manufacturing drawing with\ndimensions, tolerances and fits. There is a bill of materials and step-by-step assembl",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "video",
-        "code",
-        "agents"
-      ]
-    },
-    {
-      "id": "a884efd6-2b33-4d19-9a7f-94886077dbcf",
-      "name": "AI Character Swap",
-      "url": "https://aicharacterswap.org",
-      "oneLiner": "Upload a short video clip and one or two character photos.",
-      "description": "Leather-jacket character swap\n01Source Video\n02Character Photo\n03Swapped AI Video\nAI VIDEO CHARACTER SWAP · FULL-BODY REPLACEMENT\nUpload a short video clip and one or two character photos. Replace the entire performer—face, hair, outfit, and body—while keeping original motion, camera, and audio.\nVERIFIED BEFORE & AFTER\nInspect a real production swap side by side—the original source footage, the up",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "audio",
-        "image",
-        "video"
-      ]
-    },
-    {
-      "id": "9a2f6ebd-c705-43b4-9a02-781a19029278",
+      "id": "f193f166-394e-4855-aae6-1032b084c185",
       "name": "local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
       "oneLiner": "A portable Windows app that turns any .",
@@ -184,13 +148,115 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
         "design",
+        "agents",
         "data"
       ]
     },
     {
-      "id": "99b134f7-f68d-4aff-bc33-dfd102dda18f",
+      "id": "0144c26f-284f-48ed-bad1-3c045d606840",
+      "name": "AiFrameGenerator",
+      "url": "https://github.com/bozsi-debug/AiFrameGenerator",
+      "oneLiner": "AI frame generation for any window on Windows.",
+      "description": "AI frame generation for any window on Windows. Play a film in your browser, pick its window, and RIFE adds the in-between frames on your graphics card, up to 200 FPS. The browser keeps the sound, subtitles and controls. Everything runs locally.\nDownload the latest release · Quick start · Benchmark · Build from source · Results · License\nNew in 1.3: FSR 1 sharpening on any graphics card, with a 0–2",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/bozsi-debug/AiFrameGenerator.git",
+      "categories": [
+        "code",
+        "audio",
+        "video"
+      ]
+    },
+    {
+      "id": "1d942a88-90c6-4b30-be7a-3ba5b36275fa",
+      "name": "AI-Feature-Engineering",
+      "url": "https://github.com/Hazrat-Ali9/AI-Feature-Engineering",
+      "oneLiner": "AI Feature Engineering is a comprehensive knowledge hub exploring how artificial intelligence capabilities are transformed into practical, reliable, scalable, and production-ready ",
+      "description": "AI Feature Engineering is a comprehensive knowledge hub exploring how artificial intelligence capabilities are transformed into practical, reliable, scalable, and production-ready features within modern software applications.\nModern applications increasingly integrate AI capabilities such as intelligent search, recommendation systems, conversational assistants, predictive analytics, automated docu",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "data",
+        "rag"
+      ]
+    },
+    {
+      "id": "3cbb3f0e-aad3-4ae1-9976-9adac54923f7",
+      "name": "TypeScript-With-AI",
+      "url": "https://github.com/Hazrat-Ali9/TypeScript-With-AI",
+      "oneLiner": "TypeScript With AI is a comprehensive engineering knowledge hub exploring how TypeScript can be used to design, develop, integrate, and scale intelligent software applications.",
+      "description": "TypeScript With AI is a comprehensive engineering knowledge hub exploring how TypeScript can be used to design, develop, integrate, and scale intelligent software applications.\nThis repository connects modern TypeScript development with artificial intelligence, machine learning APIs, large language models (LLMs), AI agents, retrieval-augmented generation (RAG), and automated workflows.\nIt focuses ",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "rag"
+      ]
+    },
+    {
+      "id": "57e483a4-be48-4e71-9df6-13a448444cfc",
+      "name": "AI-Features-Third-Party-Integrations",
+      "url": "https://github.com/Hazrat-Ali9/AI-Features-Third-Party-Integrations",
+      "oneLiner": "AI Features & Third-Party Integrations is a comprehensive engineering knowledge hub focused on integrating artificial intelligence capabilities and external services into modern so",
+      "description": "AI Features & Third-Party Integrations is a comprehensive engineering knowledge hub focused on integrating artificial intelligence capabilities and external services into modern software applications.\nModern applications increasingly depend on more than standalone functionality. They connect to AI models, cloud platforms, payment gateways, communication services, authentication providers, business",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "data",
+        "rag"
+      ]
+    },
+    {
+      "id": "c0244106-8ea1-4346-9ece-55a65c29701b",
+      "name": "AI-Powered-Full-Stack-Project",
+      "url": "https://github.com/Hazrat-Ali9/AI-Powered-Full-Stack-Project",
+      "oneLiner": "AI-Powered Full-Stack Project is a comprehensive software engineering knowledge hub focused on designing and developing intelligent, scalable, secure, and production-oriented full-",
+      "description": "AI-Powered Full-Stack Project is a comprehensive software engineering knowledge hub focused on designing and developing intelligent, scalable, secure, and production-oriented full-stack applications powered by Artificial Intelligence.\nTraditional full-stack development connects frontend interfaces, backend services, APIs, and databases. AI-powered full-stack engineering extends this architecture b",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "productivity",
+        "data",
+        "rag"
+      ]
+    },
+    {
+      "id": "0186723e-300e-4862-adfa-00da65130d59",
+      "name": "AI-Coding-Agent-Fundamentals",
+      "url": "https://github.com/Hazrat-Ali9/AI-Coding-Agent-Fundamentals",
+      "oneLiner": "AI Coding Agent Fundamentals is a comprehensive educational repository dedicated to understanding the foundations, architectures, workflows, tools, and engineering principles behin",
+      "description": "AI Coding Agent Fundamentals is a comprehensive educational repository dedicated to understanding the foundations, architectures, workflows, tools, and engineering principles behind AI-powered software development agents.\nAI coding agents go beyond traditional code completion. They can interpret software requirements, inspect codebases, plan implementation steps, use external tools, modify files, ",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "rag"
+      ]
+    },
+    {
+      "id": "174c3f6a-3795-4ea1-8707-b56575a07ced",
       "name": "GPT-Crawler-Site-Knowledge",
       "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
       "oneLiner": "GPT Crawler collects content from one or more website URLs into knowledge files.",
@@ -202,12 +268,12 @@
       "githubUrl": "https://github.com/builderio/gpt-crawler",
       "categories": [
         "code",
-        "agents",
-        "design"
+        "design",
+        "agents"
       ]
     },
     {
-      "id": "4a1b00e1-a6b7-416d-bca2-0955e7bbc86b",
+      "id": "ea270e78-ec82-4cfe-b8ab-f09fe41d19de",
       "name": "GPT-Crawler-Knowledge",
       "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
       "oneLiner": "GPT Crawler crawls website content from one or more URLs and generates knowledge files for people building custom GPTs or assistants.",
@@ -219,12 +285,12 @@
       "githubUrl": "https://github.com/builderio/gpt-crawler",
       "categories": [
         "code",
-        "agents",
-        "design"
+        "design",
+        "agents"
       ]
     },
     {
-      "id": "ff30b3ef-c203-4dba-a8c9-47dc80d3bd6d",
+      "id": "8f6892ef-4581-4730-b968-9699f3f4db49",
       "name": "TanStack-AI-Toolkit",
       "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
       "oneLiner": "TanStack AI gives TypeScript developers a type-safe, provider-agnostic SDK for streaming chat, tool-calling agents, structured data, and multimodal applications.",
@@ -236,12 +302,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "search",
-        "data"
+        "data",
+        "search"
       ]
     },
     {
-      "id": "3e5857a4-cae6-4e15-afcd-d0e55497516a",
+      "id": "2193f3c7-043e-4473-98ac-f8a35746af73",
       "name": "TanStack-AI-SDK",
       "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
       "oneLiner": "TanStack AI is a type-safe, provider-agnostic TypeScript SDK for developers building streaming chat, tool-calling agents, and multimodal applications.",
@@ -253,83 +319,33 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "search",
-        "voice"
+        "voice",
+        "search"
       ]
     },
     {
-      "id": "e25aca5b-c219-4dfc-ae87-10f9a48677e6",
-      "name": "unsloth-windows-local-ai-dalelor",
-      "url": "https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor",
-      "oneLiner": "A portable studio opens from a folder, so Unsloth Windows launches a local WebUI for running models without global Python conflicts.",
-      "description": "- Windows 10 / 11 (x64)\n- Internet connection — required to fetch app\nA portable studio opens from a folder, so Unsloth Windows launches a local WebUI for running models without global Python conflicts. GGUF and FP8 quantization optimize memory offloading for 8 GB to 24 GB NVIDIA RTX GPUs, while bundled CUDA 12.8 and Triton remove manual dependency setup. One launch serves a browser workspace and ",
+      "id": "d80705e7-210a-45af-8db0-efccec2aed02",
+      "name": "AI-Integration-Workflow-Automation",
+      "url": "https://github.com/Hazrat-Ali9/AI-Integration-Workflow-Automation",
+      "oneLiner": "AI Integration & Workflow Automation explores how Artificial Intelligence can be integrated into applications, APIs, business platforms, and digital services to create intelligent,",
+      "description": "AI Integration & Workflow Automation explores how Artificial Intelligence can be integrated into applications, APIs, business platforms, and digital services to create intelligent, automated, and interconnected systems.\nModern organizations use multiple tools and platforms to manage their operations. Manually transferring information, repeating tasks, processing requests, and coordinating applicat",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
-        "productivity"
-      ]
-    },
-    {
-      "id": "a2e993d2-ada5-4e47-abe4-fc7977648352",
-      "name": "walzer",
-      "url": "https://github.com/DominikScholz/walzer",
-      "oneLiner": "with sampled instruments and studio effects instead of a plain MIDI synth.",
-      "description": "Songs in a few lines of JavaScript, small enough to ship in any app,\nwith sampled instruments and studio effects instead of a plain MIDI synth.\nNote\nWalzer is at an early stage and we are still figuring things out. The whole language (its functions, their parameters and the notation inside the strings) and many design decisions of the project may still change.\nWalzer aims to be the three.js of aud",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "audio",
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "ea9ba1c2-724c-4b35-9d93-36d75c5c3025",
-      "name": "AI Hulud",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "oneLiner": "AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load.",
-      "description": "AIR Research Lab discovered a malicious actor running a live campaign that poisons the files AI agents load. Using stolen GitHub tokens, it planted agent configuration files for Claude, Gemini and Cursor in repositories its victims already own, so that the agent runs a 7 MB credential stealer the moment a developer opens the folder. On the night of 7 December alone the files landed in 345 reposito",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
         "agents",
-        "marketing"
-      ]
-    },
-    {
-      "id": "99b67fc2-8290-43ea-b65e-946a86a27db1",
-      "name": "Mythra",
-      "url": "https://github.com/Subsidy2032/Mythra",
-      "oneLiner": "Mythra makes short films and commercials from a premise.",
-      "description": "Mythra makes short films and commercials from a premise. It writes a script and makes reference images, voices, music, sound effects and video clips with AI models, then puts them together scene by scene. You can review and edit each step: accept a take or ask for another, rewrite the script, ask for changes to an image or a video, and recut a scene in the editor.\nYou need Docker with Compose.\ngit",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/Subsidy2032/Mythra.git",
-      "categories": [
-        "audio",
-        "video",
+        "productivity",
         "data"
       ]
     },
     {
-      "id": "7d8c5523-0572-4939-863e-72ea9e4e4e98",
-      "name": "AI-Orchestrator",
-      "url": "https://github.com/cilesizemre/ai-orchestrator",
-      "oneLiner": "Multiple AI coding agents.",
-      "description": "Multiple AI coding agents. One command center.\nUse the macOS app or CLI to choose a coordinator, set the order of coding agents, and review their changes in one session. Codex or Antigravity can plan and review the work. If an implementer hits its quota, the next one can take over in a fresh copy of your checkout.\nInstall on macOS · Try it without signing in · Supported providers\nDemo with simulat",
+      "id": "860a140c-e56b-4f77-9b86-e5eb6b85e583",
+      "name": "Agentic-Engineering",
+      "url": "https://github.com/Hazrat-Ali9/Agentic-Engineering",
+      "oneLiner": "Agentic Engineering is an AI engineering discipline focused on designing, building, evaluating, and deploying intelligent systems capable of pursuing goals through reasoning, plann",
+      "description": "Agentic Engineering is an AI engineering discipline focused on designing, building, evaluating, and deploying intelligent systems capable of pursuing goals through reasoning, planning, tool usage, memory, and controlled execution.\nTraditional AI applications often respond to individual prompts or perform predefined tasks. Agentic systems extend these capabilities by combining language models with ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -338,7 +354,7 @@
       "categories": [
         "code",
         "agents",
-        "design"
+        "security"
       ]
     }
   ]
