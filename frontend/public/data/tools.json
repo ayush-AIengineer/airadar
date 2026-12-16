@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T00:47:03.747032+00:00",
-  "count": 21,
+  "generatedAt": "2026-12-16T01:58:39.478038+00:00",
+  "count": 15,
   "tools": [
     {
-      "id": "428393b9-f213-42a9-b500-afd6ed312ae1",
+      "id": "11454b8c-d792-48e8-8026-191ab278bf14",
       "name": "noleash",
       "url": "https://github.com/STARMEXXX/noleash",
       "oneLiner": "The strongest uncensored AI your computer can run.",
@@ -14,62 +14,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/STARMEXXX/noleash",
       "categories": [
-        "code",
         "agents",
+        "code",
         "writing"
       ]
     },
     {
-      "id": "4f02b500-3559-4328-9768-3b653f3a6543",
-      "name": "llm-jailbreak-hub",
-      "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
-      "oneLiner": "Download requirement — an active internet connection.",
-      "description": "- Installation\n- Requirements\n- Overview\n- Visual Preview\n- Features at a Glance\n- Startup Help\n- Disclaimer & Legal Notice\n- Multilingual Support & Responsive UI\n- Windows 10 / 11 (x64)\nDownload requirement — an active internet connection.\nOur review workflow starts with JailbreakHub’s curated prompt set to probe a model’s handling of prompt injection, role framing, and social engineering. The co",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "design"
-      ]
-    },
-    {
-      "id": "4e10b8ed-7d85-4d10-bcc9-3ade1fea48d6",
-      "name": "AI-Engineering-Workshop",
-      "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
-      "oneLiner": "AI Engineering Hub helps beginners, practitioners, and researchers learn through tutorials and example applications for LLMs, retrieval-augmented generation (RAG), and AI agents.",
-      "description": "AI Engineering Hub helps beginners, practitioners, and researchers learn through tutorials and example applications for LLMs, retrieval-augmented generation (RAG), and AI agents.\nGetting started · Learning paths · Project areas · Newsletter · Contributing · License · Archive password\n- Follow the AI Engineering Roadmap for a path from Python to production AI.\n- Try a beginner example, such as Llam",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "rag",
-        "research"
-      ]
-    },
-    {
-      "id": "b09eda43-90dc-43b3-b20c-d36050042b88",
-      "name": "AI-Engineering-Lab",
-      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-      "oneLiner": "AI Engineering Hub is a collection of tutorials and example projects for beginners, practitioners, and researchers learning to build with LLMs, retrieval-augmented generation (RAG)",
-      "description": "AI Engineering Hub is a collection of tutorials and example projects for beginners, practitioners, and researchers learning to build with LLMs, retrieval-augmented generation (RAG), and AI agents.\nGetting started · Projects · Newsletter · Contributing · License · Archive password\n- Explore the AI Engineering Roadmap for a learning path from Python to production AI.\n- Start with a beginner project,",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "rag",
-        "research"
-      ]
-    },
-    {
-      "id": "9edeb008-a0c2-496a-aaeb-55ed840e8461",
+      "id": "29bd4f12-7979-414a-96c7-e116f3912a6f",
       "name": "bimproxy-mcp",
       "url": "https://github.com/bimproxy/bimproxy-mcp",
       "oneLiner": "An MCP server and Revit add-in that give AI assistants such as Claude safe, anonymized access to the Revit model you have open.",
@@ -80,34 +31,51 @@
       "isOpenSource": true,
       "githubUrl": null,
       "categories": [
+        "agents",
         "code",
-        "design",
-        "agents"
+        "design"
       ]
     },
     {
-      "id": "bb9fe203-8935-43b5-85da-07830b6c285b",
-      "name": "AI Keyboard for Android",
-      "url": "https://www.aikeyboard.in/",
-      "oneLiner": "Write smarter with powerful AI tools built directly into your keyboard.",
-      "description": "Write smarter with powerful AI tools built directly into your keyboard. Improve your messages change your tone and communicate with confidence without switching apps.\nGet lightning-fast text predictions and smart AI completions everywhere.\nSeamlessly translate and type across more than 65+ global languages.\nSlide to control your cursor precisely and double-tap to select text.\nWrite better replies ",
-      "pricing": "free",
+      "id": "d695e2ac-af2f-4dba-b5b8-7de99d28ba3e",
+      "name": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "oneLiner": "Today, we're releasing Gemini Decision 2, our latest decision model.",
+      "description": "Gemini Decision 2: A frontier decision model\nToday, we're releasing Gemini Decision 2, our latest decision model. It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1. You can access it today through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business, at the same",
+      "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
-        "audio",
-        "voice"
+        "code",
+        "rag",
+        "image"
       ]
     },
     {
-      "id": "119365f8-58e8-42ed-81c0-9082f9ab0e78",
-      "name": "AirBridge",
-      "url": "https://shazanzaidi.com/airbridge/",
-      "oneLiner": "Copy on your phone, paste on your laptop.",
-      "description": "AirBridge v3.6, free and open source\nAirBridge\nCopy on your phone, paste on your laptop. Push your mouse off the edge of the Mac and keep going on the Windows PC. See who's calling your Android without reaching for it.\nAirBridge does what Apple's devices do for each other, for the devices you actually own. It runs on your own Wi-Fi. No account, no cloud, no server, nothing collected.\n15 stars and ",
+      "id": "3788241c-afa4-44c7-8afe-97455595e9ec",
+      "name": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "oneLiner": "Prices, claims, and calculations checked against 28 cited sources.",
+      "description": "AI Was Cheap Until We Couldn’t Work Without It\nPublished on | Researched and reviewed by Alec Pow, Founder & Pricing Investigator\nPrices, claims, and calculations checked against 28 cited sources. See our research methodology and corrections policy.\nFour years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased cre",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "code",
+        "writing"
+      ]
+    },
+    {
+      "id": "fa81c596-e1ab-4686-8dee-04f6f2ae1fe4",
+      "name": "Open Source GPT Skydive",
+      "url": "https://github.com/castor639/airglide",
+      "oneLiner": "airglide is an open-source version of skydive, the desktop assistant chatgpt launched.",
+      "description": "airglide is an open-source version of skydive, the desktop assistant chatgpt launched. it is a native mac app that lives in the menu bar. you talk or type, and it answers out loud, points at things on your screen and works in your apps. you pick the model: a cloud one, a local one or your own endpoint.\nlaunch.mp4\ntalk to it and it answers out loud.\n01-voice-replies.mp4\nselect a table, ask for a ch",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
@@ -116,28 +84,62 @@
       "categories": [
         "code",
         "design",
-        "audio"
+        "security"
       ]
     },
     {
-      "id": "df8a69f8-f251-4a4a-9ca4-a7374beda240",
-      "name": "We scanned 105 indie and AI-built apps",
-      "url": "https://www.vladz.ai/studies/nextjs-ssr-vs-lovable-bolt-vite-spa-launch-benchmarks",
-      "oneLiner": "We Scanned 105 Indie and Vibe-Coded Apps: Next.",
-      "description": "Empirical Study\nWe Scanned 105 Indie and Vibe-Coded Apps: Next.js SSR vs. Lovable, Bolt, and Vite SPAs\nExpanding our launch benchmark to 105 deduplicated founder sites reveals a sharp architecture split: Next.js SSR eliminated blank JavaScript shells (0.0% vs. 23.5% on Lovable, Bolt, and Vite SPAs) and cut missing Privacy links in half, yet still shipped missing browser security headers (69.2%) an",
+      "id": "dd267847-e44a-43f2-a966-05a99221de31",
+      "name": "Tell Congress",
+      "url": "https://www.fightforthefuture.org/actions/trace-act",
+      "oneLiner": "Congress should be cracking down on harmful practices of Big Tech AI companies.",
+      "description": "Tell Congress: Don’t Help Big AI Kill Open Source, Stop The TRACE Act\nCongress should be cracking down on harmful practices of Big Tech AI companies. Instead, some lawmakers are colluding with the largest AI giants to try to take away our right to download or contribute to open source software anonymously. The newly introduced TRACE Act (read the text here) would force anyone downloading open sour",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "voice",
+        "design"
+      ]
+    },
+    {
+      "id": "8f1e4923-454c-41d4-8914-ab9323d45243",
+      "name": "Voxima- offline proximity voice chat",
+      "url": "https://apps.apple.com/us/app/voxima/id6831063666",
+      "oneLiner": "Proximity chat for you and your AI agent.",
+      "description": "Voxima\nProximity chat with AI agents\nOnly for iPhone\nFree · In‑App Purchases\niPhone\nProximity chat for you and your AI agent. No account needed, works without internet, nothing is recorded.\nVoxima is proximity chat for you and your AI agent. It turns the people around you into people you can talk to.\nOpen it and everyone nearby with Voxima appears as a bubble. Tap the mic and speak, and they hear ",
       "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
+        "agents",
         "code",
-        "design",
-        "marketing"
+        "voice"
       ]
     },
     {
-      "id": "f193f166-394e-4855-aae6-1032b084c185",
+      "id": "1994db2f-6bf7-4ef1-8b9e-2c8871c5dea3",
+      "name": "nostrface",
+      "url": "https://github.com/nostrface/nostrface",
+      "oneLiner": "A Nostr-native, censorship-resistant discovery and coordination layer for open-weight AI models.",
+      "description": "nostrface.co · Discover · Swarm · 3D Galaxy · CLI & Node · Donate · @nostrface\nA Nostr-native, censorship-resistant discovery and coordination layer for open-weight AI models. Publish and discover verified BitTorrent magnets via signed NIP-35 (kind 2003) events; actual file transfer is BitTorrent — BEP-52 hybrid v1+v2 torrents moved peer-to-peer by the built-in engine (trackers + DHT), with web se",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "security"
+      ]
+    },
+    {
+      "id": "6f90c8ef-0454-4691-b1e9-470374017cea",
       "name": "local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
       "oneLiner": "A portable Windows app that turns any .",
@@ -148,13 +150,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
         "agents",
+        "design",
         "data"
       ]
     },
     {
-      "id": "0144c26f-284f-48ed-bad1-3c045d606840",
+      "id": "850e8150-44b2-443e-885b-5a6dbda17a01",
       "name": "AiFrameGenerator",
       "url": "https://github.com/bozsi-debug/AiFrameGenerator",
       "oneLiner": "AI frame generation for any window on Windows.",
@@ -166,12 +168,12 @@
       "githubUrl": "https://github.com/bozsi-debug/AiFrameGenerator.git",
       "categories": [
         "code",
-        "audio",
-        "video"
+        "video",
+        "audio"
       ]
     },
     {
-      "id": "1d942a88-90c6-4b30-be7a-3ba5b36275fa",
+      "id": "2b6d7323-b785-4a6b-8346-7c9ea3c50381",
       "name": "AI-Feature-Engineering",
       "url": "https://github.com/Hazrat-Ali9/AI-Feature-Engineering",
       "oneLiner": "AI Feature Engineering is a comprehensive knowledge hub exploring how artificial intelligence capabilities are transformed into practical, reliable, scalable, and production-ready ",
@@ -183,12 +185,12 @@
       "githubUrl": null,
       "categories": [
         "agents",
-        "data",
-        "rag"
+        "rag",
+        "data"
       ]
     },
     {
-      "id": "3cbb3f0e-aad3-4ae1-9976-9adac54923f7",
+      "id": "5a573ced-ab9d-4de3-9d4a-96afe3518ee0",
       "name": "TypeScript-With-AI",
       "url": "https://github.com/Hazrat-Ali9/TypeScript-With-AI",
       "oneLiner": "TypeScript With AI is a comprehensive engineering knowledge hub exploring how TypeScript can be used to design, develop, integrate, and scale intelligent software applications.",
@@ -199,13 +201,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
+        "code",
         "rag"
       ]
     },
     {
-      "id": "57e483a4-be48-4e71-9df6-13a448444cfc",
+      "id": "b1b37c18-3e5f-4461-a403-f048faf93523",
       "name": "AI-Features-Third-Party-Integrations",
       "url": "https://github.com/Hazrat-Ali9/AI-Features-Third-Party-Integrations",
       "oneLiner": "AI Features & Third-Party Integrations is a comprehensive engineering knowledge hub focused on integrating artificial intelligence capabilities and external services into modern so",
@@ -217,12 +219,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "data",
-        "rag"
+        "rag",
+        "data"
       ]
     },
     {
-      "id": "c0244106-8ea1-4346-9ece-55a65c29701b",
+      "id": "32dbdaba-2a5b-45c4-ac00-0247a9fe4d11",
       "name": "AI-Powered-Full-Stack-Project",
       "url": "https://github.com/Hazrat-Ali9/AI-Powered-Full-Stack-Project",
       "oneLiner": "AI-Powered Full-Stack Project is a comprehensive software engineering knowledge hub focused on designing and developing intelligent, scalable, secure, and production-oriented full-",
@@ -233,13 +235,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "productivity",
+        "rag",
         "data",
-        "rag"
+        "productivity"
       ]
     },
     {
-      "id": "0186723e-300e-4862-adfa-00da65130d59",
+      "id": "e0f2917c-8a09-4d7f-8f08-be8788604dea",
       "name": "AI-Coding-Agent-Fundamentals",
       "url": "https://github.com/Hazrat-Ali9/AI-Coding-Agent-Fundamentals",
       "oneLiner": "AI Coding Agent Fundamentals is a comprehensive educational repository dedicated to understanding the foundations, architectures, workflows, tools, and engineering principles behin",
@@ -250,111 +252,9 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
+        "code",
         "rag"
-      ]
-    },
-    {
-      "id": "174c3f6a-3795-4ea1-8707-b56575a07ced",
-      "name": "GPT-Crawler-Site-Knowledge",
-      "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-      "oneLiner": "GPT Crawler collects content from one or more website URLs into knowledge files.",
-      "description": "GPT Crawler collects content from one or more website URLs into knowledge files. Use it to prepare website documentation for a custom GPT or an API-accessible assistant.\nPreview · Local setup · Crawler settings · Docker and API · Use the output · Package\nThe Builder.io assistant is an example built using a generated file from Builder.io documentation. A paid ChatGPT plan may be needed to access it",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/builderio/gpt-crawler",
-      "categories": [
-        "code",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "ea270e78-ec82-4cfe-b8ab-f09fe41d19de",
-      "name": "GPT-Crawler-Knowledge",
-      "url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
-      "oneLiner": "GPT Crawler crawls website content from one or more URLs and generates knowledge files for people building custom GPTs or assistants.",
-      "description": "GPT Crawler crawls website content from one or more URLs and generates knowledge files for people building custom GPTs or assistants.\nPreview · Get started · Configuration · Other ways to run · Upload knowledge · Package\nThe Builder.io assistant example uses a file generated from Builder.io documentation to answer integration questions. Access may require a paid ChatGPT plan.\nYou need Node.js 16 o",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/builderio/gpt-crawler",
-      "categories": [
-        "code",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "8f6892ef-4581-4730-b968-9699f3f4db49",
-      "name": "TanStack-AI-Toolkit",
-      "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
-      "oneLiner": "TanStack AI gives TypeScript developers a type-safe, provider-agnostic SDK for streaming chat, tool-calling agents, structured data, and multimodal applications.",
-      "description": "TanStack AI gives TypeScript developers a type-safe, provider-agnostic SDK for streaming chat, tool-calling agents, structured data, and multimodal applications. Choose the activities, provider adapters, and framework clients your application needs.\nGetting started · Chat · Tools · Structured outputs · Media and agents · Adapters · Clients · Agent skills · Package\n-\nInstall the core SDK and a prov",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "data",
-        "search"
-      ]
-    },
-    {
-      "id": "2193f3c7-043e-4473-98ac-f8a35746af73",
-      "name": "TanStack-AI-SDK",
-      "url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
-      "oneLiner": "TanStack AI is a type-safe, provider-agnostic TypeScript SDK for developers building streaming chat, tool-calling agents, and multimodal applications.",
-      "description": "TanStack AI is a type-safe, provider-agnostic TypeScript SDK for developers building streaming chat, tool-calling agents, and multimodal applications. Compose provider adapters and activities with framework-native or headless clients.\nInstall · Streaming chat · Tools and outputs · Media and agents · Providers · Frameworks · Agent skills · Package\nInstall the core package and the provider adapter y",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "voice",
-        "search"
-      ]
-    },
-    {
-      "id": "d80705e7-210a-45af-8db0-efccec2aed02",
-      "name": "AI-Integration-Workflow-Automation",
-      "url": "https://github.com/Hazrat-Ali9/AI-Integration-Workflow-Automation",
-      "oneLiner": "AI Integration & Workflow Automation explores how Artificial Intelligence can be integrated into applications, APIs, business platforms, and digital services to create intelligent,",
-      "description": "AI Integration & Workflow Automation explores how Artificial Intelligence can be integrated into applications, APIs, business platforms, and digital services to create intelligent, automated, and interconnected systems.\nModern organizations use multiple tools and platforms to manage their operations. Manually transferring information, repeating tasks, processing requests, and coordinating applicat",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
-        "productivity",
-        "data"
-      ]
-    },
-    {
-      "id": "860a140c-e56b-4f77-9b86-e5eb6b85e583",
-      "name": "Agentic-Engineering",
-      "url": "https://github.com/Hazrat-Ali9/Agentic-Engineering",
-      "oneLiner": "Agentic Engineering is an AI engineering discipline focused on designing, building, evaluating, and deploying intelligent systems capable of pursuing goals through reasoning, plann",
-      "description": "Agentic Engineering is an AI engineering discipline focused on designing, building, evaluating, and deploying intelligent systems capable of pursuing goals through reasoning, planning, tool usage, memory, and controlled execution.\nTraditional AI applications often respond to individual prompts or perform predefined tasks. Agentic systems extend these capabilities by combining language models with ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "security"
       ]
     }
   ]
