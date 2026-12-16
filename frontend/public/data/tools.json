@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T01:58:39.478038+00:00",
-  "count": 15,
+  "generatedAt": "2026-12-16T16:47:30.771364+00:00",
+  "count": 18,
   "tools": [
     {
-      "id": "11454b8c-d792-48e8-8026-191ab278bf14",
+      "id": "e9ba9e2f-5573-40e7-ac40-3b3788d5ab31",
       "name": "noleash",
       "url": "https://github.com/STARMEXXX/noleash",
       "oneLiner": "The strongest uncensored AI your computer can run.",
@@ -14,13 +14,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/STARMEXXX/noleash",
       "categories": [
-        "agents",
         "code",
+        "agents",
         "writing"
       ]
     },
     {
-      "id": "29bd4f12-7979-414a-96c7-e116f3912a6f",
+      "id": "35ce1411-d409-420b-a240-df871e3cb516",
       "name": "bimproxy-mcp",
       "url": "https://github.com/bimproxy/bimproxy-mcp",
       "oneLiner": "An MCP server and Revit add-in that give AI assistants such as Claude safe, anonymized access to the Revit model you have open.",
@@ -31,98 +31,129 @@
       "isOpenSource": true,
       "githubUrl": null,
       "categories": [
+        "code",
         "agents",
+        "design"
+      ]
+    },
+    {
+      "id": "2bab8168-9016-486b-b974-a58e55058496",
+      "name": "Hushfall",
+      "url": "https://sumosizedginger.github.io/Hushfall/",
+      "oneLiner": "The training yard is ten rooms and about ten minutes: moving, the sights, the guard, the lamp, loads and the wheel, each by doing it.",
+      "description": "New here? The training yard is ten rooms and about ten minutes: moving, the sights, the guard, the lamp, loads and the wheel, each by doing it. You cannot die in it, and you can leave whenever you like.\nThis is a release candidate, and nobody outside its maker has played it end to end: the numbers are first guesses and you are the first real test of them. Play a few maps on a difficulty you are co",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "design"
+      ]
+    },
+    {
+      "id": "44ebb2e8-a407-436b-a58f-b33f499935fd",
+      "name": "Relay",
+      "url": "https://relayhttp.com",
+      "oneLiner": "Relay is a fast, native, open source API client for Mac.",
+      "description": "Mission control for your APIs\nRelay is a fast, native, open source API client for Mac.\nGet the source codeEverything you want\nin an API client\nRelay has collections, environments, variables, auth presets, built-in GraphQL, SSE, websocket support, and just about all of the features you'd expect from a modern API client in 2026.\nImport requests from Postman, OpenCollection or OpenAPI, sync with git,",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
         "code",
         "design"
       ]
     },
     {
-      "id": "d695e2ac-af2f-4dba-b5b8-7de99d28ba3e",
-      "name": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "oneLiner": "Today, we're releasing Gemini Decision 2, our latest decision model.",
-      "description": "Gemini Decision 2: A frontier decision model\nToday, we're releasing Gemini Decision 2, our latest decision model. It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1. You can access it today through the Gemini Decisions API in Google AI Studio and in public preview in Gemini for business, at the same",
+      "id": "f93540b2-9169-4c63-9aaa-ca6a42d805c8",
+      "name": "Megareviewer",
+      "url": "https://github.com/markdorofeev/megareviewer",
+      "oneLiner": "megareviewer is a code review tool for GitHub and Bitbucket Cloud pull requests.",
+      "description": "megareviewer is a code review tool for GitHub and Bitbucket Cloud pull requests. It adds an AI review and a tour of the PR, runs on your machine, and uses the Claude Code, Codex or opencode you already have.\nNeeds Node 22.13 or later, and the GitHub CLI signed in or a GITHUB_TOKEN\n.\nnpx megareviewer https://github.com/owner/repo/pull/123\nThe PR opens in your browser. Press Request AI review to get",
       "pricing": "paid",
       "country": null,
       "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/owner/repo",
       "categories": [
         "code",
-        "rag",
-        "image"
-      ]
-    },
-    {
-      "id": "3788241c-afa4-44c7-8afe-97455595e9ec",
-      "name": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "oneLiner": "Prices, claims, and calculations checked against 28 cited sources.",
-      "description": "AI Was Cheap Until We Couldn’t Work Without It\nPublished on | Researched and reviewed by Alec Pow, Founder & Pricing Investigator\nPrices, claims, and calculations checked against 28 cited sources. See our research methodology and corrections policy.\nFour years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased cre",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
-        "code",
+        "design",
         "writing"
       ]
     },
     {
-      "id": "fa81c596-e1ab-4686-8dee-04f6f2ae1fe4",
-      "name": "Open Source GPT Skydive",
-      "url": "https://github.com/castor639/airglide",
-      "oneLiner": "airglide is an open-source version of skydive, the desktop assistant chatgpt launched.",
-      "description": "airglide is an open-source version of skydive, the desktop assistant chatgpt launched. it is a native mac app that lives in the menu bar. you talk or type, and it answers out loud, points at things on your screen and works in your apps. you pick the model: a cloud one, a local one or your own endpoint.\nlaunch.mp4\ntalk to it and it answers out loud.\n01-voice-replies.mp4\nselect a table, ask for a ch",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "security"
-      ]
-    },
-    {
-      "id": "dd267847-e44a-43f2-a966-05a99221de31",
-      "name": "Tell Congress",
-      "url": "https://www.fightforthefuture.org/actions/trace-act",
-      "oneLiner": "Congress should be cracking down on harmful practices of Big Tech AI companies.",
-      "description": "Tell Congress: Don’t Help Big AI Kill Open Source, Stop The TRACE Act\nCongress should be cracking down on harmful practices of Big Tech AI companies. Instead, some lawmakers are colluding with the largest AI giants to try to take away our right to download or contribute to open source software anonymously. The newly introduced TRACE Act (read the text here) would force anyone downloading open sour",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "voice",
-        "design"
-      ]
-    },
-    {
-      "id": "8f1e4923-454c-41d4-8914-ab9323d45243",
-      "name": "Voxima- offline proximity voice chat",
-      "url": "https://apps.apple.com/us/app/voxima/id6831063666",
-      "oneLiner": "Proximity chat for you and your AI agent.",
-      "description": "Voxima\nProximity chat with AI agents\nOnly for iPhone\nFree · In‑App Purchases\niPhone\nProximity chat for you and your AI agent. No account needed, works without internet, nothing is recorded.\nVoxima is proximity chat for you and your AI agent. It turns the people around you into people you can talk to.\nOpen it and everyone nearby with Voxima appears as a bubble. Tap the mic and speak, and they hear ",
-      "pricing": "paid",
+      "id": "0b802128-2656-4c41-8113-c0284023c64b",
+      "name": "Phone Coding",
+      "url": "https://polyhelper.ai/phone-coding/",
+      "oneLiner": "Build a website, an app or any other project yourself, directly in the AI apps already on your phone.",
+      "description": "Phone Coding\nBuild a website, an app or any other project yourself, directly in the AI apps already on your phone.No middleman, no API keys, no computer. You work in Meta AI (and Muse), ChatGPT (and Dot), Grok (and GrokBot), Claude, Gemini and others, and you build from the phone alone. The method itself is free.\nThen lead several AIs as a team: one brief for all, a full version from each, they ch",
+      "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
         "code",
-        "voice"
+        "agents",
+        "design"
       ]
     },
     {
-      "id": "1994db2f-6bf7-4ef1-8b9e-2c8871c5dea3",
+      "id": "bc0cc5ac-f57c-4829-b958-0169e23d8253",
+      "name": "Tokenkitty",
+      "url": "https://github.com/tokenkitty/tokenkitty",
+      "oneLiner": "Open-source, self-hosted dashboard for what your team spends on AI coding agents.",
+      "description": "Open-source, self-hosted dashboard for what your team spends on AI coding agents.\nYour team runs Claude Code, Codex, Cursor and Copilot: four bills, four dashboards. Tokenkitty shows who, which repo and which model is spending, and the cost per merged PR, in one place you host yourself.\nLive demo: https://tokenkitty-demo.duckdns.org. Sign in as viewer@acme.example\nwith the password tokenkitty-demo",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/tokenkitty/tokenkitty.git",
+      "categories": [
+        "code",
+        "agents",
+        "security"
+      ]
+    },
+    {
+      "id": "307eed61-6a7c-4039-9c40-e4869a723f3b",
+      "name": "Pair With Me",
+      "url": "https://pairwithme.dev/",
+      "oneLiner": "Live pair programming for people who still type their own code.",
+      "description": "Live pair programming for people who still type their own code.\nEdit the same project at the same time, each in your own editor.\nInstall Pair With Me\nFor VS Code, Cursor, VSCodium, and IntelliJ-platform IDEs like IntelliJ IDEA and PyCharm. macOS, Linux and Windows. $10/mo after a 14-day free trial.\nYour own editor\nYour keybindings, theme and plugins stay as they are. Nobody switches tools to pair.",
+      "pricing": "free_trial",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code"
+      ]
+    },
+    {
+      "id": "8b264e50-79a1-454a-9909-f5ff483eea64",
+      "name": "Volvoxcode",
+      "url": "https://github.com/ivere27/volvoxcode",
+      "oneLiner": "A lightweight, local-first terminal AI workspace & coding agent — use local LLMs, OpenAI/Anthropic-compatible APIs (DeepSeek, OpenRouter, Ollama, etc.",
+      "description": "A lightweight, local-first terminal AI workspace & coding agent — use local LLMs, OpenAI/Anthropic-compatible APIs (DeepSeek, OpenRouter, Ollama, etc.), or your existing AI web subscriptions (gemini-web\n, claude-web\n, chatgpt-web\n) right from your terminal.\nRun vxc\nstandalone for daily chat, AST-aware code reviews, and sandboxed coding tasks — or pair it alongside Claude Code, Codex, and Antigravi",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "productivity"
+      ]
+    },
+    {
+      "id": "ee7e9b4b-19b2-4d7a-bbde-5223feada278",
       "name": "nostrface",
       "url": "https://github.com/nostrface/nostrface",
       "oneLiner": "A Nostr-native, censorship-resistant discovery and coordination layer for open-weight AI models.",
@@ -134,12 +165,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "security"
+        "security",
+        "design"
       ]
     },
     {
-      "id": "6f90c8ef-0454-4691-b1e9-470374017cea",
+      "id": "41f2b217-69ad-41c7-94aa-eca8f7b2521a",
       "name": "local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
       "oneLiner": "A portable Windows app that turns any .",
@@ -156,7 +187,7 @@
       ]
     },
     {
-      "id": "850e8150-44b2-443e-885b-5a6dbda17a01",
+      "id": "7cf55336-df6b-400a-b280-fbaeb6798f60",
       "name": "AiFrameGenerator",
       "url": "https://github.com/bozsi-debug/AiFrameGenerator",
       "oneLiner": "AI frame generation for any window on Windows.",
@@ -173,7 +204,7 @@
       ]
     },
     {
-      "id": "2b6d7323-b785-4a6b-8346-7c9ea3c50381",
+      "id": "511a80f4-89ba-4c9c-9f96-ef2b12f59f04",
       "name": "AI-Feature-Engineering",
       "url": "https://github.com/Hazrat-Ali9/AI-Feature-Engineering",
       "oneLiner": "AI Feature Engineering is a comprehensive knowledge hub exploring how artificial intelligence capabilities are transformed into practical, reliable, scalable, and production-ready ",
@@ -190,7 +221,7 @@
       ]
     },
     {
-      "id": "5a573ced-ab9d-4de3-9d4a-96afe3518ee0",
+      "id": "76d7ba48-f9ec-4882-8973-5365ae99464f",
       "name": "TypeScript-With-AI",
       "url": "https://github.com/Hazrat-Ali9/TypeScript-With-AI",
       "oneLiner": "TypeScript With AI is a comprehensive engineering knowledge hub exploring how TypeScript can be used to design, develop, integrate, and scale intelligent software applications.",
@@ -201,13 +232,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
         "code",
+        "agents",
         "rag"
       ]
     },
     {
-      "id": "b1b37c18-3e5f-4461-a403-f048faf93523",
+      "id": "4f124157-c2f7-4054-b1fa-bec63d86d205",
       "name": "AI-Features-Third-Party-Integrations",
       "url": "https://github.com/Hazrat-Ali9/AI-Features-Third-Party-Integrations",
       "oneLiner": "AI Features & Third-Party Integrations is a comprehensive engineering knowledge hub focused on integrating artificial intelligence capabilities and external services into modern so",
@@ -224,7 +255,7 @@
       ]
     },
     {
-      "id": "32dbdaba-2a5b-45c4-ac00-0247a9fe4d11",
+      "id": "da156015-3bee-4c95-bde1-00cbb3b3a852",
       "name": "AI-Powered-Full-Stack-Project",
       "url": "https://github.com/Hazrat-Ali9/AI-Powered-Full-Stack-Project",
       "oneLiner": "AI-Powered Full-Stack Project is a comprehensive software engineering knowledge hub focused on designing and developing intelligent, scalable, secure, and production-oriented full-",
@@ -235,13 +266,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
+        "productivity",
         "rag",
-        "data",
-        "productivity"
+        "data"
       ]
     },
     {
-      "id": "e0f2917c-8a09-4d7f-8f08-be8788604dea",
+      "id": "024626a8-fc36-4ff9-85f0-c499112c78ae",
       "name": "AI-Coding-Agent-Fundamentals",
       "url": "https://github.com/Hazrat-Ali9/AI-Coding-Agent-Fundamentals",
       "oneLiner": "AI Coding Agent Fundamentals is a comprehensive educational repository dedicated to understanding the foundations, architectures, workflows, tools, and engineering principles behin",
@@ -252,9 +283,26 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
         "code",
+        "agents",
         "rag"
+      ]
+    },
+    {
+      "id": "e80f2302-228c-4821-87b1-1701cb1cafd6",
+      "name": "Dssh",
+      "url": "https://github.com/tasn/dssh",
+      "oneLiner": "dssh enables ssh sessions that survive network changes, dropped connections, and a laptop sleep.",
+      "description": "dssh enables ssh sessions that survive network changes, dropped connections, and a laptop sleep.\ndssh runs your normal ssh\n, so ~/.ssh/config\n, ProxyJump, keys, the agent\nand known_hosts work as usual. The server only needs sh\nand tmux (or screen,\nor zellij). It works with any ssh server (nothing to install), so there's no\nadditional daemon, no open ports, and no root required.\nTo use it, replace ",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "security"
       ]
     }
   ]
