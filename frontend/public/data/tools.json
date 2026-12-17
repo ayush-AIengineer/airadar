@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T16:47:30.771364+00:00",
-  "count": 18,
+  "generatedAt": "2026-12-17T12:31:25.436429+00:00",
+  "count": 11,
   "tools": [
     {
-      "id": "e9ba9e2f-5573-40e7-ac40-3b3788d5ab31",
+      "id": "e916ebda-afbe-49aa-8b71-8617994bcd4f",
       "name": "noleash",
       "url": "https://github.com/STARMEXXX/noleash",
       "oneLiner": "The strongest uncensored AI your computer can run.",
@@ -15,145 +15,114 @@
       "githubUrl": "https://github.com/STARMEXXX/noleash",
       "categories": [
         "code",
-        "agents",
-        "writing"
+        "writing",
+        "agents"
       ]
     },
     {
-      "id": "35ce1411-d409-420b-a240-df871e3cb516",
-      "name": "bimproxy-mcp",
-      "url": "https://github.com/bimproxy/bimproxy-mcp",
-      "oneLiner": "An MCP server and Revit add-in that give AI assistants such as Claude safe, anonymized access to the Revit model you have open.",
-      "description": "An MCP server and Revit add-in that give AI assistants such as Claude safe, anonymized access to the Revit model you have open. Free and open source (Apache-2.0), Windows only. Website: bimproxy.com.\nVersion 0.3.0. Revit 2027 is tested; Revit 2024, 2025 and 2026 are built but not tested in this release (see Support).\nYou ask your AI assistant a question about the model open in Revit (\"List the lev",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "2bab8168-9016-486b-b974-a58e55058496",
-      "name": "Hushfall",
-      "url": "https://sumosizedginger.github.io/Hushfall/",
-      "oneLiner": "The training yard is ten rooms and about ten minutes: moving, the sights, the guard, the lamp, loads and the wheel, each by doing it.",
-      "description": "New here? The training yard is ten rooms and about ten minutes: moving, the sights, the guard, the lamp, loads and the wheel, each by doing it. You cannot die in it, and you can leave whenever you like.\nThis is a release candidate, and nobody outside its maker has played it end to end: the numbers are first guesses and you are the first real test of them. Play a few maps on a difficulty you are co",
+      "id": "2797fc0c-c080-4195-8a51-50ba9f2e56d6",
+      "name": "New Day",
+      "url": "https://github.com/integrated-ee/newday-erp",
+      "oneLiner": "New Day is an ERP built so that AI agents can do the routine work while people supervise.",
+      "description": "New Day is an ERP built so that AI agents can do the routine work while people supervise. Every change is a typed command, posting is deterministic, and any command can be simulated before it commits, so a person or an agent sees what will happen before it happens. People work in a web app; agents use the same commands through MCP and REST, under the same rules.\nStatus: in active development, not ",
       "pricing": "free",
       "country": null,
       "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "44ebb2e8-a407-436b-a58f-b33f499935fd",
-      "name": "Relay",
-      "url": "https://relayhttp.com",
-      "oneLiner": "Relay is a fast, native, open source API client for Mac.",
-      "description": "Mission control for your APIs\nRelay is a fast, native, open source API client for Mac.\nGet the source codeEverything you want\nin an API client\nRelay has collections, environments, variables, auth presets, built-in GraphQL, SSE, websocket support, and just about all of the features you'd expect from a modern API client in 2026.\nImport requests from Postman, OpenCollection or OpenAPI, sync with git,",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
       "isOpenSource": true,
-      "githubUrl": null,
+      "githubUrl": "https://github.com/integrated-ee/newday-erp.git",
       "categories": [
-        "code",
-        "design"
+        "data",
+        "design",
+        "agents"
       ]
     },
     {
-      "id": "f93540b2-9169-4c63-9aaa-ca6a42d805c8",
-      "name": "Megareviewer",
-      "url": "https://github.com/markdorofeev/megareviewer",
-      "oneLiner": "megareviewer is a code review tool for GitHub and Bitbucket Cloud pull requests.",
-      "description": "megareviewer is a code review tool for GitHub and Bitbucket Cloud pull requests. It adds an AI review and a tour of the PR, runs on your machine, and uses the Claude Code, Codex or opencode you already have.\nNeeds Node 22.13 or later, and the GitHub CLI signed in or a GITHUB_TOKEN\n.\nnpx megareviewer https://github.com/owner/repo/pull/123\nThe PR opens in your browser. Press Request AI review to get",
+      "id": "6445c55e-fcaa-4e9d-951f-7c22876b6c12",
+      "name": "MyShell",
+      "url": "https://myshell.app/",
+      "oneLiner": "More than a terminal window.",
+      "description": "Shell workspace\nMore than a terminal window. Side-panel navigation, single or grid layout for one session or many at once, and saved scrollback that comes back when you relaunch.\nMyShell is a native desktop app for macOS, Windows, and Linux that brings your local shells and SSH connections together with offline help, a smart command composer, and an AI assistant. Help and tasks adapt to the OS on ",
       "pricing": "paid",
       "country": null,
       "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/owner/repo",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "writing"
+        "data",
+        "agents"
       ]
     },
     {
-      "id": "0b802128-2656-4c41-8113-c0284023c64b",
-      "name": "Phone Coding",
-      "url": "https://polyhelper.ai/phone-coding/",
-      "oneLiner": "Build a website, an app or any other project yourself, directly in the AI apps already on your phone.",
-      "description": "Phone Coding\nBuild a website, an app or any other project yourself, directly in the AI apps already on your phone.No middleman, no API keys, no computer. You work in Meta AI (and Muse), ChatGPT (and Dot), Grok (and GrokBot), Claude, Gemini and others, and you build from the phone alone. The method itself is free.\nThen lead several AIs as a team: one brief for all, a full version from each, they ch",
-      "pricing": "free",
+      "id": "3f191dce-2aa7-4b95-9132-76bb2afa3ccf",
+      "name": "Better Humanizer",
+      "url": "https://betterhumanizer.ai/",
+      "oneLiner": "Turn stiff outline drafts into natural seminar prose before you submit, with zero repository storage and a $29.",
+      "description": "Polish AI-Assisted Essays Without Breaking APA or MLA Citations\nTurn stiff outline drafts into natural seminar prose before you submit, with zero repository storage and a $29.90 120-Day Semester Pass that never auto-renews.\nHumanize AI text instantly · No login or sign-up · 1,500 words per run · 2 free runs/mo (+3 & Enhanced 2-Pass trial on sign-in) · Unlimited AI detection\n60,000 Priority Enhance",
+      "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "code",
-        "agents",
-        "design"
+        "writing",
+        "research"
       ]
     },
     {
-      "id": "bc0cc5ac-f57c-4829-b958-0169e23d8253",
-      "name": "Tokenkitty",
-      "url": "https://github.com/tokenkitty/tokenkitty",
-      "oneLiner": "Open-source, self-hosted dashboard for what your team spends on AI coding agents.",
-      "description": "Open-source, self-hosted dashboard for what your team spends on AI coding agents.\nYour team runs Claude Code, Codex, Cursor and Copilot: four bills, four dashboards. Tokenkitty shows who, which repo and which model is spending, and the cost per merged PR, in one place you host yourself.\nLive demo: https://tokenkitty-demo.duckdns.org. Sign in as viewer@acme.example\nwith the password tokenkitty-demo",
+      "id": "f9123953-6738-4a7c-94e5-e76092f0664e",
+      "name": "Anti-slop design skills tested on 1,100 AI-built pages",
+      "url": "https://github.com/dailydotdev/slop-bench",
+      "oneLiner": "We had AI build 1,100 websites to find out what actually stops AI slop.",
+      "description": "We had AI build 1,100 websites to find out what actually stops AI slop.\nMost AI-built sites look the same: purple gradients, pill badges over the headline, made-up stats. Plenty of skills promise to fix that. We tested 18 of them in Claude Code and OpenAI's Codex, plus a run with no skill and a run with a single line of text. Every setup built the same 5 pages, 5 times each, and every page went th",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "agents"
+      ]
+    },
+    {
+      "id": "93d0c62f-53da-43f3-a058-f8cbdd58eaa6",
+      "name": "PocketContext",
+      "url": "https://www.pocketcontext.com/demo/",
+      "oneLiner": "When you mark a card Ready in Crew (or dictate it in Grok Bot), Crew fires a single webhook to your dispatcher bot — waking the assigned specialist automatically without keeping an",
+      "description": "Assign a task, lock your phone\nWhen you mark a card Ready in Crew (or dictate it in Grok Bot), Crew fires a single webhook to your dispatcher bot — waking the assigned specialist automatically without keeping any app open.\nInteractive Preview · Drop + Crew + Grok Bot\nClick through the 10 key moments from our 2-minute mobile walkthrough — or click the video phone right next to the screenshots to wa",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/tokenkitty/tokenkitty.git",
-      "categories": [
-        "code",
-        "agents",
-        "security"
-      ]
-    },
-    {
-      "id": "307eed61-6a7c-4039-9c40-e4869a723f3b",
-      "name": "Pair With Me",
-      "url": "https://pairwithme.dev/",
-      "oneLiner": "Live pair programming for people who still type their own code.",
-      "description": "Live pair programming for people who still type their own code.\nEdit the same project at the same time, each in your own editor.\nInstall Pair With Me\nFor VS Code, Cursor, VSCodium, and IntelliJ-platform IDEs like IntelliJ IDEA and PyCharm. macOS, Linux and Windows. $10/mo after a 14-day free trial.\nYour own editor\nYour keybindings, theme and plugins stay as they are. Nobody switches tools to pair.",
-      "pricing": "free_trial",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code"
-      ]
-    },
-    {
-      "id": "8b264e50-79a1-454a-9909-f5ff483eea64",
-      "name": "Volvoxcode",
-      "url": "https://github.com/ivere27/volvoxcode",
-      "oneLiner": "A lightweight, local-first terminal AI workspace & coding agent — use local LLMs, OpenAI/Anthropic-compatible APIs (DeepSeek, OpenRouter, Ollama, etc.",
-      "description": "A lightweight, local-first terminal AI workspace & coding agent — use local LLMs, OpenAI/Anthropic-compatible APIs (DeepSeek, OpenRouter, Ollama, etc.), or your existing AI web subscriptions (gemini-web\n, claude-web\n, chatgpt-web\n) right from your terminal.\nRun vxc\nstandalone for daily chat, AST-aware code reviews, and sandboxed coding tasks — or pair it alongside Claude Code, Codex, and Antigravi",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "code",
-        "agents",
-        "productivity"
+        "design",
+        "agents"
       ]
     },
     {
-      "id": "ee7e9b4b-19b2-4d7a-bbde-5223feada278",
+      "id": "ae208dbe-72b9-4564-9ea5-c4fc59ffd461",
+      "name": "Dx it",
+      "url": "https://github.com/mrsachindixit/dxit",
+      "oneLiner": "Local codebase intelligence for AI coding tools—and the developers who use them.",
+      "description": "Local codebase intelligence for AI coding tools—and the developers who use them.\nAI coding tools (Claude Code, OpenCode, Copilot CLI) need a lot of information about your code before they can change it safely: what calls this method, what implements this interface, which other repositories depend on this file, which files usually change together, which tests to run, and why the build failed. Today",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/mrsachindixit/dxit",
+      "categories": [
+        "code",
+        "writing",
+        "data"
+      ]
+    },
+    {
+      "id": "67a90c07-4fc3-4994-960f-8ba65d0e853b",
       "name": "nostrface",
       "url": "https://github.com/nostrface/nostrface",
       "oneLiner": "A Nostr-native, censorship-resistant discovery and coordination layer for open-weight AI models.",
@@ -165,12 +134,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "security",
-        "design"
+        "design",
+        "security"
       ]
     },
     {
-      "id": "41f2b217-69ad-41c7-94aa-eca8f7b2521a",
+      "id": "84facd2e-e4ae-4705-b9a1-a048d5c1c8b9",
       "name": "local-llm-chat-ui",
       "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
       "oneLiner": "A portable Windows app that turns any .",
@@ -181,51 +150,32 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
+        "data",
         "design",
-        "data"
+        "agents"
       ]
     },
     {
-      "id": "7cf55336-df6b-400a-b280-fbaeb6798f60",
-      "name": "AiFrameGenerator",
-      "url": "https://github.com/bozsi-debug/AiFrameGenerator",
-      "oneLiner": "AI frame generation for any window on Windows.",
-      "description": "AI frame generation for any window on Windows. Play a film in your browser, pick its window, and RIFE adds the in-between frames on your graphics card, up to 200 FPS. The browser keeps the sound, subtitles and controls. Everything runs locally.\nDownload the latest release · Quick start · Benchmark · Build from source · Results · License\nNew in 1.3: FSR 1 sharpening on any graphics card, with a 0–2",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/bozsi-debug/AiFrameGenerator.git",
-      "categories": [
-        "code",
-        "video",
-        "audio"
-      ]
-    },
-    {
-      "id": "511a80f4-89ba-4c9c-9f96-ef2b12f59f04",
-      "name": "AI-Feature-Engineering",
-      "url": "https://github.com/Hazrat-Ali9/AI-Feature-Engineering",
-      "oneLiner": "AI Feature Engineering is a comprehensive knowledge hub exploring how artificial intelligence capabilities are transformed into practical, reliable, scalable, and production-ready ",
-      "description": "AI Feature Engineering is a comprehensive knowledge hub exploring how artificial intelligence capabilities are transformed into practical, reliable, scalable, and production-ready features within modern software applications.\nModern applications increasingly integrate AI capabilities such as intelligent search, recommendation systems, conversational assistants, predictive analytics, automated docu",
+      "id": "da9e7bdc-df6c-4c3d-a3c3-baa431813d10",
+      "name": "Atacama 1",
+      "url": "https://atacama.sh/app",
+      "oneLiner": "Ask a question, check a calculation or turn on web search.",
+      "description": "Ask a question, check a calculation or turn on web search.\nLoading…\nSign in to sync history across devices.\nAtacama is still in early development. Expect mistakes even on simple questions. It can sound certain when it’s completely wrong.\nDon’t rely on it for anything important.\nYou must be at least 13. If you’re under 18, ask a parent or guardian for permission first.\nAtacama 1 answers questions. ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
-        "rag",
-        "data"
+        "code"
       ]
     },
     {
-      "id": "76d7ba48-f9ec-4882-8973-5365ae99464f",
-      "name": "TypeScript-With-AI",
-      "url": "https://github.com/Hazrat-Ali9/TypeScript-With-AI",
-      "oneLiner": "TypeScript With AI is a comprehensive engineering knowledge hub exploring how TypeScript can be used to design, develop, integrate, and scale intelligent software applications.",
-      "description": "TypeScript With AI is a comprehensive engineering knowledge hub exploring how TypeScript can be used to design, develop, integrate, and scale intelligent software applications.\nThis repository connects modern TypeScript development with artificial intelligence, machine learning APIs, large language models (LLMs), AI agents, retrieval-augmented generation (RAG), and automated workflows.\nIt focuses ",
+      "id": "b298eb68-0e1f-47b8-a3d1-9204346fb682",
+      "name": "Ritto AI",
+      "url": "https://ritto.ai",
+      "oneLiner": "The row you demonstrated is everything Ritto AI needs to learn.",
+      "description": "One customer sheet, from one row to all of them\nThe row you demonstrated is everything Ritto AI needs to learn.\nThe same steps, one file after another\nEach finished row is marked as entered. Anything unusual stops for you first.\nWork through one file as usual. Ritto AI finds what changes, finds the rest of the same work, and completes each one the same way.\nRitto runs on desktop. Download and inst",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -233,76 +183,8 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "agents",
-        "rag"
-      ]
-    },
-    {
-      "id": "4f124157-c2f7-4054-b1fa-bec63d86d205",
-      "name": "AI-Features-Third-Party-Integrations",
-      "url": "https://github.com/Hazrat-Ali9/AI-Features-Third-Party-Integrations",
-      "oneLiner": "AI Features & Third-Party Integrations is a comprehensive engineering knowledge hub focused on integrating artificial intelligence capabilities and external services into modern so",
-      "description": "AI Features & Third-Party Integrations is a comprehensive engineering knowledge hub focused on integrating artificial intelligence capabilities and external services into modern software applications.\nModern applications increasingly depend on more than standalone functionality. They connect to AI models, cloud platforms, payment gateways, communication services, authentication providers, business",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "rag",
-        "data"
-      ]
-    },
-    {
-      "id": "da156015-3bee-4c95-bde1-00cbb3b3a852",
-      "name": "AI-Powered-Full-Stack-Project",
-      "url": "https://github.com/Hazrat-Ali9/AI-Powered-Full-Stack-Project",
-      "oneLiner": "AI-Powered Full-Stack Project is a comprehensive software engineering knowledge hub focused on designing and developing intelligent, scalable, secure, and production-oriented full-",
-      "description": "AI-Powered Full-Stack Project is a comprehensive software engineering knowledge hub focused on designing and developing intelligent, scalable, secure, and production-oriented full-stack applications powered by Artificial Intelligence.\nTraditional full-stack development connects frontend interfaces, backend services, APIs, and databases. AI-powered full-stack engineering extends this architecture b",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "productivity",
-        "rag",
-        "data"
-      ]
-    },
-    {
-      "id": "024626a8-fc36-4ff9-85f0-c499112c78ae",
-      "name": "AI-Coding-Agent-Fundamentals",
-      "url": "https://github.com/Hazrat-Ali9/AI-Coding-Agent-Fundamentals",
-      "oneLiner": "AI Coding Agent Fundamentals is a comprehensive educational repository dedicated to understanding the foundations, architectures, workflows, tools, and engineering principles behin",
-      "description": "AI Coding Agent Fundamentals is a comprehensive educational repository dedicated to understanding the foundations, architectures, workflows, tools, and engineering principles behind AI-powered software development agents.\nAI coding agents go beyond traditional code completion. They can interpret software requirements, inspect codebases, plan implementation steps, use external tools, modify files, ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "rag"
-      ]
-    },
-    {
-      "id": "e80f2302-228c-4821-87b1-1701cb1cafd6",
-      "name": "Dssh",
-      "url": "https://github.com/tasn/dssh",
-      "oneLiner": "dssh enables ssh sessions that survive network changes, dropped connections, and a laptop sleep.",
-      "description": "dssh enables ssh sessions that survive network changes, dropped connections, and a laptop sleep.\ndssh runs your normal ssh\n, so ~/.ssh/config\n, ProxyJump, keys, the agent\nand known_hosts work as usual. The server only needs sh\nand tmux (or screen,\nor zellij). It works with any ssh server (nothing to install), so there's no\nadditional daemon, no open ports, and no root required.\nTo use it, replace ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "security"
+        "design",
+        "marketing"
       ]
     }
   ]
