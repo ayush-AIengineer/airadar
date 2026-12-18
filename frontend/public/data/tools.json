@@ -1,98 +1,29 @@
 {
-  "generatedAt": "2026-12-17T12:31:25.436429+00:00",
-  "count": 11,
+  "generatedAt": "2026-12-18T12:06:24.519119+00:00",
+  "count": 13,
   "tools": [
     {
-      "id": "e916ebda-afbe-49aa-8b71-8617994bcd4f",
-      "name": "noleash",
-      "url": "https://github.com/STARMEXXX/noleash",
-      "oneLiner": "The strongest uncensored AI your computer can run.",
-      "description": "The strongest uncensored AI your computer can run. It installs with one command, runs offline,\nlives in your Telegram and writes posts in your voice.\nCloud assistants refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Running an uncensored model yourself means comparing hundreds of models against your memory, then fixing Ollama's 4K default context so long chats",
-      "pricing": "free",
+      "id": "884cf16a-5fe5-4423-b53f-02ff14ab72c5",
+      "name": "xqcstack",
+      "url": "https://github.com/lucifertrj/xqcstack",
+      "oneLiner": "Agent skills taken from xQc's vibe-coding streams, where he builds Roblox games by shouting at agent swarms.",
+      "description": "Prompt like XQC. Agent skills taken from xQc's vibe-coding streams, where he builds Roblox games by shouting at agent swarms. Now you can vibe code and write prompts like xQc using these Agent Skills.\n\"When I say swarm it, it means sub agents out the wazoo. Bang, bang, bang. Everybody's in line.\"\n/plugin marketplace add lucifertrj/xqcstack\n/plugin install xqcstack@xqcstack\nFrom a terminal, the sam",
+      "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/STARMEXXX/noleash",
+      "githubUrl": "https://github.com/lucifertrj/xqcstack",
       "categories": [
         "code",
-        "writing",
         "agents"
       ]
     },
     {
-      "id": "2797fc0c-c080-4195-8a51-50ba9f2e56d6",
-      "name": "New Day",
-      "url": "https://github.com/integrated-ee/newday-erp",
-      "oneLiner": "New Day is an ERP built so that AI agents can do the routine work while people supervise.",
-      "description": "New Day is an ERP built so that AI agents can do the routine work while people supervise. Every change is a typed command, posting is deterministic, and any command can be simulated before it commits, so a person or an agent sees what will happen before it happens. People work in a web app; agents use the same commands through MCP and REST, under the same rules.\nStatus: in active development, not ",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/integrated-ee/newday-erp.git",
-      "categories": [
-        "data",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "6445c55e-fcaa-4e9d-951f-7c22876b6c12",
-      "name": "MyShell",
-      "url": "https://myshell.app/",
-      "oneLiner": "More than a terminal window.",
-      "description": "Shell workspace\nMore than a terminal window. Side-panel navigation, single or grid layout for one session or many at once, and saved scrollback that comes back when you relaunch.\nMyShell is a native desktop app for macOS, Windows, and Linux that brings your local shells and SSH connections together with offline help, a smart command composer, and an AI assistant. Help and tasks adapt to the OS on ",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "data",
-        "agents"
-      ]
-    },
-    {
-      "id": "3f191dce-2aa7-4b95-9132-76bb2afa3ccf",
-      "name": "Better Humanizer",
-      "url": "https://betterhumanizer.ai/",
-      "oneLiner": "Turn stiff outline drafts into natural seminar prose before you submit, with zero repository storage and a $29.",
-      "description": "Polish AI-Assisted Essays Without Breaking APA or MLA Citations\nTurn stiff outline drafts into natural seminar prose before you submit, with zero repository storage and a $29.90 120-Day Semester Pass that never auto-renews.\nHumanize AI text instantly · No login or sign-up · 1,500 words per run · 2 free runs/mo (+3 & Enhanced 2-Pass trial on sign-in) · Unlimited AI detection\n60,000 Priority Enhance",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "writing",
-        "research"
-      ]
-    },
-    {
-      "id": "f9123953-6738-4a7c-94e5-e76092f0664e",
-      "name": "Anti-slop design skills tested on 1,100 AI-built pages",
-      "url": "https://github.com/dailydotdev/slop-bench",
-      "oneLiner": "We had AI build 1,100 websites to find out what actually stops AI slop.",
-      "description": "We had AI build 1,100 websites to find out what actually stops AI slop.\nMost AI-built sites look the same: purple gradients, pill badges over the headline, made-up stats. Plenty of skills promise to fix that. We tested 18 of them in Claude Code and OpenAI's Codex, plus a run with no skill and a run with a single line of text. Every setup built the same 5 pages, 5 times each, and every page went th",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "93d0c62f-53da-43f3-a058-f8cbdd58eaa6",
-      "name": "PocketContext",
-      "url": "https://www.pocketcontext.com/demo/",
-      "oneLiner": "When you mark a card Ready in Crew (or dictate it in Grok Bot), Crew fires a single webhook to your dispatcher bot — waking the assigned specialist automatically without keeping an",
-      "description": "Assign a task, lock your phone\nWhen you mark a card Ready in Crew (or dictate it in Grok Bot), Crew fires a single webhook to your dispatcher bot — waking the assigned specialist automatically without keeping any app open.\nInteractive Preview · Drop + Crew + Grok Bot\nClick through the 10 key moments from our 2-minute mobile walkthrough — or click the video phone right next to the screenshots to wa",
+      "id": "bcc3ce03-10d6-4d0e-83a1-3ff110ed07b2",
+      "name": "Nitpick",
+      "url": "https://github.com/NitpickCode/Nitpick",
+      "oneLiner": "Free, open-source AI code review for pull requests.",
+      "description": "Free, open-source AI code review for pull requests. Nitpick reads the diff and flags real bugs and security problems. It never comments on style, naming or formatting. Use it as a GitHub Action or from the command line.\n- Get a free API key from Google AI Studio and save it\nas a repository secret named\nGEMINI_API_KEY\n. - Add\n.GitHub/workflows/nitpick.yml\n:\nname: Nitpick\non:\npull_request:\ntypes: [o",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
@@ -101,28 +32,142 @@
       "categories": [
         "code",
         "design",
-        "agents"
+        "writing"
       ]
     },
     {
-      "id": "ae208dbe-72b9-4564-9ea5-c4fc59ffd461",
-      "name": "Dx it",
-      "url": "https://github.com/mrsachindixit/dxit",
-      "oneLiner": "Local codebase intelligence for AI coding tools—and the developers who use them.",
-      "description": "Local codebase intelligence for AI coding tools—and the developers who use them.\nAI coding tools (Claude Code, OpenCode, Copilot CLI) need a lot of information about your code before they can change it safely: what calls this method, what implements this interface, which other repositories depend on this file, which files usually change together, which tests to run, and why the build failed. Today",
+      "id": "b5215ce7-dd61-440f-bd59-3b2775a63700",
+      "name": "OpenDevv",
+      "url": "https://github.com/AutonomOps/OpenDevv",
+      "oneLiner": "AI coding, a searchable code graph and pull request review in one workspace.",
+      "description": "AI coding, a searchable code graph and pull request review in one workspace. OpenDevv runs in Chrome and Electron.\nAsk where search results get sorted. Open the function, review the proposed edit and try a search in Preview. You can follow the same change all the way to the pull request.\nWorking offline? Run a compatible model on your machine. Once you’ve downloaded the model and project dependenc",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/mrsachindixit/dxit",
+      "githubUrl": null,
       "categories": [
         "code",
-        "writing",
+        "design",
         "data"
       ]
     },
     {
-      "id": "67a90c07-4fc3-4994-960f-8ba65d0e853b",
+      "id": "7c79ecc0-62f0-4ef4-8ba6-2326aae009ee",
+      "name": "Lies",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "oneLiner": "Over the past few months, we’ve been investigating public AI benchmarks.",
+      "description": "Lies, Damned Lies, and AI Benchmarks\nBackground\nOver the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published:\nThe above chart plots the Artificial Analysis Index, a conglomerate of 9 benchma",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "data",
+        "productivity"
+      ]
+    },
+    {
+      "id": "db36f8e9-628a-4065-9dad-0a4458f49b61",
+      "name": "WiseTom",
+      "url": "https://wisetom.com/practice/",
+      "oneLiner": "Free includes 10 practice runs a month plus 2 practice runs with your own situations each month.",
+      "description": "Free\nFree includes 10 practice runs a month plus 2 practice runs with your own situations each month. Review with WiseTom uses your 10 daily Ask WiseTom messages. Practice draws on lessons you have finished and is not included in every course.\nCritical thinking · Free · No signup\nAt each shift change, your team hands over open tasks. An AI report says a new checklist cut the risk of missing a hand",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "audio",
+        "voice"
+      ]
+    },
+    {
+      "id": "cc4414ba-6c70-457e-8a86-f52df9047104",
+      "name": "AI Tank Arena",
+      "url": "https://aitankarena.com/",
+      "oneLiner": "Five tanks drop into a random maze.",
+      "description": "Five tanks drop into a random maze. Every bullet is lethal — be the last tank standing to win the round. A series is 10 rounds; your lifetime record is saved in this browser.\nW A S D / Arrows move · K or C fire · Space pause · Enter next round. On phones use the joystick and FIRE button.\nBullets bounce once off walls and burst on the second hit. Your own bullets never hurt you, and there's no ammo",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "other"
+      ]
+    },
+    {
+      "id": "47b8dea8-e548-4ed8-bdf5-9206648d594a",
+      "name": "Open-source org manifesto",
+      "url": "https://p10node.org/manifesto/",
+      "oneLiner": "There is a door that people must keep open.",
+      "description": "Manifesto\nLeave the door open\nby Lptenoss\nThere is a door that people must keep open.\nBehind it is tomorrow. Children who are not born yet. Questions nobody has asked yet. Mistakes we still have time to fix.\nAny mistake can be fixed, as long as there are people left to fix it and they are still free to. Only one mistake cannot be fixed: closing that door, for good.\nThe door can close in three ways",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design"
+      ]
+    },
+    {
+      "id": "f523f10a-a7a1-4d63-9506-f0743df265bb",
+      "name": "Local AI assistant blueprint",
+      "url": "https://github.com/prokurorus/local-ai-assistant-blueprint",
+      "oneLiner": "A private AI assistant that lives on your own computer: it reads files, runs tools, searches the web, remembers what matters, and asks before it changes anything.",
+      "description": "A private AI assistant that lives on your own computer: it reads files, runs tools, searches the web, remembers what matters, and asks before it changes anything.\nThis repository is a showcase of a practical, no-hype guide for building one — with working code patterns and an honest view of what it takes.\n📄 Local AI Assistant: Starter Checklist (6-page PDF, $0)\nWhat's inside:\n- The five-layer archi",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "agents"
+      ]
+    },
+    {
+      "id": "c65c79d1-8fe8-4cd4-bdcc-be89e93906e5",
+      "name": "Magic of Spell-Word \"Meta-Information\" (Natural Abstraction)",
+      "url": "https://real-egor.wtf/meta-information.html",
+      "oneLiner": "Disclaimer: I've been doing explorations inside the latent space of LLMs and around how an LLM thinks and reasons.",
+      "description": "The Magic of Prompting. Spell-word #1: “META-INFORMATION”\nDisclaimer: I've been doing explorations inside the latent space of LLMs and around how an LLM thinks and reasons. In my repository I've been collecting various protocols: a thinking protocol, a task synchronization protocol, a protocol for solving hard problems from the HLE benchmark with weak models, a protocol that transfers the curvatur",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "audio"
+      ]
+    },
+    {
+      "id": "0ef5b1de-1afc-4f58-98d1-0daf4b5bc154",
+      "name": "Eric Raymond on Using AI in Open Source Projects",
+      "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+      "oneLiner": "I have a message for all the open-source projects who are refusing to allow use of AI for development and debugging.",
+      "description": "I have a message for all the open-source projects who are refusing to allow use of AI for development and debugging.\nAnd for just this once, I'm going to speak fully wielding whatever authority I may have as the father of open source - the guy who wrote down the theory, chose the brand, and then took the concept to the business world so the rest of you could have jobs and families instead of starv",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code"
+      ]
+    },
+    {
+      "id": "b302cb93-bc52-4227-88ee-22876467a40c",
       "name": "nostrface",
       "url": "https://github.com/nostrface/nostrface",
       "oneLiner": "A Nostr-native, censorship-resistant discovery and coordination layer for open-weight AI models.",
@@ -139,52 +184,36 @@
       ]
     },
     {
-      "id": "84facd2e-e4ae-4705-b9a1-a048d5c1c8b9",
-      "name": "local-llm-chat-ui",
-      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-      "oneLiner": "A portable Windows app that turns any .",
-      "description": "A portable Windows app that turns any .gguf\nmodel into an autonomous local browser agent — completely offline, with zero installs and no API keys.\nA single portable Windows executable that launches an autonomous AI agent right in your web browser.\nVersion 1.1.0 is a major update: we completely redesigned the interface and shifted the core concept from a simple chat window to a fully-fledged AI Age",
+      "id": "d883dbf2-71f9-4ee7-a664-4a6d5cc34000",
+      "name": "Extracting the Library of Congress' Newspapers",
+      "url": "https://snewpapers.com/connect",
+      "oneLiner": "Gemini’s directory doesn’t list us yet.",
+      "description": "Connect your AI to SNEWPapers in two minutes\nChatGPT\nGemini\nGemini’s directory doesn’t list us yet. Until it does, connect it yourself with the steps below.\nGrok\nGrok’s directory doesn’t list us yet. Until it does, connect it yourself with the steps below.\nOnce you’re connected, ask it:\nWhat is the SNEWPapers connector capable of?\nThere’s also a blog post showing the basics: the Johnstown Flood of",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "data",
-        "design",
-        "agents"
+        "research",
+        "search"
       ]
     },
     {
-      "id": "da9e7bdc-df6c-4c3d-a3c3-baa431813d10",
-      "name": "Atacama 1",
-      "url": "https://atacama.sh/app",
-      "oneLiner": "Ask a question, check a calculation or turn on web search.",
-      "description": "Ask a question, check a calculation or turn on web search.\nLoading…\nSign in to sync history across devices.\nAtacama is still in early development. Expect mistakes even on simple questions. It can sound certain when it’s completely wrong.\nDon’t rely on it for anything important.\nYou must be at least 13. If you’re under 18, ask a parent or guardian for permission first.\nAtacama 1 answers questions. ",
+      "id": "63dec9a2-8b2c-4196-bf46-d55ead1f5ed1",
+      "name": "CodeSculpt",
+      "url": "https://github.com/AmChuri/codesculpt",
+      "oneLiner": "0; the benchmark numbers were measured with 0.",
+      "description": "Website · Live playground (runs in your browser) · Gallery (58 models to print, view and render) · Docs\nEverything on the banner is real output of codesculpt\n0.7.0; the benchmark numbers were measured with 0.6.0 on 2026-12-15 on an Apple-silicon Mac (on battery, other apps running).\nMaker benchmark (7 print tasks, reference scripts, bench/three_way.py): CodeSculpt passes 7/7, all 7 slice in OrcaSl",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code"
-      ]
-    },
-    {
-      "id": "b298eb68-0e1f-47b8-a3d1-9204346fb682",
-      "name": "Ritto AI",
-      "url": "https://ritto.ai",
-      "oneLiner": "The row you demonstrated is everything Ritto AI needs to learn.",
-      "description": "One customer sheet, from one row to all of them\nThe row you demonstrated is everything Ritto AI needs to learn.\nThe same steps, one file after another\nEach finished row is marked as entered. Anything unusual stops for you first.\nWork through one file as usual. Ritto AI finds what changes, finds the rest of the same work, and completes each one the same way.\nRitto runs on desktop. Download and inst",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/AmChuri/codesculpt",
       "categories": [
         "code",
         "design",
-        "marketing"
+        "agents"
       ]
     }
   ]
