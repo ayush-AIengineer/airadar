@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T12:06:24.519119+00:00",
-  "count": 13,
+  "generatedAt": "2026-12-19T11:35:48.317317+00:00",
+  "count": 12,
   "tools": [
     {
-      "id": "884cf16a-5fe5-4423-b53f-02ff14ab72c5",
+      "id": "33951b03-dde1-4c3c-a3b4-5ff87f778e96",
       "name": "xqcstack",
       "url": "https://github.com/lucifertrj/xqcstack",
       "oneLiner": "Agent skills taken from xQc's vibe-coding streams, where he builds Roblox games by shouting at agent swarms.",
@@ -14,12 +14,29 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/lucifertrj/xqcstack",
       "categories": [
-        "code",
-        "agents"
+        "agents",
+        "code"
       ]
     },
     {
-      "id": "bcc3ce03-10d6-4d0e-83a1-3ff110ed07b2",
+      "id": "b6304502-62dd-4019-9cac-2b975c556c3f",
+      "name": "ai-motion-studio",
+      "url": "https://github.com/gmidave/ai-motion-studio",
+      "oneLiner": "Turn Codex, Claude Code, or Cursor into a studio-grade motion graphics, 3D, VFX, editing, and audio pipeline — curated and maintained by @GMIDave.",
+      "description": "Turn Codex, Claude Code, or Cursor into a studio-grade motion graphics, 3D, VFX, editing, and audio pipeline — curated and maintained by @GMIDave.\nInstead of vendoring 38 conflicting, multi-gigabyte repositories (Node, Python, C/C++, Rust, Electron, CUDA, and mixed GPL/non-commercial licenses) into one bloated repo, AI Motion Studio gives your coding agent a single clean control plane:\n- Agent rou",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/gmidave/ai-motion-studio.git",
+      "categories": [
+        "code",
+        "voice",
+        "video"
+      ]
+    },
+    {
+      "id": "221f4f97-4729-45b7-9a71-f94eda73b03b",
       "name": "Nitpick",
       "url": "https://github.com/NitpickCode/Nitpick",
       "oneLiner": "Free, open-source AI code review for pull requests.",
@@ -31,12 +48,12 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "writing"
+        "writing",
+        "design"
       ]
     },
     {
-      "id": "b5215ce7-dd61-440f-bd59-3b2775a63700",
+      "id": "c2000ddf-1216-4422-be41-c619ee207e64",
       "name": "OpenDevv",
       "url": "https://github.com/AutonomOps/OpenDevv",
       "oneLiner": "AI coding, a searchable code graph and pull request review in one workspace.",
@@ -47,82 +64,17 @@
       "isOpenSource": true,
       "githubUrl": null,
       "categories": [
-        "code",
-        "design",
-        "data"
-      ]
-    },
-    {
-      "id": "7c79ecc0-62f0-4ef4-8ba6-2326aae009ee",
-      "name": "Lies",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "oneLiner": "Over the past few months, we’ve been investigating public AI benchmarks.",
-      "description": "Lies, Damned Lies, and AI Benchmarks\nBackground\nOver the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published:\nThe above chart plots the Artificial Analysis Index, a conglomerate of 9 benchma",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
         "data",
-        "productivity"
-      ]
-    },
-    {
-      "id": "db36f8e9-628a-4065-9dad-0a4458f49b61",
-      "name": "WiseTom",
-      "url": "https://wisetom.com/practice/",
-      "oneLiner": "Free includes 10 practice runs a month plus 2 practice runs with your own situations each month.",
-      "description": "Free\nFree includes 10 practice runs a month plus 2 practice runs with your own situations each month. Review with WiseTom uses your 10 daily Ask WiseTom messages. Practice draws on lessons you have finished and is not included in every course.\nCritical thinking · Free · No signup\nAt each shift change, your team hands over open tasks. An AI report says a new checklist cut the risk of missing a hand",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "audio",
-        "voice"
-      ]
-    },
-    {
-      "id": "cc4414ba-6c70-457e-8a86-f52df9047104",
-      "name": "AI Tank Arena",
-      "url": "https://aitankarena.com/",
-      "oneLiner": "Five tanks drop into a random maze.",
-      "description": "Five tanks drop into a random maze. Every bullet is lethal — be the last tank standing to win the round. A series is 10 rounds; your lifetime record is saved in this browser.\nW A S D / Arrows move · K or C fire · Space pause · Enter next round. On phones use the joystick and FIRE button.\nBullets bounce once off walls and burst on the second hit. Your own bullets never hurt you, and there's no ammo",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "other"
-      ]
-    },
-    {
-      "id": "47b8dea8-e548-4ed8-bdf5-9206648d594a",
-      "name": "Open-source org manifesto",
-      "url": "https://p10node.org/manifesto/",
-      "oneLiner": "There is a door that people must keep open.",
-      "description": "Manifesto\nLeave the door open\nby Lptenoss\nThere is a door that people must keep open.\nBehind it is tomorrow. Children who are not born yet. Questions nobody has asked yet. Mistakes we still have time to fix.\nAny mistake can be fixed, as long as there are people left to fix it and they are still free to. Only one mistake cannot be fixed: closing that door, for good.\nThe door can close in three ways",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
         "code",
         "design"
       ]
     },
     {
-      "id": "f523f10a-a7a1-4d63-9506-f0743df265bb",
-      "name": "Local AI assistant blueprint",
-      "url": "https://github.com/prokurorus/local-ai-assistant-blueprint",
-      "oneLiner": "A private AI assistant that lives on your own computer: it reads files, runs tools, searches the web, remembers what matters, and asks before it changes anything.",
-      "description": "A private AI assistant that lives on your own computer: it reads files, runs tools, searches the web, remembers what matters, and asks before it changes anything.\nThis repository is a showcase of a practical, no-hype guide for building one — with working code patterns and an honest view of what it takes.\n📄 Local AI Assistant: Starter Checklist (6-page PDF, $0)\nWhat's inside:\n- The five-layer archi",
+      "id": "9aa18da4-268e-4685-93b0-9cf0de3a8a9d",
+      "name": "Ottu",
+      "url": "https://aruvisoft.in/ottu",
+      "oneLiner": "Copy a password, paste it into an AI chat by mistake: Ottu pastes a redacted placeholder instead.",
+      "description": "Copy a password, paste it into an AI chat by mistake: Ottu pastes a redacted placeholder instead. A menu bar clipboard manager that keeps what you copy on your Mac.\nFree. No account. No card.Version 1.0.5 · 9 MB · Universal Binary\nOr install via Homebrewbrew install --cask aruvisoft-hq/tap/aruvisoft-ottuIf Homebrew says the tap is untrusted, run brew trust aruvisoft-hq/tap first.\nFirst launch: mac",
       "pricing": "paid",
       "country": null,
       "quality": 25,
@@ -130,90 +82,127 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "agents"
+        "image",
+        "security"
       ]
     },
     {
-      "id": "c65c79d1-8fe8-4cd4-bdcc-be89e93906e5",
-      "name": "Magic of Spell-Word \"Meta-Information\" (Natural Abstraction)",
-      "url": "https://real-egor.wtf/meta-information.html",
-      "oneLiner": "Disclaimer: I've been doing explorations inside the latent space of LLMs and around how an LLM thinks and reasons.",
-      "description": "The Magic of Prompting. Spell-word #1: “META-INFORMATION”\nDisclaimer: I've been doing explorations inside the latent space of LLMs and around how an LLM thinks and reasons. In my repository I've been collecting various protocols: a thinking protocol, a task synchronization protocol, a protocol for solving hard problems from the HLE benchmark with weak models, a protocol that transfers the curvatur",
+      "id": "a3b28c94-7c80-4ebb-9211-b62956420d63",
+      "name": "Ctrl+Why",
+      "url": "https://ctrlwhy.web.app",
+      "oneLiner": "Put the cursor on any line and see the decision behind it: the reason in your team's exact words from commits, pull requests and reviews, what was rejected, and who decided.",
+      "description": "Ctrl+Z undoes. Ctrl+Y redoes. Ctrl+Why tells you why.\nPut the cursor on any line and see the decision behind it: the reason in your team's exact words from commits, pull requests and reviews, what was rejected, and who decided. Before you or your coding agent undo it.\nLocal and free. No account, no API key, no telemetry.\nThe decision behind any line, in the words of whoever made it.\nThe decision s",
       "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
-        "design",
-        "audio"
-      ]
-    },
-    {
-      "id": "0ef5b1de-1afc-4f58-98d1-0daf4b5bc154",
-      "name": "Eric Raymond on Using AI in Open Source Projects",
-      "url": "https://twitter.com/esrtweet/status/2133715280073244967",
-      "oneLiner": "I have a message for all the open-source projects who are refusing to allow use of AI for development and debugging.",
-      "description": "I have a message for all the open-source projects who are refusing to allow use of AI for development and debugging.\nAnd for just this once, I'm going to speak fully wielding whatever authority I may have as the father of open source - the guy who wrote down the theory, chose the brand, and then took the concept to the business world so the rest of you could have jobs and families instead of starv",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
+        "data",
+        "agents",
         "code"
       ]
     },
     {
-      "id": "b302cb93-bc52-4227-88ee-22876467a40c",
-      "name": "nostrface",
-      "url": "https://github.com/nostrface/nostrface",
-      "oneLiner": "A Nostr-native, censorship-resistant discovery and coordination layer for open-weight AI models.",
-      "description": "nostrface.co · Discover · Swarm · 3D Galaxy · CLI & Node · Donate · @nostrface\nA Nostr-native, censorship-resistant discovery and coordination layer for open-weight AI models. Publish and discover verified BitTorrent magnets via signed NIP-35 (kind 2003) events; actual file transfer is BitTorrent — BEP-52 hybrid v1+v2 torrents moved peer-to-peer by the built-in engine (trackers + DHT), with web se",
-      "pricing": "unknown",
+      "id": "a30baac3-1682-4609-9aae-f6c786a95009",
+      "name": "Ocean freight benchmarks",
+      "url": "https://btob-gogo.com/charges",
+      "oneLiner": "Free days and daily rates are different for every carrier and every country.",
+      "description": "Demurrage, detention and THC amounts 2026 — by carrier, with a day-count calculator\nFree days and daily rates are different for every carrier and every country. This page puts the amounts that were read from the carriers' own notices side by side and lets you count the days yourself.\n- Korea import free time on the published tariffs is 10 days (Maersk, Hapag-Lloyd) or 12 days (OOCL, COSCO); the to",
+      "pricing": "paid",
       "country": null,
-      "quality": 10,
+      "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
+        "data",
         "code",
-        "design",
-        "security"
+        "rag"
       ]
     },
     {
-      "id": "d883dbf2-71f9-4ee7-a664-4a6d5cc34000",
-      "name": "Extracting the Library of Congress' Newspapers",
-      "url": "https://snewpapers.com/connect",
-      "oneLiner": "Gemini’s directory doesn’t list us yet.",
-      "description": "Connect your AI to SNEWPapers in two minutes\nChatGPT\nGemini\nGemini’s directory doesn’t list us yet. Until it does, connect it yourself with the steps below.\nGrok\nGrok’s directory doesn’t list us yet. Until it does, connect it yourself with the steps below.\nOnce you’re connected, ask it:\nWhat is the SNEWPapers connector capable of?\nThere’s also a blog post showing the basics: the Johnstown Flood of",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "research",
-        "search"
-      ]
-    },
-    {
-      "id": "63dec9a2-8b2c-4196-bf46-d55ead1f5ed1",
-      "name": "CodeSculpt",
-      "url": "https://github.com/AmChuri/codesculpt",
-      "oneLiner": "0; the benchmark numbers were measured with 0.",
-      "description": "Website · Live playground (runs in your browser) · Gallery (58 models to print, view and render) · Docs\nEverything on the banner is real output of codesculpt\n0.7.0; the benchmark numbers were measured with 0.6.0 on 2026-12-15 on an Apple-silicon Mac (on battery, other apps running).\nMaker benchmark (7 print tasks, reference scripts, bench/three_way.py): CodeSculpt passes 7/7, all 7 slice in OrcaSl",
+      "id": "7d8ed17c-7df0-4c8b-a962-26d86923aa6a",
+      "name": "fcode",
+      "url": "https://github.com/ftooling/fcode",
+      "oneLiner": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.",
+      "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.\nMost coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. fcode\ncompiles into one native Rust workspace: a single daemon owns the append-only SQLite journal, and the CLI, Ratatui TUI, Tauri v2 Desktop app, ACP editor clients,",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/AmChuri/codesculpt",
+      "githubUrl": "https://github.com/ftooling/scoop-bucket.git",
+      "categories": [
+        "agents",
+        "code",
+        "design"
+      ]
+    },
+    {
+      "id": "9bd45e57-cb62-44be-98f8-bc59fbc7bc06",
+      "name": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "oneLiner": "We’re expanding safeguards on the use of Claude for AI research.",
+      "description": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer\nOverview\nWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how qu",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
         "code",
-        "design",
-        "agents"
+        "search",
+        "research"
+      ]
+    },
+    {
+      "id": "f99e5347-b1c1-475b-932e-2eeea715166c",
+      "name": "Control AI agents on your Mac with iPhone",
+      "url": "https://www.macremote.io",
+      "oneLiner": "Remote desktop for Mac, built for AI agents.",
+      "description": "Remote desktop for Mac, built for AI agents.\nSee your Mac’s screen, answer Claude Code and Codex, and keep your terminal running, from your iPhone, iPad or another Mac.\nThe problem\nYour Mac is working at home. You can’t see what it’s doing.\n- Has my agent been waiting on me for an hour?\n- Is there a dialog on the screen that I can’t click?\n- Is it still working, or did it stop twenty minutes ago?\n",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "code",
+        "design"
+      ]
+    },
+    {
+      "id": "f7fe2f30-98ee-430d-bf5a-e5b1e0e7aa6a",
+      "name": "Spec-hint",
+      "url": "https://github.com/epoko77-ai/spec-hint",
+      "oneLiner": "# Codex CLI (GPT-6 Luna · GPT-6.",
+      "description": "Ultra-lightweight (~160 tok) global rule + Agent Skill for 2D\nModel Size × Reasoning Effort\nrouting on every AI reply\nEnglish · 한국어\n18s demo · 1-line install, 2D Model × Effort routing, and Hard VETO trap-case protection\n# Antigravity / agy (Hydrogen · Neon · Carbon)\n[Spec Hint: Hydrogen · low · D0S1R0A0 — single-file typo]\n[Spec Hint: Carbon · medium · D1S2R1A2 — cross-module design]\n# Codex CLI ",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/epoko77-ai/spec-hint.git",
+      "categories": [
+        "agents",
+        "code",
+        "writing"
+      ]
+    },
+    {
+      "id": "6edbc9e4-e8aa-4869-8154-7e96743e05b3",
+      "name": "Ronce",
+      "url": "https://github.com/tirai-ai/ronce",
+      "oneLiner": "Self-hosted infrastructure inventory and topology platform.",
+      "description": "Self-hosted infrastructure inventory and topology platform. A single\nSQLite database owns a typed graph of resources (servers, applications,\nnetworks, sites…) and relationships (hosts\n, depends_on\n,\ncontains\n…). Humans use the Web UI; agents use REST, MCP or the CLI.\nThe inventory is maintained by humans and agents. Ronce records infrastructure\nand simulates dependencies without automatic discover",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "data",
+        "agents",
+        "code"
       ]
     }
   ]
