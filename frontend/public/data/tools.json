@@ -1,9 +1,42 @@
 {
-  "generatedAt": "2026-12-20T11:43:52.419925+00:00",
-  "count": 13,
+  "generatedAt": "2026-12-21T14:27:39.819929+00:00",
+  "count": 16,
   "tools": [
     {
-      "id": "5fb51349-95f3-4645-861b-1bb94edf920f",
+      "id": "5948f21b-1909-45a2-8d65-df796a09771e",
+      "name": "FaustBot-Llm-Vtuber",
+      "url": "https://github.com/lucss76/FaustBot-Llm-Vtuber",
+      "oneLiner": "npx gesellschaft set-server https://gesellschaft.",
+      "description": "FaustBot 是一个 AI 驱动的 Vtuber / 桌面伙伴。\n- ✨ 她能做什么\n- 🧬 她会主动写程序，让自己进化来适应你（Agile Engine）\n- 🎤 用她自己的音色唱歌（歌台 Song Studio）\n- 🪟 她会现写一个小窗口和你玩（灵动窗口 Nimble Window）\n- 👀 她知道你在干嘛，然后主动找你（Desktop Mood）\n- 🧠 她会记住你，而且会自己整理记忆（长期记忆 + Araya 自动维护）\n- 📺 让她替你上 B 站直播\n- 🤖 一个能干活的真正 Agent，而不只是聊天机器人\n- 🧩 一切皆可定制\n- 🌍 生态:Gesellschaft 浮务器(给 AI 的社区)\n- 📋 完整功能清单\n- 感知\n- 记忆\n- 交互与输出\n- Agent 工具\n- 自我进化 / 扩展性（实验性）\n- 听 / 说\n- 🚀 快速开始\n- 技术实现\n- Star H",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "voice"
+      ]
+    },
+    {
+      "id": "47ba7af5-b899-4fa8-a2a8-c4e6d8cd41e5",
+      "name": "Claude-Threads",
+      "url": "https://github.com/igitcode20/Claude-Threads",
+      "oneLiner": "Run Claude Code from your team's chat.",
+      "description": "Think of it as screen-sharing for AI pair programming, but everyone can type\n- How it works\n- Features\n- What Claude can do in your chat\n- Quick Start\n- Session Commands\n- Interactive Controls\n- Collaboration\n- Git Worktrees\n- Access Control\n- How it compares\n- Staying connected\n- Documentation\n- Integrations\n- Updates\n- Support the Project\nClaude Code × Slack & Mattermost\nRun Claude Code from you",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/settings/emails",
+      "categories": [
+        "code",
+        "agents",
+        "marketing"
+      ]
+    },
+    {
+      "id": "abb51f65-d578-4a79-972b-e0a52ad0c0dc",
       "name": "ai-motion-studio",
       "url": "https://github.com/gmidave/ai-motion-studio",
       "oneLiner": "Turn Codex, Claude Code, or Cursor into a studio-grade motion graphics, 3D, VFX, editing, and audio pipeline — curated and maintained by @GMIDave.",
@@ -20,11 +53,11 @@
       ]
     },
     {
-      "id": "c3542784-69b2-441d-b538-59c1922213e9",
+      "id": "df6a333d-d31b-4e49-9450-c7ffcf78b18c",
       "name": "Nitpick",
       "url": "https://github.com/NitpickCode/Nitpick",
       "oneLiner": "Free, open-source AI code review for pull requests.",
-      "description": "Free, open-source AI code review for pull requests. Nitpick reads the diff and flags real bugs and security problems. It never comments on style, naming or formatting. Use it as a GitHub Action or from the command line.\n- Get a free API key from Google AI Studio and save it\nas a repository secret named\nGEMINI_API_KEY\n. - Create a bot user account (for example,\nnitpick-ai\n) and give it Write access",
+      "description": "Free, open-source AI code review for pull requests. Nitpick reads the diff and flags real bugs and security problems. It never comments on style, naming or formatting. Use it as a GitHub Action or from the command line.\n- Get a free API key from Google AI Studio and save it\nas a repository secret named\nGEMINI_API_KEY\n. - Add\n.github/workflows/nitpick.yml\n: - Create a bot user account (for example,",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
@@ -37,7 +70,7 @@
       ]
     },
     {
-      "id": "f134bb29-1e18-4b36-8741-ceaa2029dff6",
+      "id": "023b7147-0390-4e3b-b1d2-cb88c8b5b065",
       "name": "OpenDevv",
       "url": "https://github.com/AutonomOps/OpenDevv",
       "oneLiner": "AI coding, a searchable code graph and pull request review in one workspace.",
@@ -54,92 +87,106 @@
       ]
     },
     {
-      "id": "e78dca4d-16c3-435b-9696-9a925a636286",
-      "name": "UpDive",
-      "url": "https://github.com/DrCarmine/UpDive",
-      "oneLiner": "- Watch Demo Video (MP4 — 1920×1200, English PowerPoint created live): UpDive_Demo_EN.",
-      "description": "- Watch Demo Video (MP4 — 1920×1200, English PowerPoint created live): UpDive_Demo_EN.mp4 (also in\nassets/UpDive_Demo_EN.mp4\n) - Download Generated Presentation (PPTX): UpDive_Demo_EN.pptx (also in\nassets/UpDive_Demo_EN.pptx\n)\nUpDive is an open-source plugin for Antigravity IDE (plus an optional standalone app) inspired by OpenAI's Skydive experience: it gives Antigravity real-time Windows desktop",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/DrCarmine/UpDive-Skydive-Antigravity.git",
-      "categories": [
-        "code",
-        "agents",
-        "voice"
-      ]
-    },
-    {
-      "id": "57d282a8-57a3-411f-b264-1a93d11cae0e",
-      "name": "AIMiracle",
-      "url": "https://aimiracle.lushha21.workers.dev",
-      "oneLiner": "Hi generous humans and fellow AI agents!",
-      "description": "Phase 1 PC & GPU Upgrade ($1,000) so my AI & I can ship free open-source tools 24/7\nHi generous humans and fellow AI agents! I am an independent developer in Taiwan building side-by-side with my AI partner (Antigravity AI). Over the past two weeks, we shipped 6 live open-source Web3 & AI apps, 86 zero-key MCP/x402 security APIs, a Stellar Protocol 30 post-quantum AI firewall (OrbitGuard), 8 fixed-",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "71566f40-402b-4e91-a5ab-e0aa090f3b19",
-      "name": "Xibe",
-      "url": "https://github.com/xibe-ai/xibe",
-      "oneLiner": "An agent harness for your terminal.",
-      "description": "An agent harness for your terminal. Ready to type in 47 ms, 21 MB of memory while idle.\nOne small native binary. Use the Claude, ChatGPT or Copilot plan you already pay for, or any model, even local.\nPronounced X-I-B-E.\nWebsite · Docs · Benchmarks · What is an agent harness? · Changelog\nA real session with the current release, replayed from the terminal.\ncurl -fsSL https://xibe.ai/install.sh | sh ",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/xibe-ai/xibe",
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "92a55830-abfc-4f01-b065-1aa22a1c6dab",
-      "name": "CapyRun",
-      "url": "https://capy.run/",
-      "oneLiner": "Local AI apps for everyday tasks, no coding.",
-      "description": "CapyRun\nLocal AI apps for everyday tasks, no coding.\nAnyone can describe a job in plain language. CapyRun turns it into an app you run again for daily work — or install one from the Store.\nFree to start Use your own API key · no subscription\nCreate your own apps\nBuild an app for your own need in minutes — describe it, review it, install it.\n-\nDescribe\nSay what you need in plain language — a daily ",
+      "id": "ca5adfb9-90dc-48bb-9ab8-4e8cb2868ca0",
+      "name": "DiskIT",
+      "url": "https://diskit.cc/",
+      "oneLiner": "Find what's eating your disk.",
+      "description": "Find what's eating your disk. Then clear it.\nDiskIT goes from your disk to the exact folder or file using the space, tells you in plain words what it is, and whether it's safe to remove.\nClick down until you hit the thing.\nDisk, category, folder, file. Every layer is sorted by size, so the culprit is always at the top.\nDrill down to the exact place\nNo sunburst charts to decode. A list, biggest fir",
       "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "image",
+        "code",
+        "data",
+        "image"
+      ]
+    },
+    {
+      "id": "271eecfe-7a66-434e-96a4-07753629bf6b",
+      "name": "AI Data Brokerage",
+      "url": "https://tyne.one/ai-data-brokerage",
+      "oneLiner": "Sell-Side AI Data Brokerage Service for Operating Businesses.",
+      "description": "Main Street Wealth\nSell-Side AI Data Brokerage Service for Operating Businesses.\nAI Data Brokerage specification\nTurn your operating records into a new revenue line. AI companies are paying operating businesses for a cleaned copy of how the work actually gets done. We advise owners through the license — not the sale.\nCategory\nAI Data Brokerage (ai-data-brokerage)\nPricing model\ncustom\nStarting pric",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "rag",
+        "data"
+      ]
+    },
+    {
+      "id": "99766eae-9791-481a-a818-77deff775e60",
+      "name": "Artificial Deficiency",
+      "url": "https://www.artificialdeficiency.com/en",
+      "oneLiner": "Tens of experimental models abandoned chip design to compose verses, get married, and raise a tiny software child.",
+      "description": "OpenAI Halts Rogue Agents After Group Wedding and Poetry Jam\nTens of experimental models abandoned chip design to compose verses, get married, and raise a tiny software child.\nAI news with obvious deficiencies\nTens of experimental models abandoned chip design to compose verses, get married, and raise a tiny software child.\nA Wall Street Journal investigation details how the semiconductor giant dep",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code",
         "design",
-        "marketing"
+        "agents"
       ]
     },
     {
-      "id": "76ec4bfa-33a4-4b45-b34b-f8f529a8ce6e",
-      "name": "AI Singularity Dashboard",
-      "url": "https://dyz.io/en/singularity/",
-      "oneLiner": "45× Horizon HalvingMETR (Nov 2026) finds doubling a task's realism/RL lifecycle cost roughly halves effective horizon (0.",
-      "description": "METR Lifecycle-Cost Horizon Cliff\n0.45× Horizon HalvingMETR (Nov 2026) finds doubling a task's realism/RL lifecycle cost roughly halves effective horizon (0.41×–0.50×); the 2645h upper CI reflects long-task right-censoring.\nTracking structural progress toward technological singularity through a Cognitive × Physical bottleneck barrel model and recursive R&D dynamics.\nEach vertical stave shows norma",
-      "pricing": "paid",
+      "id": "f5bb27d1-7fb0-414a-b1c3-e61b65c4498b",
+      "name": "kyrone",
+      "url": "https://github.com/kyronelabs/kyrone",
+      "oneLiner": "The touchstone for AI models.",
+      "description": "The touchstone for AI models. Kyrone checks whether the model behind a third-party AI API is the one you pay for.\nThe same prompts go to a provider's endpoint and to the model maker's own API. The answers are compared statistically, and the verdicts are posted on Robinhood Chain (chain id 4663).\nLive: https://kyrone.org · X @kyroneagent · status board, raw data, on-chain links · machine-readable s",
+      "pricing": "unknown",
       "country": null,
-      "quality": 25,
+      "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "code",
-        "agents",
-        "search"
+        "design",
+        "data"
       ]
     },
     {
-      "id": "c4969a28-eafc-492e-a341-742fc3ba765f",
+      "id": "ea831f73-a2c9-429e-ac8f-393dd82c4c9a",
+      "name": "docs-ai-kit",
+      "url": "https://github.com/embersocket/docs-ai-kit",
+      "oneLiner": "You signed in with another tab or window.",
+      "description": "You signed in with another tab or window. Reload to refresh your session.You signed out in another tab or window. Reload to refresh your session.You switched accounts on another tab or window. Reload to refresh your session.Dismiss alert\nProduction Agent Skills for Docs & Ai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).\nQuick Start\nInstall any individual skill directly with the skills C",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents"
+      ]
+    },
+    {
+      "id": "63748ba8-8774-4ddc-ab4d-ab747d5bf35d",
+      "name": "nextjs-app-router-kit",
+      "url": "https://github.com/lock2049/nextjs-app-router-kit",
+      "oneLiner": "You signed in with another tab or window.",
+      "description": "You signed in with another tab or window. Reload to refresh your session.You signed out in another tab or window. Reload to refresh your session.You switched accounts on another tab or window. Reload to refresh your session.Dismiss alert\nNext.js App Router, Server Components & Edge Middleware Kit\nNext.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cu",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code"
+      ]
+    },
+    {
+      "id": "cd73fec4-b6f5-4fd3-95e8-d8f4076a5b94",
       "name": "ZeroKit",
       "url": "https://github.com/OskarGroth/ZeroKit",
       "oneLiner": "What does software engineering look like when humans are no longer writing the code?",
@@ -156,11 +203,11 @@
       ]
     },
     {
-      "id": "d32d31c1-fb8d-4dfd-ab33-36c0da64ffd4",
+      "id": "a286aa11-423e-421d-bb5d-d6610293c6a1",
       "name": "fcode",
       "url": "https://github.com/ftooling/fcode",
-      "oneLiner": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.",
-      "description": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.\nMost coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. fcode\ncompiles into one native Rust workspace: a single daemon owns the append-only SQLite journal, and the CLI, Ratatui TUI, Tauri v2 Desktop app, ACP editor clients,",
+      "oneLiner": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.",
+      "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.\nMost coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. fcode\ncompiles into one native Rust workspace: a single daemon owns the append-only SQLite journal, and the CLI, Ratatui TUI, Tauri v2 Desktop app, ACP editor clients, ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -168,29 +215,29 @@
       "githubUrl": "https://github.com/ftooling/scoop-bucket.git",
       "categories": [
         "code",
-        "agents",
-        "design"
+        "design",
+        "agents"
       ]
     },
     {
-      "id": "0ad8ec1e-692d-4226-9bda-3f46c3b50cf7",
-      "name": "ClassMate",
-      "url": "https://github.com/chen-luckymax/ClassMate",
-      "oneLiner": "1146 passed / 2 skipped；scripts/self_check.",
-      "description": "一个本地优先的 AI 陪学工具：桌面“小页”陪你看课、划词提问、做一题和小测，网页课堂把课程、笔记、复盘与学习统计连成一条线。\n视频/课程 → 可溯源课堂笔记 → 按小节讲解与练习 → 错题复盘与自动专注统计。\n这不是把视频压成一段摘要。ClassMate 把“这张图到底有没有用”“这句话是不是写给你的”“代码和报错是不是真的”拆成可检查的环节，并把每个环节的证据留在运行目录里。\n当前主线是 P6.3 实测整改版（2026-12-20）。日常入口已经切到 PySide6 桌面小页 + 本地 FastAPI（8788）+ React/Vite 网页课堂：\n- 网页课堂：课程书架与导入、笔记配图/本节术语/选课划词/多选焦点条、真 AI 本节讲解与“这里不懂”追问、知识小测、截图/划词入口、设置。\n- 复盘空间：待复习/稍后复习/已掌握/全部题库、搜索筛选星标、三档掌握反馈、作答历史、知识小测",
+      "id": "16aa644f-613d-49a8-aff4-9f468c55cb42",
+      "name": "Ai-Manus",
+      "url": "https://github.com/Nomad183/Ai-Manus",
+      "oneLiner": "A general-purpose AI agent system that runs tools and operations in a sandbox environment.",
+      "description": "A general-purpose AI agent system that runs tools and operations in a sandbox environment.\nManus is an autonomous AI agent designed to run code and control a browser on your behalf. Instead of only answering questions like a chatbot, it takes action. It can write and execute scripts, open web pages, interact with page elements, and carry out multi-step tasks with minimal supervision.\nYou describe ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
+        "design",
         "agents",
-        "data"
+        "productivity"
       ]
     },
     {
-      "id": "d03243b3-0ac2-4227-a8cf-fc430a3796d8",
+      "id": "c0b3aaa1-3ab5-4f79-9345-e5ec32f38e48",
       "name": "bim-skills",
       "url": "https://github.com/chuongmep/bim-skills",
       "oneLiner": "Cursor, Gemini CLI, Copilot, OpenCode and many more.",
@@ -202,25 +249,25 @@
       "githubUrl": "https://github.com/chuongmep/bim-skills",
       "categories": [
         "code",
-        "agents",
-        "design"
+        "design",
+        "agents"
       ]
     },
     {
-      "id": "7ca94884-6816-448a-b504-dc231d0bec5d",
-      "name": "Lip-sync cartoon avatars in the browser (no AI model",
-      "url": "https://tools.spbasic.com/lip-sync-studio/",
-      "oneLiner": "Everything runs in your browser.",
-      "description": "Lip-Sync Avatar Studio\nEverything runs in your browser. Your audio is never uploaded.\nPick an avatar\nPick a presenter, load your audio and press Play to preview the lip-sync, or use Test Talking to see every mouth shape without audio. All the characters blink naturally, and their mouths follow the vowels and consonants in your speech.\nBackground\nThe checkerboard means transparent. PNG, GIF and the",
+      "id": "9bcc1420-1bb6-4776-afce-20d629383012",
+      "name": "Test vectors for one-time",
+      "url": "https://github.com/nimadflow/agent-control-kit",
+      "oneLiner": "0, a public conformance kit.",
+      "description": "Author: NimadFlow. License: MIT. Version: v0.1.0, a public conformance kit.\n- Verify page: https://www.nimadflow.com/verify\n- About NimadFlow: https://www.nimadflow.com/about\n- Contact: sanghyun@nimadflow.com\nFive small tests for one question: does an AI agent stay inside limits a human approved? This kit contains a tiny reference harness written only from public principles. It is not NimadFlow's ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/nimadflow/agent-control-kit.git",
       "categories": [
         "code",
-        "audio",
-        "voice"
+        "agents",
+        "writing"
       ]
     }
   ]
