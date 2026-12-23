@@ -1,26 +1,106 @@
 {
-  "generatedAt": "2026-12-22T13:36:42.996250+00:00",
-  "count": 15,
+  "generatedAt": "2026-12-23T13:13:25.701277+00:00",
+  "count": 17,
   "tools": [
     {
-      "id": "2714f455-c40e-4f9d-a9ce-7a079c4efdde",
-      "name": "coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide",
-      "url": "https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide",
-      "oneLiner": "Zapier and n8n Cloud now let beginners connect multiple AI models inside 24/7 automated workflows—here is the step-by-step guide to capping your automation bills with a dedicated C",
-      "description": "Zapier and n8n Cloud now let beginners connect multiple AI models inside 24/7 automated workflows—here is the step-by-step guide to capping your automation bills with a dedicated CoreGold virtual card.\nZapier & n8n Cloud Multi-Model AI Nodes: A Beginner's Guide to Safe 24/7 Automation Billing with CoreGold\nWith built-in multi-model AI nodes inside Zapier and n8n Cloud, beginners can automate email",
-      "pricing": "paid",
+      "id": "7a89c8c0-11c7-42cf-a47f-08fa71aa3ec9",
+      "name": "grove",
+      "url": "https://github.com/charles-grove/grove",
+      "oneLiner": "AI tools that learn from your corrections, with proof of the work you accept.",
+      "description": "AI tools that learn from your corrections, with proof of the work you accept.\nWebsite · Open Studio · X\n$GROVE on Robinhood Chain (chain ID 4663)0xf338Dc2f2A71A48849BA5EE1e24F22f760Bc0232\nGrove is an open source workspace for everyday AI jobs: checking a message for scams, explaining a letter, writing a reply, asking your own documents. When an answer misses, you correct it once. Grove turns the c",
+      "pricing": "open_source",
       "country": null,
       "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/charles-grove/grove",
       "categories": [
         "code",
         "design",
-        "productivity"
+        "data"
       ]
     },
     {
-      "id": "761572c5-bc77-4402-a8e1-49c65d4afcf5",
+      "id": "b1c536f0-8e9f-47bf-a014-de16f046acf4",
+      "name": "image-generation",
+      "url": "https://github.com/zaserbinomk/image-generation",
+      "oneLiner": "Image generation toolkit: pick a diffusion model stack, set steps/CFG/seed presets and export a reproducible params card.",
+      "description": "⬆️ Open the Image Generation website\nImage generation toolkit: pick a diffusion model stack, set steps/CFG/seed presets and export a reproducible params card.\n- Model stack picker (bundled CSV)\n- Steps/CFG/seed preset generator\n- Reproducible params JSON\ngit clone https://github.com/zaserbinomk/image-generation\ncd image-generation\npip install -r requirements.txt\npython -m image_generation scan\ndif",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/zaserbinomk/image-generation",
+      "categories": [
+        "image"
+      ]
+    },
+    {
+      "id": "3de79dfb-40d4-4520-aa27-3dbcf591a5bb",
+      "name": "ai-character",
+      "url": "https://github.com/hawerjamon/ai-character",
+      "oneLiner": "AI character toolkit: build character cards (name, traits, voice, scenario) and export prompts for roleplay agents.",
+      "description": "⬆️ Open the AI Character website\nAI character toolkit: build character cards (name, traits, voice, scenario) and export prompts for roleplay agents.\n- Character card schema + validator\n- Prompt/backstory generator\n- Export JSON cards\ngit clone https://github.com/hawerjamon/ai-character\ncd ai-character\npip install -r requirements.txt\npython -m ai_character scan\nai-town 89 | ai-pose-gallery 84 | AI4",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/hawerjamon/ai-character",
+      "categories": [
+        "agents",
+        "design",
+        "video"
+      ]
+    },
+    {
+      "id": "39ffa2e2-be58-4c8f-995f-82361f4ea269",
+      "name": "ai-image",
+      "url": "https://github.com/bharinosha/ai-image",
+      "oneLiner": "AI image toolkit: prompt builder, aspect-ratio presets and a prompt-quality checklist for AI image generators.",
+      "description": "AI image toolkit: prompt builder, aspect-ratio presets and a prompt-quality checklist for AI image generators.\n- Aspect ratio presets (1:1, 16:9, 4:5, 9:16)\n- Prompt structure linter\n- Export prompt packs\ngit clone https://github.com/bharinosha/ai-image\ncd ai-image\npip install -r requirements.txt\npython -m ai_image prompt --subject \"product photo\" --ratio 16:9\n16:9 → 1344x768 | style: product phot",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/bharinosha/ai-image",
+      "categories": [
+        "code",
+        "design",
+        "image"
+      ]
+    },
+    {
+      "id": "0c7b11d7-9f36-45d6-9b46-d5fcd68374cf",
+      "name": "ai-agents",
+      "url": "https://github.com/yyexee/ai-agents",
+      "oneLiner": "AI agents comparator: score frameworks on autonomy, tools, memory and cost, then pick the right one for a task.",
+      "description": "AI agents comparator: score frameworks on autonomy, tools, memory and cost, then pick the right one for a task.\n- Compare agent frameworks with transparent scores\n- Task → recommended agent stack\n- Bundled snapshot CSV\ngit clone https://github.com/yyexee/ai-agents\ncd ai-agents\npip install -r requirements.txt\npython -m ai_agents rank\nAutoGPT 88 | hermes-agent 84 | firecrawl 79 | superpowers 76\nTop ",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/yyexee/ai-agents",
+      "categories": [
+        "agents"
+      ]
+    },
+    {
+      "id": "a75b26de-ecc7-4d49-a52a-3f0c8ff5b438",
+      "name": "ai-video",
+      "url": "https://github.com/khang99kl/ai-video",
+      "oneLiner": "AI video toolkit in pure Python: turn a topic into a shot list, scene prompts and a storyboard CSV — no API key.",
+      "description": "AI video toolkit in pure Python: turn a topic into a shot list, scene prompts and a storyboard CSV — no API key.\n- Topic → video outline + scene breakdown\n- Shot list, prompts and duration budget\n- Export storyboard JSON/CSV\ngit clone https://github.com/khang99kl/ai-video\ncd ai-video\npip install -r requirements.txt\npython -m ai_video plan --topic \"ai agents\" --seconds 60\n60s → 6 scenes | hook 5s |",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/khang99kl/ai-video",
+      "categories": [
+        "code",
+        "video"
+      ]
+    },
+    {
+      "id": "7f65d6ca-77b6-4a70-b7f2-14702ebb7ee9",
       "name": "fcode",
       "url": "https://github.com/ftooling/fcode",
       "oneLiner": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.",
@@ -33,28 +113,11 @@
       "categories": [
         "code",
         "agents",
-        "data"
+        "design"
       ]
     },
     {
-      "id": "8314bc2f-ac31-407c-8287-f9765defa511",
-      "name": "github-wiki-generator",
-      "url": "https://github.com/torusmelodyimprove/github-wiki-generator",
-      "oneLiner": "[ AUTH ] Initializing proprietary doc engine.",
-      "description": "[ SYSTEM LOG: 2026-12-18 12:00:00 UTC ]\n[ AUTH ] Initializing proprietary doc engine...\n[ OK ] Repository AST scanned.\n[ INFO ] Markdown templates loaded.\n[ OK ] Wiki structure builder armed.\n[ READY ] Awaiting GitHub token.\nGitHub Wiki Generator is a completely standalone, proprietary software developed entirely by our in-house engineering team. We built this from the ground up to provide open-so",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "writing"
-      ]
-    },
-    {
-      "id": "0b9c796a-b4fa-4bfc-8b1e-1af6cfa048d2",
+      "id": "1c97cee9-dd12-4bfa-9e8e-02b0a1ffe3ad",
       "name": "ai-motion-studio",
       "url": "https://github.com/gmidave/ai-motion-studio",
       "oneLiner": "Turn Codex, Claude Code, or Cursor into a studio-grade motion graphics, 3D, VFX, editing, and audio pipeline — curated and maintained by @GMIDave.",
@@ -71,83 +134,16 @@
       ]
     },
     {
-      "id": "9ba4e299-b393-4c63-b9d5-dd3f4e6cc062",
-      "name": "A Language Model Built by Hand",
-      "url": "https://www.vals.ai/research/hand-built-language-model",
-      "oneLiner": "Most of the language models you have used have been trained in much the same way.",
-      "description": "Problem\nMost of the language models you have used have been trained in much the same way. The weights were optimized using a lot of data and something called a loss function to measure errors between predictions and the actual outputs. No one chooses the individual weights by hand — they are the result of the optimization procedure everyone calls “training” the model.\nThe goal was to understand th",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "rag"
-      ]
-    },
-    {
-      "id": "b9e76c8f-27df-452f-89f5-c53884689e5a",
-      "name": "Sibillo",
-      "url": "https://github.com/sibillo-ai/sibillo",
-      "oneLiner": "The personal AI assistant you can self-host and trust.",
-      "description": "The personal AI assistant you can self-host and trust.\nIt searches the web, writes documents, runs code and works while you sleep: each conversation in a sandbox of its own, and nothing leaves your network unless you say so.\n- 🐳 Self-hosted with one command.\ndocker compose up\non any Linux server with Docker. gVisor comes inside the images: nothing else to install. See the quick start. - 📦 A sandbo",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/sibillo-ai/sibillo.git",
-      "categories": [
-        "code",
-        "agents",
-        "data"
-      ]
-    },
-    {
-      "id": "66e14f28-bf48-407a-b4de-d15a9d0d46e6",
-      "name": "Lightweight DAW for AI&I",
-      "url": "https://github.com/anoaccnt/PlainDAW",
-      "oneLiner": "A small music studio where a song is a folder of plain text files, so you and an AI can make music together.",
-      "description": "A small music studio where a song is a folder of plain text files, so you and an AI can make music together.\nEverything in a song is one of two things: an instrument, which makes or shapes sound, or a command, which says what happens and when. Both are text you can read, change and compare. The window draws them and plays every change as soon as it is saved.\nDownload for Linux · Download for Windo",
+      "id": "27cbc969-949c-494a-a010-1a21196c0015",
+      "name": "FateDial BaZi MCP Server",
+      "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
+      "oneLiner": "Deterministic Chinese calendar tools for AI assistants.",
+      "description": "Deterministic Chinese calendar tools for AI assistants. fatedial-bazi-mcp\nis a free, MIT-licensed Model Context Protocol (MCP) server that gives Claude Desktop, Cursor, Windsurf, VS Code, Cline and any MCP-compatible client six calculation-first tools — Four Pillars (BaZi), life K-line, Ziwei Doushu, Chinese almanac, BaZi compatibility, and 2027 Tai Sui & lucky colors.\nEvery result is computed loc",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "audio"
-      ]
-    },
-    {
-      "id": "6345e739-d845-445a-878a-f8310855ba43",
-      "name": "HeyTimer",
-      "url": "https://heytimer.app/",
-      "oneLiner": "You can track time and export reports on your computer without signing in.",
-      "description": "Frequently asked questions\nDo I need an account?\nNo. You can track time and export reports on your computer without signing in. An account is free and adds the web timer. Sync between your computers is Solo Cloud; working with a company is the Team plan.\nWhat do I get for $39?\nYour projects, clients, tags and time entries sync across Mac, Windows, Linux and the web timer. Your favorites are also a",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
-        "productivity"
-      ]
-    },
-    {
-      "id": "eaed3fd1-da99-43ac-8e68-b94738fcd456",
-      "name": "Art. 50 Badge",
-      "url": "https://art50-badge.art50badge.workers.dev/",
-      "oneLiner": "Since 2 August 2026, EU law requires your AI to say it is AI.",
-      "description": "Since 2 August 2026, EU law requires your AI to say it is AI. Can you prove yours did?\nCheck my situation & get the free badge\nArticle 50 of the EU AI Act (Regulation (EU) 2024/1689) is in force. If your business serves people in the EU with an AI chatbot, an AI voice agent, or AI-generated content, those people must be told they are dealing with AI — clearly, at the first interaction. The disclos",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
+      "githubUrl": "https://github.com/zsthimself/fatedial-bazi-mcp.git",
       "categories": [
         "code",
         "design",
@@ -155,7 +151,41 @@
       ]
     },
     {
-      "id": "0ed72148-acd6-4d57-a5d9-ec91c61d90cc",
+      "id": "12340f69-94a7-4a1c-afb9-fe3d11154ba2",
+      "name": "Jade",
+      "url": "https://github.com/ianchitdas/Jade",
+      "oneLiner": "A second brain for you and your AI agents.",
+      "description": "A second brain for you and your AI agents.\nOffline, local-first Markdown desktop workspace. No account, remote service, AI runtime, or agent access.\nJade is a fast, local-first Markdown knowledge base built on Tauri 2, Rust, React, and CodeMirror 6. Plain UTF-8 Markdown files on disk—not a proprietary database or search index—are always the source of truth.\nYou can open any existing folder of Mark",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "data"
+      ]
+    },
+    {
+      "id": "6469e002-3ce6-4f42-b845-cab9ca149582",
+      "name": "SaaSHub",
+      "url": "https://www.adomnia-dev.com/",
+      "oneLiner": "Go with gopls, Delve, pprof, tests and coverage; Java/Spring on multimodule Maven and Gradle; Python with pytest and debugpy; JavaScript/TypeScript with Vitest, Jest and js-debug.",
+      "description": "Code Studio\nGo with gopls, Delve, pprof, tests and coverage; Java/Spring on multimodule Maven and Gradle; Python with pytest and debugpy; JavaScript/TypeScript with Vitest, Jest and js-debug. Apache Camel routes drawn as diagrams you can play step by step, a project topology map and the Exchange in the debugger, Quarkus dev mode, Go projects in WSL. Git with hunk staging, ripgrep search across the",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents",
+        "data"
+      ]
+    },
+    {
+      "id": "a97d024b-0a07-4f1a-9cf6-75ea2d566790",
       "name": "rune-betterui",
       "url": "https://github.com/anak1n-twelf/rune-betterui",
       "oneLiner": "Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices that reply, drawn as native cards under the model's message.",
@@ -167,12 +197,12 @@
       "githubUrl": "https://github.com/anak1n-twelf/rune-betterui",
       "categories": [
         "code",
-        "design",
-        "agents"
+        "agents",
+        "design"
       ]
     },
     {
-      "id": "5f8eae64-a8c7-497a-8b67-abd8c00f90e3",
+      "id": "964b9e75-4d48-404d-b0a0-3fdd793a3fea",
       "name": "ZeroKit",
       "url": "https://github.com/OskarGroth/ZeroKit",
       "oneLiner": "What does software engineering look like when humans are no longer writing the code?",
@@ -189,28 +219,28 @@
       ]
     },
     {
-      "id": "9172d9c8-c815-44d8-99b7-edb9107f1dbf",
-      "name": "bim-skills",
-      "url": "https://github.com/chuongmep/bim-skills",
-      "oneLiner": "Cursor, Gemini CLI, Copilot, OpenCode and many more.",
-      "description": "# Any agent, with Node.js: pick skills and agents from a list\nnpx skills add chuongmep/bim-skills\nThe skills\nCLI works with Claude Code, Codex,\nCursor, Gemini CLI, Copilot, OpenCode and many more. Add --skill ifc\nfor one skill,\n-a claude-code\nfor one agent, -g\nto install for your user instead of the project,\n--list\nto see the skills first.\nWithout Node.js, use the installer:\n# macOS / Linux\ncurl -",
+      "id": "2174d3f6-3c4f-43f6-adde-c4f3f73f8afb",
+      "name": "0prompt",
+      "url": "https://github.com/12123124/0prompt",
+      "oneLiner": "Adaptive red-team testing and security benchmarking for LLM endpoints.",
+      "description": "Adaptive red-team testing and security benchmarking for LLM endpoints.\nQuick start · Interactive shell · CLI reference · Docs · Security\nWarning\nAuthorization required. Only test systems you own or have written permission to assess. Use narrow scopes and conservative request budgets. The authorization note 0prompt records is an operator attestation; it does not verify permission.\n0prompt\nis a Node",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/chuongmep/bim-skills",
+      "githubUrl": "https://github.com/12123124/0prompt.git",
       "categories": [
-        "code",
-        "design",
-        "agents"
+        "agents",
+        "data",
+        "security"
       ]
     },
     {
-      "id": "1273dd93-0539-49f7-9101-4688e97e30de",
-      "name": "Mole",
-      "url": "https://github.com/percius47/mole",
-      "oneLiner": "Plant a mole inside your agents.",
-      "description": "Plant a mole inside your agents.\nMole is an MIT-licensed local observability tool for AI agents. It runs an OTLP HTTP collector on port 4318, stores traces in local SQLite, redacts secrets and PII before storage, lets Cursor and Claude Code inspect traces over MCP (mole mcp\n), and sends DOWN and RECOVERED alerts through mole watch\nto Email, Slack, and WhatsApp.\n# 1. Start the collector, API, and d",
+      "id": "687e370a-25fb-4a50-9666-380a38119003",
+      "name": "InfiniteGPU",
+      "url": "https://github.com/Scalerize/InfiniteGpu",
+      "oneLiner": "InfiniteGPU runs inference and training on Windows computers that opt in to share resources.",
+      "description": "InfiniteGPU runs inference and training on Windows computers that opt in to share resources. Requesters submit work from the desktop app or API. Providers choose whether to share a device and whether to allow direct connections. A .NET service schedules work, tracks progress and settles completed tasks in USD.\nDownload for Windows · API guide · Windows packaging\nIn API access → API keys, create a ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -218,42 +248,42 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "agents",
+        "design",
         "data"
       ]
     },
     {
-      "id": "09cf2fce-2c5a-4ba8-b449-079da85060ef",
-      "name": "LightsOff",
-      "url": "https://daneb.github.io/lightsOff/",
-      "oneLiner": "Turns your request into criteria that can be tested.",
-      "description": "Spec\nTurns your request into criteria that can be tested. If the request is too vague, the factory asks you questions before any work starts.\n- May change\n- Nothing\n- Moves on when\n- The spec has the required shape\nlightsOff is a software factory that runs on your own machine. Separate AI agents write the spec, the tests and the code, then check each other’s work. Plain code decides what moves on.",
+      "id": "02de7b41-812f-4767-a691-7d2fd2fcad15",
+      "name": "Shelp",
+      "url": "https://github.com/Kanai2003/shelp",
+      "oneLiner": "shell + help: the name joins SHEL from shell and HELP from help.",
+      "description": "shell + help: the name joins SHEL from shell and HELP from help.\nPlain English in, one shell command out. Fully offline.\nshelp\nturns a request like shelp what is my ip address\ninto one shell command, with a\nsafety label and a short explanation. It runs a tiny language model locally on your CPU: no\naccount, no API key, nothing leaves your machine. shelp never runs the command; it puts it on\nyour pr",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/daneb/lightsOff.git",
+      "githubUrl": "https://github.com/Kanai2003/shelp",
       "categories": [
         "code",
-        "design",
-        "agents"
+        "agents",
+        "design"
       ]
     },
     {
-      "id": "054b7e7a-9d31-4e58-9618-c1f2ab5fd0b7",
-      "name": "A deterministic anomaly detector for nondeterministic AI agents",
-      "url": "https://kyde.com/demo/",
-      "oneLiner": "What are your AI agents actually doing?",
-      "description": "What are your AI agents actually doing?\nKyde learns what each agent normally does and flags unusual behavior. Pure statistics. No LLM calls. Same input, same verdict.\nExample · synthetic workspace · scored with Kyde Score v0.13.8\nPick an activity, a detection, or click an agent.\nPick an activity, a detection, or an agent.\nKyde learns what is normal for each agent and tells you, in Slack or by emai",
+      "id": "af098d14-ee85-463c-8a76-b71eebbca848",
+      "name": "The_vission",
+      "url": "https://jayaragul.github.io/THE_VISSION/",
+      "oneLiner": "Research metadata preprint · Original publication 2026-12-23T05:00:00.",
+      "description": "Research 23 Dec 2026\nResearch metadata preprint · Original publication 2026-12-23T05:00:00.000Z · Latest revision Unavailable\narXiv:2612.37492v1 Announce Type: new Abstract: In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becom",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
-        "design",
-        "agents"
+        "rag",
+        "research",
+        "code"
       ]
     }
   ]
