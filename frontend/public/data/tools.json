@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T13:13:25.701277+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-24T13:22:52.984961+00:00",
+  "count": 16,
   "tools": [
     {
-      "id": "7a89c8c0-11c7-42cf-a47f-08fa71aa3ec9",
+      "id": "1beee919-6aa4-42bc-91b6-18a07fdff82e",
       "name": "grove",
       "url": "https://github.com/charles-grove/grove",
       "oneLiner": "AI tools that learn from your corrections, with proof of the work you accept.",
@@ -14,13 +14,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/charles-grove/grove",
       "categories": [
-        "code",
+        "data",
         "design",
-        "data"
+        "code"
       ]
     },
     {
-      "id": "b1c536f0-8e9f-47bf-a014-de16f046acf4",
+      "id": "73884770-456e-4f41-acf9-3b10ce9b8402",
       "name": "image-generation",
       "url": "https://github.com/zaserbinomk/image-generation",
       "oneLiner": "Image generation toolkit: pick a diffusion model stack, set steps/CFG/seed presets and export a reproducible params card.",
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "id": "3de79dfb-40d4-4520-aa27-3dbcf591a5bb",
+      "id": "0863d307-7961-42c4-8c8a-e35e5a51a340",
       "name": "ai-character",
       "url": "https://github.com/hawerjamon/ai-character",
       "oneLiner": "AI character toolkit: build character cards (name, traits, voice, scenario) and export prompts for roleplay agents.",
@@ -46,146 +46,165 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/hawerjamon/ai-character",
       "categories": [
-        "agents",
         "design",
-        "video"
+        "video",
+        "agents"
       ]
     },
     {
-      "id": "39ffa2e2-be58-4c8f-995f-82361f4ea269",
+      "id": "8b7e9e69-bf96-4a1a-9386-15a2957160c1",
       "name": "ai-image",
       "url": "https://github.com/bharinosha/ai-image",
       "oneLiner": "AI image toolkit: prompt builder, aspect-ratio presets and a prompt-quality checklist for AI image generators.",
-      "description": "AI image toolkit: prompt builder, aspect-ratio presets and a prompt-quality checklist for AI image generators.\n- Aspect ratio presets (1:1, 16:9, 4:5, 9:16)\n- Prompt structure linter\n- Export prompt packs\ngit clone https://github.com/bharinosha/ai-image\ncd ai-image\npip install -r requirements.txt\npython -m ai_image prompt --subject \"product photo\" --ratio 16:9\n16:9 → 1344x768 | style: product phot",
+      "description": "AI image toolkit: prompt builder, aspect-ratio presets and a prompt-quality checklist for AI image generators.\nFree and open-source AI image prompt toolkit — build sharper prompts and upscale the results.\nMost people lose quality in two places: the prompt and the post-process. This project covers both — a prompt builder (subject, style, lighting, composition, camera), model presets for popular gen",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
       "githubUrl": "https://github.com/bharinosha/ai-image",
       "categories": [
-        "code",
         "design",
+        "code",
         "image"
       ]
     },
     {
-      "id": "0c7b11d7-9f36-45d6-9b46-d5fcd68374cf",
-      "name": "ai-agents",
-      "url": "https://github.com/yyexee/ai-agents",
-      "oneLiner": "AI agents comparator: score frameworks on autonomy, tools, memory and cost, then pick the right one for a task.",
-      "description": "AI agents comparator: score frameworks on autonomy, tools, memory and cost, then pick the right one for a task.\n- Compare agent frameworks with transparent scores\n- Task → recommended agent stack\n- Bundled snapshot CSV\ngit clone https://github.com/yyexee/ai-agents\ncd ai-agents\npip install -r requirements.txt\npython -m ai_agents rank\nAutoGPT 88 | hermes-agent 84 | firecrawl 79 | superpowers 76\nTop ",
-      "pricing": "open_source",
+      "id": "de1b9dc8-569c-4196-9c0d-f60557b43fb5",
+      "name": "coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide",
+      "url": "https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide",
+      "oneLiner": "Zapier and n8n Cloud now let beginners connect multiple AI models inside 24/7 automated workflows—here is the step-by-step guide to capping your automation bills with a dedicated C",
+      "description": "Zapier and n8n Cloud now let beginners connect multiple AI models inside 24/7 automated workflows—here is the step-by-step guide to capping your automation bills with a dedicated CoreGold virtual card.\nZapier & n8n Cloud Multi-Model AI Nodes: A Beginner's Guide to Safe 24/7 Automation Billing with CoreGold\nWith built-in multi-model AI nodes inside Zapier and n8n Cloud, beginners can automate email",
+      "pricing": "paid",
       "country": null,
       "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/yyexee/ai-agents",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
+        "design",
+        "code",
+        "productivity"
+      ]
+    },
+    {
+      "id": "6f33233c-b997-4788-b2d8-a61d672055ce",
+      "name": "OpenNöe",
+      "url": "https://opennoe.com/",
+      "oneLiner": "OpenNöe is an MCP server that keeps decisions, results, events, facts, to-dos and handoffs by kind.",
+      "description": "Project memory that people and AI agents read together\nOpenNöe is an MCP server that keeps decisions, results, events, facts, to-dos and handoffs by kind. Built for individuals and small teams, it lets every app you use read and write the same records.\nSwitch apps and you explain it all again\nA changed decision gets written back as the old one. Why it was decided is lost too.\nWrite, replace, read ",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "data",
+        "code",
         "agents"
       ]
     },
     {
-      "id": "a75b26de-ecc7-4d49-a52a-3f0c8ff5b438",
-      "name": "ai-video",
-      "url": "https://github.com/khang99kl/ai-video",
-      "oneLiner": "AI video toolkit in pure Python: turn a topic into a shot list, scene prompts and a storyboard CSV — no API key.",
-      "description": "AI video toolkit in pure Python: turn a topic into a shot list, scene prompts and a storyboard CSV — no API key.\n- Topic → video outline + scene breakdown\n- Shot list, prompts and duration budget\n- Export storyboard JSON/CSV\ngit clone https://github.com/khang99kl/ai-video\ncd ai-video\npip install -r requirements.txt\npython -m ai_video plan --topic \"ai agents\" --seconds 60\n60s → 6 scenes | hook 5s |",
+      "id": "cb20b0f4-8714-4765-8c19-050d07c2ad8e",
+      "name": "Quality gates for AI agents",
+      "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+      "oneLiner": "This post shows how to put a quality gate in front of an AI agent, so a release can't ship when its evals fail.",
+      "description": "This post shows how to put a quality gate in front of an AI agent, so a release can't ship when its evals fail. The gate runs in GitHub Actions, and it sends every run to Pydantic Logfire so you can see which case failed and why.\nTo set a quality gate that blocks an AI agent release when evals fail, run a Pydantic Evals dataset as a pytest test in CI, make that job a required status check, and all",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "code",
+        "agents"
+      ]
+    },
+    {
+      "id": "a4ab4363-201b-467b-bcec-cb9bce90f80b",
+      "name": "Offloop",
+      "url": "https://offloop.org/",
+      "oneLiner": "The Slack alternative where your team and AI agents chat, share files, and get work done.",
+      "description": "AI-native team chat for humans and AI Agents\nThe Slack alternative where your team and AI agents chat, share files, and get work done.\nAI agents work right in team chat.\nMention an AI agent in any channel to hand off work—using shared context and built-in approvals.\n@Loopie Can you monitor future emails sent to fundraising@offloop.org?\nGrant me Google Workspace access to monitor fundraising@offloo",
+      "pricing": "free_trial",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "productivity",
+        "agents"
+      ]
+    },
+    {
+      "id": "4444f29b-3662-4daa-88d9-c0794974dde6",
+      "name": "Restore old photos and make them future-proof",
+      "url": "https://pinin.ai/",
+      "oneLiner": "Simply select the photos you want to restore.",
+      "description": "Drop your photo (or the entire photo album)\nSimply select the photos you want to restore. Pinin supports all major image formats, it can even handle bulk uploads.\nSome memories deserve to live forever, and so do your photos. Pinin can colorize, deblur, fix and repair damaged, faded, and vintage photos.\nThe first photo is 100% free. No credit card required.\n“Brought my grandmother's wedding photos ",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "code",
+        "image"
+      ]
+    },
+    {
+      "id": "a4c2ae69-8fd3-42e6-a67a-c87d16ec086b",
+      "name": "Little Mungbean • Simple AI Gateway Router",
+      "url": "https://github.com/znnz-api/Little-Mungbean",
+      "oneLiner": "Little Mungbean • A free, open-source, simple and lightweight AI Gateway Router.",
+      "description": "English • 中文 • Official website • Documentation\nLittle Mungbean • A free, open-source, simple and lightweight AI Gateway Router. It allows Codex, Claude and Antigravity to share a switchable, observable local gateway. It supports multi-API provider management, multi-account management, model injection, local protocol conversion, MCP Server & Skills installation and management, Token usage statisti",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "marketing",
+        "data",
+        "code"
+      ]
+    },
+    {
+      "id": "4c7c95ae-9f71-4239-b6c1-d68fffed1025",
+      "name": "ai-agents",
+      "url": "https://github.com/yyexee/ai-agents",
+      "oneLiner": "AI agents comparator: score frameworks on autonomy, tools, memory and cost, then pick the right one for a task.",
+      "description": "AI agents comparator: score frameworks on autonomy, tools, memory and cost, then pick the right one for a task.\nA complete software-development methodology for your coding agents, built on a set of composable skills and a short set of instructions that make sure your agent actually uses them.\n- Brainstorm → plan → implement → review, each step backed by a skill\n- Skills load automatically when the",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/yyexee/ai-agents",
+      "categories": [
+        "code",
+        "agents"
+      ]
+    },
+    {
+      "id": "6c6f279c-444d-4dea-ac8c-7170a3a0ea69",
+      "name": "ai-video",
+      "url": "https://github.com/khang99kl/ai-video",
+      "oneLiner": "AI video toolkit in pure Python: turn a topic into a shot list, scene prompts and a storyboard CSV — no API key.",
+      "description": "AI video toolkit in pure Python: turn a topic into a shot list, scene prompts and a storyboard CSV — no API key.\n一站式 AI 短视频生成工具 — 只需提供视频主题或关键词，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。\nAI video toolkit: give it a topic or keyword and it produces a script, matches footage, generates subtitles and background music, then assembles an HD short video.\n- Script generation — topic / keyword → scene-by-scene sc",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
       "isOpenSource": true,
       "githubUrl": "https://github.com/khang99kl/ai-video",
       "categories": [
         "code",
-        "video"
+        "video",
+        "voice"
       ]
     },
     {
-      "id": "7f65d6ca-77b6-4a70-b7f2-14702ebb7ee9",
-      "name": "fcode",
-      "url": "https://github.com/ftooling/fcode",
-      "oneLiner": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.",
-      "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine.\nMost coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. fcode\ncompiles into one native Rust workspace: a single daemon owns the append-only SQLite journal, and the CLI, Ratatui TUI, Tauri v2 Desktop app, ACP editor clients, ",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/ftooling/scoop-bucket.git",
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "1c97cee9-dd12-4bfa-9e8e-02b0a1ffe3ad",
-      "name": "ai-motion-studio",
-      "url": "https://github.com/gmidave/ai-motion-studio",
-      "oneLiner": "Turn Codex, Claude Code, or Cursor into a studio-grade motion graphics, 3D, VFX, editing, and audio pipeline — curated and maintained by @GMIDave.",
-      "description": "Turn Codex, Claude Code, or Cursor into a studio-grade motion graphics, 3D, VFX, editing, and audio pipeline — curated and maintained by @GMIDave.\nInstead of vendoring 38 conflicting, multi-gigabyte repositories (Node, Python, C/C++, Rust, Electron, CUDA, and mixed GPL/non-commercial licenses) into one bloated repo, AI Motion Studio gives your coding agent a single clean control plane:\n- Agent rou",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/gmidave/ai-motion-studio.git",
-      "categories": [
-        "code",
-        "voice",
-        "video"
-      ]
-    },
-    {
-      "id": "27cbc969-949c-494a-a010-1a21196c0015",
-      "name": "FateDial BaZi MCP Server",
-      "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
-      "oneLiner": "Deterministic Chinese calendar tools for AI assistants.",
-      "description": "Deterministic Chinese calendar tools for AI assistants. fatedial-bazi-mcp\nis a free, MIT-licensed Model Context Protocol (MCP) server that gives Claude Desktop, Cursor, Windsurf, VS Code, Cline and any MCP-compatible client six calculation-first tools — Four Pillars (BaZi), life K-line, Ziwei Doushu, Chinese almanac, BaZi compatibility, and 2027 Tai Sui & lucky colors.\nEvery result is computed loc",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/zsthimself/fatedial-bazi-mcp.git",
-      "categories": [
-        "code",
-        "design",
-        "writing"
-      ]
-    },
-    {
-      "id": "12340f69-94a7-4a1c-afb9-fe3d11154ba2",
-      "name": "Jade",
-      "url": "https://github.com/ianchitdas/Jade",
-      "oneLiner": "A second brain for you and your AI agents.",
-      "description": "A second brain for you and your AI agents.\nOffline, local-first Markdown desktop workspace. No account, remote service, AI runtime, or agent access.\nJade is a fast, local-first Markdown knowledge base built on Tauri 2, Rust, React, and CodeMirror 6. Plain UTF-8 Markdown files on disk—not a proprietary database or search index—are always the source of truth.\nYou can open any existing folder of Mark",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "data"
-      ]
-    },
-    {
-      "id": "6469e002-3ce6-4f42-b845-cab9ca149582",
-      "name": "SaaSHub",
-      "url": "https://www.adomnia-dev.com/",
-      "oneLiner": "Go with gopls, Delve, pprof, tests and coverage; Java/Spring on multimodule Maven and Gradle; Python with pytest and debugpy; JavaScript/TypeScript with Vitest, Jest and js-debug.",
-      "description": "Code Studio\nGo with gopls, Delve, pprof, tests and coverage; Java/Spring on multimodule Maven and Gradle; Python with pytest and debugpy; JavaScript/TypeScript with Vitest, Jest and js-debug. Apache Camel routes drawn as diagrams you can play step by step, a project topology map and the Exchange in the debugger, Quarkus dev mode, Go projects in WSL. Git with hunk staging, ripgrep search across the",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "data"
-      ]
-    },
-    {
-      "id": "a97d024b-0a07-4f1a-9cf6-75ea2d566790",
+      "id": "5f886ba4-c341-4091-9368-a0b39b55f7df",
       "name": "rune-betterui",
       "url": "https://github.com/anak1n-twelf/rune-betterui",
       "oneLiner": "Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices that reply, drawn as native cards under the model's message.",
@@ -196,13 +215,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/anak1n-twelf/rune-betterui",
       "categories": [
+        "design",
         "code",
-        "agents",
-        "design"
+        "agents"
       ]
     },
     {
-      "id": "964b9e75-4d48-404d-b0a0-3fdd793a3fea",
+      "id": "12b23f93-5ff2-4b51-9a29-431515180c52",
       "name": "ZeroKit",
       "url": "https://github.com/OskarGroth/ZeroKit",
       "oneLiner": "What does software engineering look like when humans are no longer writing the code?",
@@ -213,77 +232,43 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
+        "code",
         "writing"
       ]
     },
     {
-      "id": "2174d3f6-3c4f-43f6-adde-c4f3f73f8afb",
-      "name": "0prompt",
-      "url": "https://github.com/12123124/0prompt",
-      "oneLiner": "Adaptive red-team testing and security benchmarking for LLM endpoints.",
-      "description": "Adaptive red-team testing and security benchmarking for LLM endpoints.\nQuick start · Interactive shell · CLI reference · Docs · Security\nWarning\nAuthorization required. Only test systems you own or have written permission to assess. Use narrow scopes and conservative request budgets. The authorization note 0prompt records is an operator attestation; it does not verify permission.\n0prompt\nis a Node",
+      "id": "ce36e627-f2f4-44f2-909e-1a2a95d2490a",
+      "name": "enterprise-rag-platform",
+      "url": "https://github.com/Wyh-4/enterprise-rag-platform",
+      "oneLiner": "Self-hosted, multimodal RAG knowledge base.",
+      "description": "私有化 · 多模态 · RAG 知识库平台 — 把公司的 PDF / Word / Excel / PPT / 图片，变成可检索、可问答、可审计的内部知识库。\nSelf-hosted, multimodal RAG knowledge base. Turn your company's PDF / Word / Excel / PPT / images into a searchable, answerable, auditable internal knowledge base — one instance per company, data fully self-owned.\nYunfan is a private, multimodal Retrieval-Augmented Generation (RAG) knowledge-base platform for enterpris",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/12123124/0prompt.git",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
-        "agents",
         "data",
-        "security"
-      ]
-    },
-    {
-      "id": "687e370a-25fb-4a50-9666-380a38119003",
-      "name": "InfiniteGPU",
-      "url": "https://github.com/Scalerize/InfiniteGpu",
-      "oneLiner": "InfiniteGPU runs inference and training on Windows computers that opt in to share resources.",
-      "description": "InfiniteGPU runs inference and training on Windows computers that opt in to share resources. Requesters submit work from the desktop app or API. Providers choose whether to share a device and whether to allow direct connections. A .NET service schedules work, tracks progress and settles completed tasks in USD.\nDownload for Windows · API guide · Windows packaging\nIn API access → API keys, create a ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "data"
-      ]
-    },
-    {
-      "id": "02de7b41-812f-4767-a691-7d2fd2fcad15",
-      "name": "Shelp",
-      "url": "https://github.com/Kanai2003/shelp",
-      "oneLiner": "shell + help: the name joins SHEL from shell and HELP from help.",
-      "description": "shell + help: the name joins SHEL from shell and HELP from help.\nPlain English in, one shell command out. Fully offline.\nshelp\nturns a request like shelp what is my ip address\ninto one shell command, with a\nsafety label and a short explanation. It runs a tiny language model locally on your CPU: no\naccount, no API key, nothing leaves your machine. shelp never runs the command; it puts it on\nyour pr",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/Kanai2003/shelp",
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "af098d14-ee85-463c-8a76-b71eebbca848",
-      "name": "The_vission",
-      "url": "https://jayaragul.github.io/THE_VISSION/",
-      "oneLiner": "Research metadata preprint · Original publication 2026-12-23T05:00:00.",
-      "description": "Research 23 Dec 2026\nResearch metadata preprint · Original publication 2026-12-23T05:00:00.000Z · Latest revision Unavailable\narXiv:2612.37492v1 Announce Type: new Abstract: In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becom",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
         "rag",
-        "research",
         "code"
+      ]
+    },
+    {
+      "id": "ac7e87f6-0996-4bf4-aaa5-bc696793a77d",
+      "name": "CalcMint",
+      "url": "https://calcmint-woad.vercel.app/",
+      "oneLiner": "Instant, shareable calculators for AdSense, YouTube, freelance rates, SaaS MRR, AI API token costs, e-commerce margins, Stripe fees, loans, and runway.",
+      "description": "Smart Money Calculators for Builders, Creators & Founders\nInstant, shareable calculators for AdSense, YouTube, freelance rates, SaaS MRR, AI API token costs, e-commerce margins, Stripe fees, loans, and runway. Zero sign-up, zero uploaded data.\nGoogle AdSense Revenue Calculator\nEstimate daily, monthly, and annual Google AdSense earnings by niche RPM, Tier-1 traffic share, and pageviews. Includes a ",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "marketing",
+        "data",
+        "design"
       ]
     }
   ]
