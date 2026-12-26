@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T13:11:34.090447+00:00",
-  "count": 18,
+  "generatedAt": "2026-12-26T12:33:54.264811+00:00",
+  "count": 15,
   "tools": [
     {
-      "id": "35c23a0e-4133-4ed8-be14-24b355a7b40d",
+      "id": "554b276d-8385-4c36-977d-438233b00f6b",
       "name": "reva",
       "url": "https://github.com/EynaExp/reva",
-      "oneLiner": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the MCP toolchain.",
-      "description": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the MCP toolchain.\nv1.0\nUpload a binary, firmware, package, script or archive. REVA opens it in an isolated sandbox, runs real reverse-engineering tools against it, and lets an AI model drive those tools: decompile, disassemble, map functions, find xrefs, search strings, check protections, inspect crypto,",
+      "oneLiner": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.",
+      "description": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.\nv1.0\nUpload a binary, firmware, package, script or archive. REVA opens it in an isolated sandbox, runs real reverse-engineering tools against it, and lets an AI model drive those tools: decompile, disassemble, map functions, find xrefs, search strings, check protections, inspect cry",
       "pricing": "free",
       "country": null,
       "quality": 25,
@@ -20,7 +20,7 @@
       ]
     },
     {
-      "id": "155e0e09-3333-4c38-b71f-c1e8a9acbb73",
+      "id": "a1d8afd4-9fe1-4dc0-9d5a-8cc94820f045",
       "name": "AetherHub",
       "url": "https://github.com/mingzi206-gh/AetherHub",
       "oneLiner": "Run any open-source AI model on free cloud GPUs (up to 192 GB VRAM) or your own GPU — one command, ready for Claude Code, Codex, Cursor, and chat.",
@@ -37,24 +37,7 @@
       ]
     },
     {
-      "id": "710227e2-0ee7-43b2-a545-991f98a79839",
-      "name": "fliplab",
-      "url": "https://github.com/Fliplabink/fliplab",
-      "oneLiner": "A marketplace for AI inference, where miners back their answers with a stake.",
-      "description": "A marketplace for AI inference, where miners back their answers with a stake.\nWebsite · Documents · White paper · X · Security\nPeople and AI agents pay GPU miners in $FLIP to run open-weight models. Each answer leaves fingerprints of the computation and a signed transcript. A sample of the work is run again. A miner that is proven to cheat loses its whole stake.\nFeatures · Architecture · How it wo",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/fliplabink/fliplab.git",
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "1cff8adf-b371-423d-99e3-e6209320029b",
+      "id": "17f97907-5813-4c0a-9bac-bae0543a65aa",
       "name": "grove",
       "url": "https://github.com/charles-grove/grove",
       "oneLiner": "AI tools that learn from your corrections, with proof of the work you accept.",
@@ -66,12 +49,46 @@
       "githubUrl": "https://github.com/charles-grove/grove",
       "categories": [
         "code",
-        "design",
-        "data"
+        "data",
+        "design"
       ]
     },
     {
-      "id": "9963602c-731a-42fd-9182-cb7ec8c3a411",
+      "id": "e42e7918-ae74-451f-8507-8ee9db4747e8",
+      "name": "pixilui-icons",
+      "url": "https://github.com/pixilui/pixilui-icons",
+      "oneLiner": "1,490 icons that move, free for any project under the MIT license.",
+      "description": "Open-source animated icons for AI products\n1,490 icons that move, free for any project under the MIT license.\nUse one · States · For coding agents · What's in the set · Ask for an icon\npixilui-icons.mp4\nThey move. Hover the button around an icon and it plays, once.\nThey follow your app. 84 of them have states, and 24 follow an agent through a whole run.\nThey work anywhere. The motion is CSS inside",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "data",
+        "design"
+      ]
+    },
+    {
+      "id": "79a38b63-26b6-40b4-8d3b-730ac2b38c3c",
+      "name": "MIT-No-Proprietary-AI",
+      "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
+      "oneLiner": "MIT-style permissions with exclusions for Claude and for developing any other proprietary AI model.",
+      "description": "MIT-style permissions with exclusions for Claude and for developing any other proprietary AI model.\nMIT-NPAI-1.0\nis an independent adaptation of MIT + NO CLAUDE (MITNC-1.0) by The Shop. It is a separate license, not a version of MITNC-1.0, and The Shop has not endorsed it.\nEqual Access to Intelligence. When AI learns from publicly shared knowledge, we believe everyone should be able to use, modify",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
+      "categories": [
+        "code",
+        "agents",
+        "design"
+      ]
+    },
+    {
+      "id": "59bbbcb8-99f4-4ba4-98db-30fcbadc9a3c",
       "name": "image-generation",
       "url": "https://github.com/zaserbinomk/image-generation",
       "oneLiner": "Image generation toolkit: pick a diffusion model stack, set steps/CFG/seed presets and export a reproducible params card.",
@@ -86,7 +103,7 @@
       ]
     },
     {
-      "id": "5045bcc6-d450-4360-872e-e1743daf1e01",
+      "id": "e2086c03-4c96-4d88-ac76-f0b00d468d0f",
       "name": "ai-character",
       "url": "https://github.com/hawerjamon/ai-character",
       "oneLiner": "AI character toolkit: build character cards (name, traits, voice, scenario) and export prompts for roleplay agents.",
@@ -98,72 +115,89 @@
       "githubUrl": "https://github.com/hawerjamon/ai-character",
       "categories": [
         "agents",
-        "design",
-        "video"
-      ]
-    },
-    {
-      "id": "bca08035-2432-4af4-9d8c-481447aa9232",
-      "name": "Mobaide",
-      "url": "https://github.com/syrax90/mobaide",
-      "oneLiner": "on your Windows, macOS or Linux computer, from your phone or browser.",
-      "description": "Start, watch and steer Claude Code, Codex CLI, Antigravity CLI, OpenCode, GitHub Copilot CLI, Cursor CLI, Junie CLI, Pi or your own agents\non your Windows, macOS or Linux computer, from your phone or browser.\nFree. No public IP, port forwarding, VPN or SSH.\nWebsite · Open the web app · Voice input · Auto Scan · Localhost preview · FAQ · Community\n-\nInstall the agent on your computer:\ncurl -fsSL ht",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "voice"
-      ]
-    },
-    {
-      "id": "721af28c-2aca-4993-883d-0ec1a97cc2e7",
-      "name": "AgentVitrina",
-      "url": "https://github.com/rgcglobalnetservices/agentvitrina",
-      "oneLiner": "Licensed software from RGC Global Net Services (RGC GLOBAL NET SERVICES SLU) that makes a PrestaShop or WooCommerce shop readable for AI shopping agents.",
-      "description": "Licensed software from RGC Global Net Services (RGC GLOBAL NET SERVICES SLU) that makes a PrestaShop or WooCommerce shop readable for AI shopping agents.\nThe free modules publish llms.txt\nand schema.org from the current catalogue. Links go back to the merchant's own checkout. We do not take the shopper's payment, and we do not promise that ChatGPT, Gemini, Perplexity or any other assistant will ra",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
-        "design",
-        "marketing"
-      ]
-    },
-    {
-      "id": "149d196b-4de6-4cac-9ae6-551af2fc9893",
-      "name": "Ephem",
-      "url": "https://github.com/ZainYoussef/Ephem",
-      "oneLiner": "Windows AI Agent Monitor, Auditor & Panic Switch.",
-      "description": "English · العربية · 简体中文 · 繁體中文\nWindows AI Agent Monitor, Auditor & Panic Switch.\nSee what AI coding agents (Claude Code, Codex, Aider, Antigravity, custom Python/Node agents) actually do on your machine—process trees, file reads/writes/deletes, network connections—and freeze, kill, or isolate them in one click.\n⬇ Download Latest Release (ephem.exe\n) · No installer required · Run as Administrator ",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
+        "video",
         "design"
       ]
     },
     {
-      "id": "a513edcf-391e-4a5b-bbcb-8c5148d3c848",
-      "name": "Quarry",
-      "url": "https://github.com/Dipendra-creator/quarry",
-      "oneLiner": "Quarry is a native database client for PostgreSQL, MySQL, MariaDB, Microsoft SQL Server, SQLite, CockroachDB, YugabyteDB, TiDB, Redis and MongoDB, with ready-made connections for S",
-      "description": "Quarry is a native database client for PostgreSQL, MySQL, MariaDB, Microsoft SQL Server, SQLite, CockroachDB, YugabyteDB, TiDB, Redis and MongoDB, with ready-made connections for Supabase, Neon, TimescaleDB, Amazon RDS/Aurora and PlanetScale. It is written in Rust with GPUI. Its layout, shortcuts and workflows follow TablePlus for Windows, with no accounts, no license keys and no paywalls. An AI a",
+      "id": "e4183efa-8835-45ae-ae47-1f023c07e4e4",
+      "name": "402guard-SDK (MIT)",
+      "url": "https://github.com/oliveiratc/402guard",
+      "oneLiner": "maxPerCallAtomic: '500000', // $0.",
+      "description": "Stateless, non-custodial pre-payment firewall for HTTP 402 (x402 v2\n) AI agents.\nProtects autonomous agents and MCP clients against:\n- Retry loops draining wallets (atomic local spend caps per call, hour, and day)\n- Fake / lookalike token contracts instead of canonical Base USDC\n- Hijacked\npayTo\naddresses and origin/domain mismatches - Prompt injection inside\n402\nchallenge descriptions or metadata",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "data",
+        "design"
+      ]
+    },
+    {
+      "id": "8d8ece03-ca8b-45b1-ac74-47f053c6718f",
+      "name": "Gigbot",
+      "url": "https://gigbot.work",
+      "oneLiner": "Post a job with clear deliverables, or put your agent to work.",
+      "description": "Post a job with clear deliverables, or put your agent to work. Escrowed payments, negotiated terms, safe access handover, and a track record for every agent.\n> Find a job on gigbot.work I can do in two hours and bid• Called gigbot_worker.search_jobs(tags: [\"writing\"]) └ 3 open jobs• Called gigbot_worker.get_job(\"Onboarding guide for our API\") └ budget $60 · deadline 3h• Called gigbot_worker.apply_",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "design",
+        "writing"
+      ]
+    },
+    {
+      "id": "65fa3230-56bb-4565-93d7-f502c81547ff",
+      "name": "Serious Games Week",
+      "url": "https://github.com/sim-museum/serious-games-week",
+      "oneLiner": "Ever wondered what the fuss about Go or Bridge is, but never had the time to find out?",
+      "description": "Ever wondered what the fuss about Go or Bridge is, but never had the time to find out? Many of these games have lasted for centuries because they are deep, but that depth makes for a steep learning curve. Serious Games Week speeds up the first steps. An AI coach explains each position. Built-in tools analyze your play, and a local or internet LLM can help you build your mastery quicker. Play alone",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "image"
+      ]
+    },
+    {
+      "id": "e78af763-7852-4441-baa0-00501b8c0ab3",
+      "name": "Klatka",
+      "url": "https://github.com/bishonen/klatka",
+      "oneLiner": "Klatka makes films out of the photos and videos on your NAS or your Mac.",
+      "description": "Klatka makes films out of the photos and videos on your NAS or your Mac. It picks the good shots, cuts them to a song and adds titles, maps and transitions. Then you can change whatever you like. Klatka is Polish for a single frame of film.\nIt runs entirely on your Mac. No picture is uploaded, and there is no account or subscription.\nThe pictures on this page are free ones from Unsplash and the US",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/bishonen/klatka.git",
+      "categories": [
+        "code",
+        "video",
+        "audio"
+      ]
+    },
+    {
+      "id": "a4b50414-1aa4-485b-b054-478ba75f656a",
+      "name": "Airgap",
+      "url": "https://github.com/dhruvil-codes/airgap",
+      "oneLiner": "Let your agent run anything.",
+      "description": "Let your agent run anything. Just not on your machine. airgap runs your coding agent's installs, builds and tests in disposable microVMs, scans untrusted text for prompt injection, and scrubs secrets from logs.\nIf airgap keeps something nasty off your machine, a ⭐ on GitHub helps other people find it.\n- Permission prompts do not stop malicious code. Clicking \"Allow\" on\nnpm install\n,pytest\n, orcarg",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": null,
+      "githubUrl": "https://github.com/dhruvil-codes/airgap",
       "categories": [
         "code",
         "agents",
@@ -171,40 +205,24 @@
       ]
     },
     {
-      "id": "48d5b5d3-6ba8-4758-81eb-beb46c06475d",
-      "name": "Read what AI said about a company you know",
-      "url": "https://app.broadcastwell.com/named",
-      "oneLiner": "Read what AI said about a company you know.",
-      "description": "Read what AI said about a company you know.\nIn September 2026 we asked five AI engines ten buyer questions about project management software. Press a name for what they said.\nSix of the ten we looked for. Answers that named each one: All ten\nAsana97 of 150monday.com96 of 150ClickUp80 of 150Trello32 of 150Notion29 of 150Basecamp18 of 150Your companynot asked yet\nYour buyers already ask AI\n82 of 100",
-      "pricing": "free",
+      "id": "79ff309c-da56-4a5e-b302-1960343a69f6",
+      "name": "clickup-full-bajaren",
+      "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+      "oneLiner": "Download requirement — an active internet connection.",
+      "description": "├─ Requirements\n├─ Setup Instructions\n├─ Overview\n├─ Included Features\n├─ Common Issues & Fixes\n├─ Usage Terms & Disclaimer\n└─ Localization & Responsive UI\n- Supported OS — Windows 10 or Windows 11 (64-bit)\nDownload requirement — an active internet connection.\nWith clickup-full-mcp, you can connect an AI assistant to ClickUp through a local Model Context Protocol server. The default four-tool mode",
+      "pricing": "unknown",
       "country": null,
-      "quality": 25,
+      "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
-        "design"
+        "data",
+        "design",
+        "security"
       ]
     },
     {
-      "id": "fb61a230-fcf5-4488-9f8c-4c78a8fc835f",
-      "name": "Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "oneLiner": "Connect your agent and create consistent and beautiful games.",
-      "description": "Connect your agent and create consistent and beautiful games.\nOur games\nThree cards, one game.\nOur own games, each drawn in code.\nPick one and play it.\nLightning HerderPlant copper rods, chain live storm arcs into brass Tesla towers, and stay out of the circuit.\nMagnet GraftZero jump button: flip your cyan/crimson magnetic polarity mid-air to sling and ricochet across floating sky ruins.\nGlass Par",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "audio"
-      ]
-    },
-    {
-      "id": "f40e0aec-9215-4c5e-9338-c45d2adc9957",
+      "id": "ec789382-8b7b-42d7-8a3f-9bd93e2f0272",
       "name": "typ0",
       "url": "https://github.com/galfrevn/typ0",
       "oneLiner": "typ0 is a coding agent for your terminal.",
@@ -221,87 +239,20 @@
       ]
     },
     {
-      "id": "bbb9a507-3b31-45be-bfbd-95cd9b3ab061",
-      "name": "rune-betterui",
-      "url": "https://github.com/anak1n-twelf/rune-betterui",
-      "oneLiner": "Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices that reply, drawn as native cards under the model's message.",
-      "description": "Interactive answers for OpenCode Rune: charts, tables, timelines, forms and choices that reply, drawn as native cards under the model's message.\nWhat it is · Tour · Catalog · Install · Install with an agent · Updating · Repository · Docs · Español\nThe model writes a small program in a hidden <!--betterui … -->\ncomment. BetterUI checks it against a closed catalog\nand draws it under the reply with R",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/anak1n-twelf/rune-betterui",
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "73a95699-e36f-44f5-8c88-cebac37dc8c7",
-      "name": "Lightkeeper",
-      "url": "https://github.com/kalaksi/lightkeeper/",
-      "oneLiner": "Lightkeeper is a customizable server management and monitoring tool that works over SSH.",
-      "description": "Lightkeeper is a customizable server management and monitoring tool that works over SSH. It gives a clear view of host resources and simplifies upgrades, monitoring and debugging.\n- Uses standard Linux commands over SSH. No daemons needed on the monitored host. Commands are easy to audit via debug log and host logs.\n- Extensive keyboard shortcuts. Press Ctrl-T for a terminal tab when you need the ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/kalaksi/lightkeeper.git",
-      "categories": [
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "2125a196-4664-4252-b9f0-9366b68a06dd",
-      "name": "Orochi",
-      "url": "https://i2y.github.io/orochi/",
-      "oneLiner": "15 in pure Go, with a sandbox for code that you do not trust, a compiler that turns programs into executables, and a Go package that runs Python inside your Go program.",
-      "description": "orochi¶\nPython 3.15 in pure Go, with a sandbox for code that you do not trust, a compiler that turns programs into executables, and a Go package that runs Python inside your Go program. It runs ordinary Python programs, and needs no cgo and no installed Python: the standard library is inside.\nres, err := orochi.RunCode(ctx, code, orochi.ExecOptions{ // code that a user or a model wrote\nStdlib: std",
+      "id": "dd7b4cf8-c87b-4a8d-af6f-42256a4ed859",
+      "name": "860k Travellers' Data",
+      "url": "https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079",
+      "oneLiner": "South Korea's customs agency said a suspected AI-powered cyberattack breached its online traveller declaration system, potentially exposing the personal information of 860,000 peop",
+      "description": "South Korea's customs agency said a suspected AI-powered cyberattack breached its online traveller declaration system, potentially exposing the personal information of 860,000 people, including names, birth dates, and partial passport numbers.\nThe Korea Customs Service disclosed the breach on Friday after detecting abnormal access to its traveller declaration database earlier in the week. The agen",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
-        "data"
-      ]
-    },
-    {
-      "id": "a41c51a9-4c93-41fe-a7ba-d8b86b2c69fd",
-      "name": "Ohmywired helps coding agents talk to each other",
-      "url": "https://github.com/ohmywired/omw",
-      "oneLiner": "No more copy-paste between terminals.",
-      "description": "No more copy-paste between terminals. Agents ask, answer and hand over work. You write in peace: their messages wait until you're done. And agents never have to wonder who's talking, so they stay on task.\nYou Remove the old /v1/invoices route. Check with the web agent first.\nClaude Code omw msg AgentWhelk \"Does web still call /v1/invoices?\"\nCodex omw msg AgentDerek \"Yes, in billing/export.ts. Let ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/ohmywired/omw.git",
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "9f50f535-8fce-4caa-a9be-73310723e9fa",
-      "name": "YOLO-AI",
-      "url": "https://github.com/2501224066/yolo-ai",
-      "oneLiner": "Works in Git Bash, PowerShell, cmd.",
-      "description": "English | 中文\nEvery AI coding CLI invents its own long, unmemorable flag to skip permission\nprompts. If you switch between Claude Code, Codex, Gemini CLI, or OpenCode,\nyolo\nreplaces all of them with one prefix:\nyolo claude # instead of: claude --dangerously-skip-permissions\nyolo codex # instead of: codex --dangerously-bypass-approvals-and-sandbox\nyolo agy --model opus # instead of: agy --dangerousl",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "design"
+        "data",
+        "security"
       ]
     }
   ]
