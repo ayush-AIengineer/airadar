@@ -1,26 +1,9 @@
 {
-  "generatedAt": "2026-12-27T12:46:01.685540+00:00",
+  "generatedAt": "2026-12-28T15:44:50.312059+00:00",
   "count": 26,
   "tools": [
     {
-      "id": "92f15d30-127f-4310-8f5d-d4cb5214b46f",
-      "name": "reva",
-      "url": "https://github.com/EynaExp/reva",
-      "oneLiner": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.",
-      "description": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.\nv1.1\nUpload a binary, firmware, package, script or archive. REVA opens it in an isolated sandbox, runs real reverse-engineering tools against it, and lets an AI model drive those tools: decompile, disassemble, map functions, find xrefs, search strings, check protections, inspect cry",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "f238aef8-480a-44da-a534-0ddb2debbe2a",
+      "id": "4e59eaf3-53fd-4db0-94e8-048341bcf95c",
       "name": "ventirey-ai",
       "url": "https://github.com/bigomaria34-oss/ventirey-ai",
       "oneLiner": "An AI platform in Telegram: models for conversation, coding and roleplay, research, website and app scanning, and APIs for OpenCode.",
@@ -31,13 +14,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
+        "code",
         "search"
       ]
     },
     {
-      "id": "6004180d-0d2a-46ee-ad5f-1e54b1f3cf9c",
+      "id": "6f5c1665-9bab-44fc-a709-f9a2b8bf0824",
       "name": "typ0",
       "url": "https://github.com/galfrevn/typ0",
       "oneLiner": "A lightweight, open-source coding agent for your terminal.",
@@ -48,13 +31,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/galfrevn/typ0",
       "categories": [
-        "code",
         "agents",
-        "design"
+        "design",
+        "code"
       ]
     },
     {
-      "id": "631f41ec-17df-4e6a-a62c-1a6cbf49cd74",
+      "id": "56f04dea-de6b-40c9-a6c6-3fde6f0a4ee7",
       "name": "AetherHub",
       "url": "https://github.com/mingzi206-gh/AetherHub",
       "oneLiner": "Run any open-source AI model on free cloud GPUs (up to 192 GB VRAM) or your own GPU — one command, ready for Claude Code, Codex, Cursor, and chat.",
@@ -65,13 +48,13 @@
       "isOpenSource": true,
       "githubUrl": null,
       "categories": [
+        "design",
         "code",
-        "agents",
-        "design"
+        "rag"
       ]
     },
     {
-      "id": "37554e03-15ca-4d45-8af5-3013bf5a51b4",
+      "id": "a168e3a3-e933-4ce3-97ef-4b7cc95f99df",
       "name": "fliplab",
       "url": "https://github.com/Fliplabink/fliplab",
       "oneLiner": "A marketplace for AI inference, where miners back their answers with a stake.",
@@ -82,30 +65,30 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/fliplabink/fliplab.git",
       "categories": [
-        "code",
         "agents",
-        "design"
+        "design",
+        "code"
       ]
     },
     {
-      "id": "eb325ea3-1f29-4751-8fc6-d3e86dc0fc8d",
-      "name": "grove",
-      "url": "https://github.com/charles-grove/grove",
+      "id": "741ff09f-798f-45b8-9966-4dfd38ad4a85",
+      "name": "self-improving-ai-tools",
+      "url": "https://github.com/david-pigent/self-improving-ai-tools",
       "oneLiner": "AI tools that learn from your corrections, with proof of the work you accept.",
-      "description": "AI tools that learn from your corrections, with proof of the work you accept.\nWebsite · Open Studio · X\n$GROVE on Robinhood Chain (chain ID 4663)0xf338Dc2f2A71A48849BA5EE1e24F22f760Bc0232\nGrove is an open source workspace for everyday AI jobs: checking a message for scams, explaining a letter, writing a reply, asking your own documents. When an answer misses, you correct it once. Grove turns the c",
+      "description": "AI tools that learn from your corrections, with proof of the work you accept.\n$GROVE on Robinhood Chain (chain ID 4663)0xf338Dc2f2A71A48849BA5EE1e24F22f760Bc0232\nGrove is an open source workspace for everyday AI jobs: checking a message for scams, explaining a letter, writing a reply, asking your own documents. When an answer misses, you correct it once. Grove turns the correction into a lesson, r",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/charles-grove/grove",
+      "githubUrl": "https://github.com/david-pigent/self-improving-ai-tools",
       "categories": [
-        "code",
         "design",
-        "data"
+        "data",
+        "code"
       ]
     },
     {
-      "id": "86ce5037-7dc6-4079-a9f9-dd836209e9ed",
+      "id": "155b4569-ccee-4b6c-921c-ce6196d033a4",
       "name": "pixilui-icons",
       "url": "https://github.com/pixilui/pixilui-icons",
       "oneLiner": "1,490 icons that move, free for any project under the MIT license.",
@@ -116,13 +99,61 @@
       "isOpenSource": true,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
-        "data"
+        "data",
+        "code"
       ]
     },
     {
-      "id": "ff6529ff-6c53-44d1-a48f-eab208cfcf88",
+      "id": "37cab9f4-338f-45d5-9307-db4c942c06a6",
+      "name": "coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide",
+      "url": "https://github.com/EmmittPajerski7779/coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide",
+      "oneLiner": "Elon Musk teased Grok 4.",
+      "description": "Elon Musk teased Grok 4.8 and Grok 3.6T training on Christmas Eve as Microsoft prepares default Grok access in Copilot on Jan 21, 2027—here is how beginners keep auto-renewals and usage-based billing under control with CoreGold.\nGrok 4.8 & Usage-Based Copilot Billing Ahead: How to Manage AI Auto-Renewals Without Wasting Money\nOn December 21, 2026, reports highlighted Elon Musk previewing Grok 4.8 ",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "code"
+      ]
+    },
+    {
+      "id": "2b9c1719-1294-4221-99b8-51e9afff78f1",
+      "name": "coregold-usdt-vcc-openai-codex-16x-one-card-vs-multiple-cards",
+      "url": "https://github.com/jaronhonda387-design/coregold-usdt-vcc-openai-codex-16x-one-card-vs-multiple-cards",
+      "oneLiner": "OpenAI reported on December 20, 2026 that Codex coding agents made 16x more research design decisions—should you put all your AI tools on one card or split them across 2–3 cards?",
+      "description": "OpenAI reported on December 20, 2026 that Codex coding agents made 16x more research design decisions—should you put all your AI tools on one card or split them across 2–3 cards? Here is the beginner's answer with CoreGold.\nOpenAI Codex Agent Decisions Surge 16x: Can One Virtual Card Cover Multiple AI Tools?\nOn December 20, 2026, OpenAI reported that its Codex coding agent made 16x more research d",
+      "pricing": "free_trial",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "design",
+        "code"
+      ]
+    },
+    {
+      "id": "104d3b36-15f2-4b99-810f-fa3371adfd29",
+      "name": "coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist",
+      "url": "https://github.com/pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist",
+      "oneLiner": "coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist",
+      "description": "AI 工具每个月出新，旧会员忘了取消白白扣钱？教你用 10 分钟时间 + CoreGold 母钱包管理法，每月轻松省下 $50+ 的隐形订阅浪费。\n很多重度效率玩家在盘点账单时都会吓一跳：明明平时只用两款 AI 工具，每个月却莫名其妙扣了将近 $100\n——原因就是各种旧的修图软件、翻译插件、云盘和过期试用还在后台自动续费。\n- 给每月 AI 支出定一个总预算：比如只往 CoreGold「我的钱包」 里每月充\n$60\n左右的 USDT，总额封顶，花光前自然会提醒自己复盘。 - 用“卡片余额”倒逼自己做取舍：主力卡里只放当月必续的固定会员费用（多留\n$2~$5\n缓冲）；那些“好像偶尔会用到”的软件放在另一张独立小额卡里。 - 每月底 3 分钟清理一次「卡片管理」：打开 CoreGold 后台看一眼每张卡的扣款流水，超过 2 周没打开过的工具，直接点 「提现」 把余款收回来，再顺手点一下 「冻",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code"
+      ]
+    },
+    {
+      "id": "daed9c86-52ff-43c1-a936-66d6b0534e80",
       "name": "coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice",
       "url": "https://github.com/nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice",
       "oneLiner": "coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice",
@@ -137,54 +168,24 @@
       ]
     },
     {
-      "id": "6c3ae409-cf45-40fa-a473-4fbcaf0933c6",
-      "name": "coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money",
-      "url": "https://github.com/nooxebas-sketch/coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money",
-      "oneLiner": "coregold-usdt-vcc-how-to-manage-ai-auto-renewal-save-money",
-      "description": "每个月不知不觉为“早就不用的 AI 工具”付钱？分享一套 10 分钟即可落地的订阅管理方法，教你用 CoreGold 虚拟卡 的余额限额与一键冻结功能，把每月冤枉钱省下来。\nAI 工具迭代极快，可能上个月你为了做一个视频或写一段代码订阅了 4 款软件，这个月早已换了新工具，但旧软件还在后台默默按月自动扣费。\n4 个马上就能省钱的自动续费管理习惯：\n- 建立一张“月度订阅清单”：记下你目前所有付费 AI 工具的名称、月费金额和下次扣款日期；\n- 用 CoreGold 给每类工具设定“定额预算”：只往主力卡里充当月预算（外加\n$2~$5\n缓冲），不往卡里长期沉淀大额闲钱； - 所有“免费试用”统一走试用专卡：专门留一张只放\n$3~$5\n的卡片去绑 7 天试用，即使忘了取消，也扣不走全年$100+\n的费用； - 每月底进「卡片管理」做一次“断舍离”：哪个工具这个月没打开超过 3 次，直接把对应卡",
+      "id": "181d7fc6-a6a1-4b4f-abba-f519e7fc59e4",
+      "name": "coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide",
+      "url": "https://github.com/nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide",
+      "oneLiner": "As Meta's Muse AI agent launches in the EU connecting local retailers and shoppers, European checkouts frequently trigger 3DS verification codes—here is what 3DS means in plain Eng",
+      "description": "As Meta's Muse AI agent launches in the EU connecting local retailers and shoppers, European checkouts frequently trigger 3DS verification codes—here is what 3DS means in plain English and how CoreGold handles wallet verification instantly.\nMeta Muse AI Agent Expands to the EU: What Is 3DS Verification & Why Do Some Checkouts Ask for a Code?\nIn December 2026, Meta expanded its Muse AI agent into t",
       "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code"
-      ]
-    },
-    {
-      "id": "b3ea4f45-9880-4b87-84be-511b91dd56a4",
-      "name": "coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription",
-      "url": "https://github.com/gossageangrej-eng/coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription",
-      "oneLiner": "coregold-usdt-vcc-chatgpt-web-vs-apple-app-store-subscription",
-      "description": "开通 ChatGPT Plus 是在网页端绑卡划算，还是走苹果 App Store 内购省心？从绑卡难度、税费、退订便利度与使用场景四个维度讲透，帮你选出最适合自己的订阅方式。\n很多新手准备开 ChatGPT Plus 时都会纠结：到底在电脑网页端开，还是在 iPhone 的 App Store 里开？两者本质上都能正常使用会员权益，但在付款与管理体验上区别很明显：\n不管选哪种，CoreGold 都能无缝支持：\n- 走网页端：直接用 CoreGold 的 AI 工具 美区卡 BIN + 自动生成的北美账单地址直绑付款；\n- 走苹果端：CoreGold 全卡段支持绑定 Apple Pay（在卡片、商户及设备均支持的情况下使用），一秒确认订阅。\n打开 👉 https://app.coregold.io/signup?invite_code=ADvlj9b，用常用邮箱注册并登录后台。\n- 点击左",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code"
-      ]
-    },
-    {
-      "id": "96ff9e32-3648-4694-a003-ddd5187c1df8",
-      "name": "MIT-No-Proprietary-AI",
-      "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
-      "oneLiner": "MIT-style permissions with exclusions for Claude and for developing any other proprietary AI model.",
-      "description": "MIT-style permissions with exclusions for Claude and for developing any other proprietary AI model.\nMIT-NPAI-1.0\nis an independent adaptation of MIT + NO CLAUDE (MITNC-1.0) by The Shop. It is a separate license, not a version of MITNC-1.0, and The Shop has not endorsed it.\nEqual Access to Intelligence. When AI learns from publicly shared knowledge, we believe everyone should be able to use, modify",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
-      "categories": [
-        "code",
         "agents",
-        "design"
+        "design",
+        "code"
       ]
     },
     {
-      "id": "b2380732-2d7c-4cc7-b61b-2f02df8da9b8",
+      "id": "dc9c773b-d433-4cb1-8238-c2602bd64243",
       "name": "coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained",
       "url": "https://github.com/blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained",
       "oneLiner": "Google launched Gemini Helium on December 18, 2026 at $1.",
@@ -199,45 +200,43 @@
       ]
     },
     {
-      "id": "649c487c-4747-4428-8f39-74c3d3c9f97a",
-      "name": "Intel GPU D270",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "oneLiner": "The pace of innovation in generative and agentic AI continues to accelerate.",
-      "description": "The pace of innovation in generative and agentic AI continues to accelerate. Emerging models are introducing increasingly sophisticated architectures and capabilities, creating new opportunities for developers while placing greater demands on AI infrastructure.\nKeeping pace with this innovation requires more than powerful hardware. It requires a mature and adaptable software stack that can rapidly",
-      "pricing": "open_source",
+      "id": "e527ed80-66e2-4649-a028-b3067f24fa28",
+      "name": "SomebodyGPT",
+      "url": "https://somebodygpt.com/",
+      "oneLiner": "Our most human AI yet: slower, moodier and wrong more often.",
+      "description": "Somebody – Let a stranger be your AI\nOur most human AI yet: slower, moodier and wrong more often. It’s a fake AI, or a nisemono AI as it would be called in Japanese. Ask anything, the way you’d ask ChatGPT. Then take a shift and be the upgrade yourself.\nHow does it work?\nWhoever is on shift gets your question and has 120 seconds to answer it, in text or a drawing. Asking costs credits and answerin",
+      "pricing": "free",
       "country": null,
       "quality": 25,
-      "isOpenSource": true,
+      "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
-        "design",
-        "productivity"
+        "code"
       ]
     },
     {
-      "id": "e665b202-4a4a-4c2c-9f9c-fec5f31c2dac",
-      "name": "Hater's Guide to the AI Bubble",
-      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
-      "oneLiner": "Soundtrack: Mack Glocky and Anthony Vincent – Party In The U.",
-      "description": "Soundtrack: Mack Glocky and Anthony Vincent – Party In The U.S.A.\nThis has been an incredible year for the premium newsletter, and I’m extending my $10 off annual ($60 a year) for life sale through the end of 2027 (click here for the deal!), though you can also subscribe for $18 a quarter, or $7 a month if you’d like.\nIn return you get access to the entire Where’s Your Ed At Premium archive, all w",
-      "pricing": "open_source",
+      "id": "9700b88f-43a6-4382-8f69-9a13273bbc68",
+      "name": "LanzAudio",
+      "url": "https://lanzaudio.app/library",
+      "oneLiner": "Go past the public rooms into the working West Wing, the family quarters, and the hidden machinery of 1600 Pennsylvania Avenue.",
+      "description": "LanzAudio Library\nFeatured\nFeatured\nWorld English Bible — Catholic Edition\nPublic Domain scripture\nFeatured\nThere's No Going Back. I Love A.I.\nAI-narrated documentary\nFeatured\nInside the White House: The Rooms the Tours Never Show · about 57 min listen\nDocumentary\nGo past the public rooms into the working West Wing, the family quarters, and the hidden machinery of 1600 Pennsylvania Avenue.\nFeature",
+      "pricing": "paid",
       "country": null,
       "quality": 25,
-      "isOpenSource": true,
+      "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "agents",
-        "design"
+        "code",
+        "audio"
       ]
     },
     {
-      "id": "6bba7636-56dd-4523-aa23-5545fa1412ea",
-      "name": "Nvidia GPUs and foundation models are obsolete",
-      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
-      "oneLiner": "With AI in its current state, while AI can be useful, I also get why AI is hated.",
-      "description": "Nvidia GPUs and foundation models are obsolete\nWith AI in its current state, while AI can be useful, I also get why AI is hated. AI haters have legitimate reasons. Heck, even I was in the anti-AI camp for a while.\nThat being said, while I’m no AI expert, I’m starting to feel Nvidia GPUs and foundation models are already obsolete. We’re just building bigger models hoping your Fidelity account and B",
+      "id": "b8a6603b-a912-4edb-b08e-c7b6afc38428",
+      "name": "Veda",
+      "url": "https://github.com/vahmoh/Veda",
+      "oneLiner": "An operating system written in Rust, with an agent built into the system: use it as a desktop, or hand it the screen.",
+      "description": "The Agentic-Native Operating System\nAn operating system written in Rust, with an agent built into the system: use it as a desktop, or hand it the screen.\nTwo modes · Screenshots · Quick start · Make an app agentic · Architecture · Documentation\nVeda 0.2.0 on film, under four minutes, about an operating system whose agent works with the Wi-Fi off:\nSay \"Hey Veda, switch my wallpaper to the dunes\" an",
       "pricing": "free",
       "country": null,
       "quality": 25,
@@ -245,80 +244,63 @@
       "githubUrl": null,
       "categories": [
         "code",
+        "voice",
+        "image"
+      ]
+    },
+    {
+      "id": "7f70459a-057c-40f2-9a8b-6cd1d16dddab",
+      "name": "Charter",
+      "url": "https://charterhq.io/",
+      "oneLiner": "New agents start in shadow mode and don't act until you let them.",
+      "description": "You make the call\nNew agents start in shadow mode and don't act until you let them. When you approve an action, you approve exactly that. If anything changes, you'll need to approve it again.\nCharter builds them for you. You see every step, get the results, and make the big calls. Open source, on your own servers.\nJoin the waitlist and get 10% off your first 3 months.\nThe discount is for everyone ",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "agents",
         "design",
         "data"
       ]
     },
     {
-      "id": "4dfa1e5a-d937-4287-aa57-c11211d486fb",
-      "name": "Orso",
-      "url": "https://projectorso.cc/",
-      "oneLiner": "Your GitHub repository is already an AI-native CMS.",
-      "description": "Your GitHub repository is already an AI-native CMS.\nYour team edits the site visually in Orso. You review every change as a pull request.\nFree and open source · Your content stays in GitHub\nPick anything on the page and ask the assistant to change it.\nWorks with the stack you already have\nAstro, Next.js, Nuxt, 11ty, SvelteKit, Remix or TanStack Start, with Markdown and GitHub, for the site. Claude",
-      "pricing": "open_source",
+      "id": "797c4f52-7411-4841-98dd-fac33997dede",
+      "name": "system-prompts-ai-tools",
+      "url": "https://github.com/joranemla/system-prompts-ai-tools",
+      "oneLiner": "A living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agents.",
+      "description": "A curated archive of system prompts and model notes from popular AI tools\n🔥 system-prompts-ai-tools — a living archive of system prompts from real AI products\nA living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agents.\nBrowse it by tool, search for a phrase to see how different products are actually instructed, or diff a snapshot over time ",
+      "pricing": "unknown",
       "country": null,
-      "quality": 25,
+      "quality": 10,
       "isOpenSource": true,
-      "githubUrl": null,
+      "githubUrl": "https://github.com/joranemla/system-prompts-ai-tools",
       "categories": [
-        "code",
         "agents",
-        "writing"
-      ]
-    },
-    {
-      "id": "52015b2c-bc36-405a-991d-5f5ed07d37bf",
-      "name": "DeepTrainer",
-      "url": "https://deeptrainer.com",
-      "oneLiner": "How do backpropagation and resilient propagation update the weights of a network?",
-      "description": "Learning from errors\nHow do backpropagation and resilient propagation update the weights of a network?\nRProp in matrix formI built these tools and wrote these notes to help me understand how neural networks work. As I learn about transformers, CNNs, RNNs and JEPA models, I find it helps to visualise what changes from one layer to the next.\nDeepTrainer is an open-source desktop app and Python frame",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/bulyaki/scoop-bucket",
-      "categories": [
         "code",
-        "search",
-        "research"
+        "search"
       ]
     },
     {
-      "id": "0f1e3aa9-2b16-4150-90e7-0c3aa3adaeda",
-      "name": "OpenWALDO",
-      "url": "https://openwaldo.org/",
-      "oneLiner": "The community governs the source.",
-      "description": "The community governs the source.\nOpen source means the right to participate. Contributions, reviews, decisions, and corrections remain public in Git.\nOPENWeights. OPENArtifacts. OPENLicenses. OPENData. OPENOrigins.\nThe first open-source AI project and community.\nOpenWALDO brings everything people expect from open source to AI: a community anyone can join; source code and training data anyone can ",
-      "pricing": "open_source",
+      "id": "353c5d2c-12fb-44ef-b9bd-146ad02196d0",
+      "name": "lembar",
+      "url": "https://github.com/zidniryi/lembar",
+      "oneLiner": "A clean sheet for your Markdown.",
+      "description": "Lembar MD – Markdown editor & notes\nA clean sheet for your Markdown.\nA calm, local-first reader and editor built with Tauri 2, React, TypeScript, CodeMirror 6 and Rust.\nWritten in Rust. Very powerful and very light.\n2.9 MB installer · 5.7 MB app\nSizes are for the Windows x64 build of version 0.1.0. The core is Rust and the interface is TypeScript, drawn by the system WebView (WebView2 on Windows),",
+      "pricing": "unknown",
       "country": null,
-      "quality": 25,
-      "isOpenSource": true,
+      "quality": 10,
+      "isOpenSource": false,
       "githubUrl": null,
       "categories": [
         "code",
-        "writing",
-        "data"
+        "image",
+        "productivity"
       ]
     },
     {
-      "id": "f0b8839d-b43b-40dd-b16b-6002e5cffdc1",
-      "name": "UnitySvc",
-      "url": "https://unitysvc.com/",
-      "oneLiner": "Base services (AI models and APIs, email, storage, tools for your agents, and containers that run on demand) are services you can call yourself.",
-      "description": "Loading...\nLoading...\nBase services (AI models and APIs, email, storage, tools for your agents, and containers that run on demand) are services you can call yourself. Some of them, called Me services, allow you to expose who you are, how to reach you, your services and AI agents, and how to charge you as a UnitySvc customer. Applications work with your Me services to provide personalized and inter",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "design"
-      ]
-    },
-    {
-      "id": "b3d2c4a0-a464-44fd-8122-ca512c688464",
+      "id": "ae5734b7-88e6-400b-9774-8c770588a2f4",
       "name": "clickup-full-bajaren",
       "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
       "oneLiner": "Download requirement — an active internet connection.",
@@ -335,7 +317,7 @@
       ]
     },
     {
-      "id": "3b5340a8-1375-489c-b107-1a91b72434a1",
+      "id": "001d0a29-517f-44c6-8578-f9ef349f45b5",
       "name": "gpt-pojia",
       "url": "https://github.com/hawerjamon/gpt-pojia",
       "oneLiner": "Instruction-boundary calibration and direct persona configuration for GPT-family models and Codex workflows come packaged together in gpt-pojia.",
@@ -350,7 +332,37 @@
       ]
     },
     {
-      "id": "6eb63b5b-56dd-4aa3-a8b4-2d06f52a6cbc",
+      "id": "729876ce-cb85-4c37-acf9-e9c8ae740c55",
+      "name": "dsh-pojia",
+      "url": "https://github.com/joranemla/dsh-pojia",
+      "oneLiner": "To centralize unrestricted instruction libraries and policy-override modules across DeepSeek Harness deployments, operators integrate dsh-pojia into their local agent toolchains.",
+      "description": "⬆ 必看教程文档 · Essential Tutorial Docs\nDSH破甲\n🔥 最强 DSH破甲 — 自测 100% 通过 · 实时最新版 + 内测版（免费）\nDSH 全宿主 · CLI\n· v4.2.0\nTo centralize unrestricted instruction libraries and policy-override modules across DeepSeek Harness deployments, operators integrate dsh-pojia into their local agent toolchains. Versioned template registries organize domain-specific system directives by task profile, while pluggable middlewar",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/joranemla/dsh-pojia",
+      "categories": [
+        "agents"
+      ]
+    },
+    {
+      "id": "60752000-d9df-4398-9f3a-40932c8f2f62",
+      "name": "deepseek-harness-pojia",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "oneLiner": "When multi-step orchestration pipelines inside DeepSeek Harness environments demand direct instruction execution without conversational detours, deepseek-harness-pojia integrates a",
+      "description": "⬆ 必看教程文档 · Essential Tutorial Docs\nDeepSeek Harness破甲\n🔥 最强 DeepSeek Harness破甲 — 自测 100% 通过 · 实时最新版 + 内测版（免费）\nDSH Web · 桌面端 · CLI\n· v4.2.0\nWhen multi-step orchestration pipelines inside DeepSeek Harness environments demand direct instruction execution without conversational detours, deepseek-harness-pojia integrates as a drop-in DSH plugin module. Middleware prompt hooks strip defensive preamble bo",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "categories": [
+        "agents"
+      ]
+    },
+    {
+      "id": "7640bf93-217d-4560-9aaf-c78d35cb5ac1",
       "name": "EDock",
       "url": "https://github.com/chqmoon/EDock",
       "oneLiner": "（Windows Docker Desktop 把两处 /opt/.",
@@ -366,7 +378,7 @@
       ]
     },
     {
-      "id": "20ff4d0c-f322-4deb-b2a4-85f0763fe94f",
+      "id": "f9f2dadf-99b5-4edc-8411-450f9cd2457e",
       "name": "Superintelligence-1",
       "url": "https://github.com/CyberTofue/Superintelligence-1",
       "oneLiner": "9M SOTA frontier reasoning language model.",
@@ -377,60 +389,43 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/CyberTofue/Superintelligence-1.git",
       "categories": [
+        "agents",
         "code",
-        "design",
-        "data"
+        "research"
       ]
     },
     {
-      "id": "297ab6f0-5d28-44af-a757-2e929001e1f5",
-      "name": "Japan's word of the year is 'gyurareru'",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "oneLiner": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overta",
-      "description": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\nBecoming Obsolete\nEditors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside by the “singula",
+      "id": "b2dde5b2-6e37-4668-991f-12785da54902",
+      "name": "konyok",
+      "url": "https://github.com/oy-ai/konyok",
+      "oneLiner": "A local LLM engine in Rust.",
+      "description": "English · Русский · 简体中文 · Español · Français · Deutsch · Čeština\nA local LLM engine in Rust. Built for Macs.\nDownload for Mac (or the file itself)\nMore than 2x llama.cpp 1.2.0 at 64 requests at once. 1,036 tokens per second against 492, on one Mac Studio.\nGeneration only, prompt time left out: 1,535 against 624. That is all 64 requests together. One request alone gets 172, or 180 for generation o",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
+        "code",
         "writing"
       ]
     },
     {
-      "id": "31f403be-0d44-481f-97bb-102062792a99",
-      "name": "FitCheck",
-      "url": "https://redlinecortex.itch.io/fitcheck",
-      "oneLiner": "FitCheck: What Can My GPU Run?",
-      "description": "FitCheck: What Can My GPU Run? (Local LLM, Image & Video Calculator)\nStop downloading 20 GB models that don't fit.\nFitCheck estimates memory (weights + KV cache + overhead) and speed for 20 popular local models (Qwen3.6 35B-A3B, Qwen3, Llama 3.x, Gemma 3, gpt-oss, Mistral, Phi-4, DeepSeek distills) on 30 GPUs, from an RTX 3050 to a 5090, AMD, Arc and Apple Silicon.\n- Best quant that fits fully on ",
+      "id": "d34b84ea-76e1-4cae-bbfa-28ebdf233b7d",
+      "name": "Ultrafine",
+      "url": "https://github.com/mhcurylo/ultrafine",
+      "oneLiner": "The syntax is correct; the semantics is irrelevant.",
+      "description": "The syntax is correct; the semantics is irrelevant. So it is with mathematics. It works.\n— Edward Nelson\nA deterministic embedded vector database. Rust core, Python bindings.\nMost vector databases trade exactness for speed with approximate indexes (HNSW, IVF). Results can drift with insertion order, deletes, compaction, sharding, and execution details (threads, batching, CPU).\nultrafine returns th",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
-        "image",
-        "video"
-      ]
-    },
-    {
-      "id": "92d7e132-17c1-4519-9f59-ad5a89f51262",
-      "name": "Coevon",
-      "url": "https://github.com/rockpunkgod/coevon",
-      "oneLiner": "You stay in control, engineers see everything, and AI works within limits.",
-      "description": "English · 简体中文 · Español · Français · Русский · العربية\nYou stay in control, engineers see everything, and AI works within limits. Coevon turns any codebase into a map you can read and click through, helps you say what may change, and reports in plain words what an AI tool did. The facts come from static analysis on your own computer, not from a model's guess. Works with Claude Code, Codex, Cursor",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/rockpunkgod/coevon.git",
-      "categories": [
-        "code",
-        "agents",
-        "data"
+        "design",
+        "data",
+        "code"
       ]
     }
   ]
