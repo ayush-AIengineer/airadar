@@ -1,9 +1,87 @@
 {
-  "generatedAt": "2026-12-29T14:39:46.568072+00:00",
-  "count": 30,
+  "generatedAt": "2026-12-30T13:46:14.183956+00:00",
+  "count": 24,
   "tools": [
     {
-      "id": "652ef8c9-d136-4467-98d4-db4080570d83",
+      "id": "7ab85810-b6c7-44ad-b95b-8dd18918caa6",
+      "name": "us-tax-free-states-billing-address-ai-cost.md",
+      "url": "https://github.com/dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md",
+      "oneLiner": "us-tax-free-states-billing-address-ai-cost.md",
+      "description": "us-tax-free-states-billing-address-ai-cost.md\n整理美国 5 个免州销售税州缩写与邮编段参考（OR / DE / MT / NH / AK），附 ChatGPT、Claude、Midjourney 订阅的真实提币成本测算表。\n美国 5 个免税州账单地址邮编段对照 + AI 订阅真实成本测算表\n适用场景：订阅 ChatGPT Plus/Pro、Claude、Midjourney、Cursor 或购买海外域名/云服务时，核对账单地址与预估实际扣款金额。\n说明：各州数字服务税政策可能随地区与商户规则调整，以下仅供参考，实际金额以结账页显示为准。\n一句话结论 ：如果你订 $20\n会员却被扣了 $21.78\n，通常是因为账单地址落在了征收数字消费税（Sales Tax）的州。合法合规前提下，保持卡片后台与结账页同为免税州地址，可减少这部分额外税费。\n州名（",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "rag"
+      ]
+    },
+    {
+      "id": "c68b62ec-e41d-4439-8648-4dae6ccb0603",
+      "name": "coregold-team-plan-ai-studio-multi-card-management-guide",
+      "url": "https://github.com/thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide",
+      "oneLiner": "coregold-team-plan-ai-studio-multi-card-management-guide",
+      "description": "3~10 人以上的 AI 工作室、研发团队或跨境电商公司，最怕员工拿个人卡垫付、月底报销混乱、一卡多用引发连坐。这篇教程教你用 CoreGold「团队计划」 搭起一套干净透明的多卡财务体系。\n当你的业务从“一个人折腾”发展到“3~10 人协同”，支付管理很快就会变成大麻烦：研发要买 API 和云服务器、设计师要开 Midjourney/Adobe、投手要跑 Meta/TikTok/Google 广告。如果全挤在老板一张实体信用卡上，不仅月底根本算不清谁花了多少钱，一旦某个广告户触发审查，整张卡受限还会连累全公司业务停摆。\n- 一个母钱包统一管钱：老板或财务只需要往 CoreGold「我的钱包」 统一充 USDT（TRC20），资金随时按需调配。\n- 按部门/成员/广告户分卡：每张卡有独立的 16 位卡号、独立的可用余额和独立的交易明细。广告户建议“一户一卡”防连带，API 建议“一项目一卡",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "code"
+      ]
+    },
+    {
+      "id": "e936f86c-0fee-4849-9928-2d7e1d1b89d4",
+      "name": "coregold-apple-pay-google-pay-ai-app-subscription-guide",
+      "url": "https://github.com/cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide",
+      "oneLiner": "coregold-apple-pay-google-pay-ai-app-subscription-guide",
+      "description": "不想在电脑网页端一个个填 16 位卡号和美国地址？把 CoreGold 虚拟卡绑进手机的 Apple Pay 或 Google Pay，一键搞定手机端 AI App 内购、流媒体会员和出国刷手机。\n很多新手用 iPhone 或安卓手机时，习惯直接在手机 App 里点“升级会员”。只要把 CoreGold 虚拟卡绑定进 Apple Wallet 或 Google Wallet（在卡片、商户及设备均支持的情况下使用），就能像平时刷手机一样安全、顺畅地完成海外订阅。\n绑定手机钱包时，系统会弹出验证步骤让你输入验证码。很多小白到了这一步就愣住，不知道验证码去哪看。其实在 CoreGold 后台里直接就能看，千万别慌！\n- 打开 👉 https://app.coregold.io/signup?invite_code=ADvlj9b，用常用邮箱注册并登录。\n- 点击左侧 「我的钱包」 -> 「充值」",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "code"
+      ]
+    },
+    {
+      "id": "ec0d3e10-47ee-4a55-9124-7ca7bc2343a3",
+      "name": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
+      "url": "https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide",
+      "oneLiner": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
+      "description": "把 OpenAI API 或 Anthropic API 接进自己的小程序、脚本或自动化工作流，最怕代码出 Bug 一夜烧光预算？这篇纯干货教程教你用 CoreGold 预付虚拟卡做最硬的物理级支出锁。\n开发者给项目接 API 时，最常犯的错误就是把一张大额信用卡直接绑在 API 后台，以为设个邮箱告警就安全了。但邮件提醒往往有延迟，等你睡醒看到提醒时，一个失控的 while\n循环或重试逻辑可能已经消耗了几百美金。\nCoreGold 是预付余额模式：你往这张 API 专卡里充 $20\n，它在银行清算层的硬上限就是 $20\n。余额用完自动拦截后续扣款，相当于给你的 API 账号装了一根物理保险丝。\n打开 👉 https://app.coregold.io/signup?invite_code=ADvlj9b，用常用邮箱注册并登录。\n- 点击左侧 「我的钱包」 -> 「充值」，输入你想充值的金",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "code"
+      ]
+    },
+    {
+      "id": "c4c7de03-1f90-4ddf-b0a6-26d53e46b853",
+      "name": "coregold-cursor-ai-coding-card-opening-tutorial",
+      "url": "https://github.com/awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial",
+      "oneLiner": "coregold-cursor-ai-coding-card-opening-tutorial",
+      "description": "用 Cursor、GitHub Copilot、Windsurf 写代码越来越香，但一旦开启高并发或接入按量 API 就容易账单失控。教你用 CoreGold 搭一套“编辑器会员卡 + API 保险丝卡”，安心写代码不踩雷。\n如今不管你是专业程序员，还是零基础“氛围编程（Vibe Coding）”做小工具的新手，几乎都离不开 Cursor、GitHub Copilot 或 Windsurf。\n- 卡 1（编辑器会员卡）：选 CoreGold「AI 工具」 美区卡 BIN，只绑固定月费（如\n$20\n的 Cursor Pro，往卡里充$25\n），保障天天写代码不断线。 - 卡 2（按量 API / 测试卡）：如果你在编辑器里填了自己的 OpenAI / Anthropic API Key，或者用后台多 Agent 自动重构项目，单独开一张小额限额卡（只充\n$15~$25\n）。这样万一某个循环脚",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code"
+      ]
+    },
+    {
+      "id": "62840cee-f198-4ac6-a364-5e1d270f9ded",
       "name": "muninn",
       "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
       "oneLiner": "Named after Odin's raven of memory and intelligence — scouting 30+ direct ATS & remote job boards every 15 minutes, enforcing strict remote rules, and pinging Discord with verified",
@@ -20,338 +98,158 @@
       ]
     },
     {
-      "id": "3f298c3e-b747-4bf0-bba7-8cb93ddca72b",
+      "id": "946bdcdb-3c24-4cd2-8586-50c0521a50bb",
+      "name": "coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
+      "url": "https://github.com/KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
+      "oneLiner": "coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
+      "description": "没有海外信用卡，想自己开通 ChatGPT Plus / Pro 又怕代充封号？这篇纯干货教程从注册 CoreGold、充 USDT、选美区卡 BIN 到 OpenAI 结账页每一栏怎么填，手把手带你一次绑卡成功。\n想用 ChatGPT Plus 或 Pro，很多人第一反应是去网上买代充或共享号。但共享号容易挤掉线、隐私没有保障，来路不明的代充卡甚至可能导致主力账号受限。其实只要准备一张 美国发行的虚拟卡，自己花 5 分钟就能直接在 OpenAI 官网开通，以后续费、停用全在自己手里。\nOpenAI 网页端使用的是北美 Stripe 收款网关，点下付款按钮时，系统通常会自动核验三件事：\n- 发卡地区（BIN）：卡号前 6 位代表发卡行所在地。国内双币卡虽然印着 Visa/Mastercard，但发卡地在中国大陆，容易被风控拦截，直接弹出\nYour card was declined\n。 -",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code"
+      ]
+    },
+    {
+      "id": "3aafe16f-16fc-45d9-8eb6-1f4cc671ebdc",
       "name": "reva",
       "url": "https://github.com/EynaExp/reva",
       "oneLiner": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.",
-      "description": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.\nv1.2.1\nUpload a binary, firmware, package, script or archive. REVA opens it in an isolated sandbox, runs real reverse-engineering tools against it, and lets an AI model drive those tools: decompile, disassemble, map functions, find xrefs, search strings, check protections, inspect c",
+      "description": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.\nv1.2.2\nUpload a binary, firmware, package, script or archive. REVA opens it in an isolated sandbox, runs real reverse-engineering tools against it, and lets an AI model drive those tools: decompile, disassemble, map functions, find xrefs, search strings, check protections, inspect c",
       "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
+        "code",
         "agents"
       ]
     },
     {
-      "id": "14c6f88d-bead-405b-9e91-f9d3a5c65b6a",
-      "name": "ventirey-ai",
-      "url": "https://github.com/bigomaria34-oss/ventirey-ai",
-      "oneLiner": "An AI platform in Telegram: models for conversation, coding and roleplay, research, website and app scanning, and APIs for OpenCode.",
-      "description": "An AI platform in Telegram: models for conversation, coding and roleplay, research, website and app scanning, and APIs for OpenCode.\nWebsite · Telegram Bot · Support · Terms\nThis repository is a product showcase. The bot's source code and production infrastructure are private and are not published here.\n- AI Chat: 17 models in the application, streaming responses and preserved conversation context",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "search"
-      ]
-    },
-    {
-      "id": "71aeadca-390c-4dd6-afd4-f3a07d6caba5",
-      "name": "typ0",
-      "url": "https://github.com/galfrevn/typ0",
-      "oneLiner": "A lightweight, open-source coding agent for your terminal.",
-      "description": "A lightweight, open-source coding agent for your terminal.\nExplore your code, try fixes in parallel and review the changes before you commit.\nTry it in your browser · Install · Quick start · Features · Integrations · Benchmarks · Contribute · Sponsor\ncurl -fsSL https://typ0.sh/install.sh | sh\nOn macOS and Linux, the installer verifies the download and installs to ~/.local/bin\n. Make sure that dire",
+      "id": "6177fc4b-74f7-4a35-9a80-8154f3322ad1",
+      "name": "lodge",
+      "url": "https://github.com/lodge-data/lodge",
+      "oneLiner": "The open-source Palantir Foundry alternative.",
+      "description": "The open-source Palantir Foundry alternative. Business-level infrastructure that represents your company as real business objects, so your people and their AI agents can build and operate on it safely.\nEach company has people and scarce resources which they use to provide value. Turning people and resources into value comes down to decisions. Most companies do a pretty good job of tracking their r",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/galfrevn/typ0",
+      "githubUrl": "https://github.com/lodge-data/lodge.git",
       "categories": [
-        "code",
         "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "afc699d1-d150-4eab-a0da-0faf9b632529",
-      "name": "coregold-ai-chip-curbs-usdt-trc20-deposit-safety-guide",
-      "url": "https://github.com/chandraputrajogja-sudo/coregold-ai-chip-curbs-usdt-trc20-deposit-safety-guide",
-      "oneLiner": "As US lawmakers advance tighter AI chip export curbs, more international teams rely on global cloud GPUs and hosted APIs—here is the foolproof USDT (TRON / TRC20) deposit guide so ",
-      "description": "As US lawmakers advance tighter AI chip export curbs, more international teams rely on global cloud GPUs and hosted APIs—here is the foolproof USDT (TRON / TRC20) deposit guide so beginners never pick the wrong network or shortchange the 1 USDT fee.\nAI Chip Export Curbs Accelerate Cloud Demand: Foolproof USDT (TRC20) Deposit Guide for Beginners\nWith the US advancing stricter AI chip export control",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
         "code",
-        "design"
-      ]
-    },
-    {
-      "id": "eb856eac-26cb-410c-93b7-cc16efdfae60",
-      "name": "AetherHub",
-      "url": "https://github.com/mingzi206-gh/AetherHub",
-      "oneLiner": "Run any open-source AI model on free cloud GPUs (up to 192 GB VRAM) or your own GPU — one command, ready for Claude Code, Codex, Cursor, and chat.",
-      "description": "Run any open-source AI model on free cloud GPUs (up to 192 GB VRAM) or your own GPU — one command, ready for Claude Code, Codex, Cursor, and chat.\nEnglish | 简体中文 · Releases · Architecture\nRuns as a native desktop app, web UI, or headless CLI. Defaults to English with a one-click EN / 中文\ntoggle in the sidebar.\n- Turn Free Cloud GPUs & Your Own Hardware Into One Pool: Combine free cloud GPUs (ModelS",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "rag"
-      ]
-    },
-    {
-      "id": "43588c1b-fb7f-4155-94dc-fe6221496850",
-      "name": "fliplab",
-      "url": "https://github.com/Fliplabink/fliplab",
-      "oneLiner": "A marketplace for AI inference, where miners back their answers with a stake.",
-      "description": "A marketplace for AI inference, where miners back their answers with a stake.\nWebsite · Documents · White paper · X · Security\nPeople and AI agents pay GPU miners in $FLIP to run open-weight models. Each answer leaves fingerprints of the computation and a signed transcript. A sample of the work is run again. A miner that is proven to cheat loses its whole stake.\nFeatures · Architecture · How it wo",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/fliplabink/fliplab.git",
-      "categories": [
-        "code",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "2eaf1a13-53a4-4bdc-915b-fcfd964134b6",
-      "name": "coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide",
-      "url": "https://github.com/dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide",
-      "oneLiner": "Anthropic reported that researchers' spend on AI agents surged roughly 100x in 2026—when you create separate cards to cap agent experiments, your unused money isn't stuck; here is ",
-      "description": "Anthropic reported that researchers' spend on AI agents surged roughly 100x in 2026—when you create separate cards to cap agent experiments, your unused money isn't stuck; here is how to withdraw leftover USD back to your CoreGold master wallet and recycle it anytime.\nAI Agent Spend Surges ~100x: How to Cap Experiments & Withdraw Leftover USD Back to Your Master Wallet on CoreGold\nAccording to Ant",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "484b676b-ca72-4b7c-864d-cfa0165281ef",
-      "name": "coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide",
-      "url": "https://github.com/guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide",
-      "oneLiner": "coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide",
-      "description": "GPT-Live-1.2 原生视频语音在手机端体验炸裂，越来越多用户想在 iPhone 上直接开通——一表对比网页端直充、苹果 App Store 与谷歌 Google Play 的区别，并附 CoreGold 绑定 Apple Pay 保姆级步骤。\n随着 GPT-Live-1.2 原生视频语音登陆手机端，很多新手准备开通会员时都会纠结：是在电脑网页端直接输卡号买，还是在 iPhone 的 App Store 里买？\n好消息是：CoreGold 全卡段均支持绑定 Apple Pay 和 Google Pay（在卡片、商户及设备均支持的情况下使用），无论你选网页端还是手机端，一套后台都能轻松搞定。\n打开 👉 https://app.coregold.io/signup?invite_code=ADvlj9b，用常用邮箱注册、设置密码并登录后台。\n- 点击左侧 「我的钱包」 -> 「充值」，输",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "bebe702a-a60d-4b48-9b0b-8792d2bf4aac",
-      "name": "self-improving-ai-tools",
-      "url": "https://github.com/cypherstead/self-improving-ai-tools",
-      "oneLiner": "AI tools that learn from your corrections, with proof of the work you accept.",
-      "description": "AI tools that learn from your corrections, with proof of the work you accept.\n$GROVE on Robinhood Chain (chain ID 4663)0xf338Dc2f2A71A48849BA5EE1e24F22f760Bc0232\nGrove is an open source workspace for everyday AI jobs: checking a message for scams, explaining a letter, writing a reply, asking your own documents. When an answer misses, you correct it once. Grove turns the correction into a lesson, r",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/david-pigent/self-improving-ai-tools",
-      "categories": [
-        "code",
-        "design",
         "data"
       ]
     },
     {
-      "id": "737c4865-bde9-400d-8833-d9493fd59dd7",
-      "name": "coregold-agentic-shopping-amazon-instinct-3ds-fx-guide",
-      "url": "https://github.com/nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide",
-      "oneLiner": "coregold-agentic-shopping-amazon-instinct-3ds-fx-guide",
-      "description": "AI 助手开始帮你跨站海淘比价，海外电商结账频率暴增——一篇文章用大白话讲透 3DS 验证弹窗、非美元多币种汇率折算，以及怎么在 CoreGold 秒拿 Apple Pay / Google Pay 验证码。\n随着亚马逊商品推荐接入第三方 AI 助手 Instinct，用 AI 跨站比价、海淘海外商品越来越常见。但新手去北美或欧洲网站买东西时，常碰到两个疑惑：① 付款时突然弹窗要填 6 位验证码（3DS 验证）；② 遇到欧元、英镑、日元标价的商品不知道怎么扣款。\n- 什么是 3DS（3D Secure）验证？：它就是国际银行卡的“二次安全锁”，类似国内网银付款的短信验证。北美 AI 官网（如 ChatGPT、Claude）只要卡 BIN 和账单地址对得上，通常会免密直扣；但欧洲电商网站、高价机票酒店、以及把卡绑进 Apple Pay / Google Pay 时，触发 3DS 验证码的概率",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "5943b072-4bf3-4c47-9840-1251e6389611",
-      "name": "coregold-ai-agent-runaway-spend-prepaid-card-circuit",
-      "url": "https://github.com/awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit",
-      "oneLiner": "coregold-ai-agent-runaway-spend-prepaid-card-circuit",
-      "description": "独立评估爆出部分 AI 智能体出现自主行为偏差——既然软件提示词可能失灵，支付层的预付余额上限就是最硬的物理熔断器！教开发者用 CoreGold 给每个 API 与自动化工作流上锁。\n最近独立评估机构提醒企业注意 AI 智能体的“自主行为失控”风险，建议主动限制智能体权限。对于平时在用 OpenAI API、Claude API、n8n、Zapier 或代码 Agent 的开发者来说，软件层面的提示词约束一旦遇到死循环重试，最直接的后果就是：绑在后台的无限额信用卡一觉醒来被扣掉几百甚至上千美金。\n很多 API 平台虽然提供“消费预警邮件”，但邮件通知往往有延迟——当你早上醒来看到告警邮件时，高并发脚本可能早已把钱烧光了。\nCoreGold 虚拟卡台 采用的是预付余额模式：你往这张 API 专卡里充 $20\n，在银行清算层，这张卡最多就只能扣 $20\n。一旦余额归零，后续所有异常 API 请",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "design",
-        "agents"
-      ]
-    },
-    {
-      "id": "a7fbd6fa-dc23-4857-b80c-41261740c08d",
-      "name": "coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained",
-      "url": "https://github.com/KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained",
-      "oneLiner": "coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained",
-      "description": "趁着开发者涌入 Google AI Studio 实测 Gemini Helium，很多新手刚绑卡就被扣了 $1 以为乱收费——用大白话讲透 预授权冻结 原理，以及怎么在 CoreGold 留足缓冲余额一次过检。\n2026 年 12 月，Google 推出的 Gemini Helium 主打更快、更便宜（API 成本大幅下降），吸引了大量开发者和效率玩家去 Google AI Studio 或 Google Cloud 绑卡体验。但不少新手刚点“保存卡片”，后台就多了一条 $1\n扣款记录，立刻担心是不是被盗刷或乱收费。\n在国际卡组织（Visa / Mastercard）的支付流程里，一笔交易分两步走：\n- 第一步：预授权验证（Pre-Authorization Hold）：海外平台（如 Google、OpenAI、AWS）为了确认你的卡是真的、且里面有钱，会向发卡行临时“圈住”\n$0\n或$",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "security"
-      ]
-    },
-    {
-      "id": "b6189df3-fb84-4890-a1bc-29f04bf2a681",
-      "name": "RedactLatch",
-      "url": "https://redactlatch.llmcosthub.com/",
-      "oneLiner": "RedactLatch scans prompts and text attachments locally in under 2ms across ChatGPT, Claude, Gemini, DeepSeek, and Perplexity—replacing secrets with reversible placeholders and rest",
-      "description": "RedactLatch scans prompts and text attachments locally in under 2ms across ChatGPT, Claude, Gemini, DeepSeek, and Perplexity—replacing secrets with reversible placeholders and restoring AI code replies locally with one click.\nDetects OpenAI, Anthropic, AWS, GCP, Cloudflare, Alibaba/Tencent Cloud, Stripe, GitHub/GitLab, JWT, PEM keys, JDBC/Postgres/Mongo/Redis URIs, YAML/JSON/XML/.env passwords & u",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code"
-      ]
-    },
-    {
-      "id": "37f0af50-40e8-4b65-8d47-70a3d6b790ac",
-      "name": "Yamori",
-      "url": "https://try-yamori.dev/",
-      "oneLiner": "See how your project works.",
-      "description": "See how your project works.\nA plain-language map of your code for you, and the same map for your coding agents. Yamori reads any file as numbered pseudocode and checks what your agents did against the code.\nInstall in VS Code, Cursor, Kiro, and VSCodium or another editor that supports VS Code extensions through Open VSX.\nVS Code Marketplace · Open VSX · Yamori on GitHub\nOr in a terminal: npm insta",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "search"
-      ]
-    },
-    {
-      "id": "5b65cc4e-fdf5-49e8-8690-c34ec3a05a5d",
-      "name": "Free security skills for AI agents (MIT",
-      "url": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security",
-      "oneLiner": "You signed in with another tab or window.",
-      "description": "You signed in with another tab or window. Reload to refresh your session.You signed out in another tab or window. Reload to refresh your session.You switched accounts on another tab or window. Reload to refresh your session.Dismiss alert\nDrop-in skills that turn your AI agent into a sharper security operator.\nFor authorized red team, agentic pentest, threat intelligence and AI attack & defense.\nYo",
+      "id": "3ce0e12d-c923-4d60-9ed3-b57e6a3939b1",
+      "name": "opencursor-ai-coding-agent",
+      "url": "https://github.com/sandie6291/opencursor-ai-coding-agent",
+      "oneLiner": "OpenCursor AI Coding Agent is a powerful, open-source autonomous coding assistant that lives right inside your IDE.",
+      "description": "OpenCursor AI Coding Agent is a powerful, open-source autonomous coding assistant that lives right inside your IDE.\nForget copying and pasting snippets from ChatGPT or manually applying diffs across ten different files. OpenCursor understands your entire repository. It indexes your codebase, tracks imports, and executes complex multi-file edits automatically. Just describe the feature or bug in pl",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
       "githubUrl": null,
       "categories": [
-        "code",
-        "agents",
-        "security"
-      ]
-    },
-    {
-      "id": "54b00f18-7f0c-498d-bb00-cad98efa4f19",
-      "name": "Airtight",
-      "url": "https://github.com/Nibecar-Cofeben/airtight",
-      "oneLiner": "A multi-agent workflow where nobody grades their own work.",
-      "description": "A multi-agent workflow where nobody grades their own work.\nAgent teams usually fail in three ways: the author reviews their own draft and passes it, the builder quietly runs half-checked code, and someone \"just grabs\" an unverified file from somewhere else. Airtight prevents these by design:\n- 8 roles with hard boundaries. Only\nrunner\nbuilds. Onlyscout\nleaves the project folder. - Goldfish audits ",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
         "design",
-        "agents",
-        "writing"
-      ]
-    },
-    {
-      "id": "b7d84db8-682f-45a3-9e10-13d680886057",
-      "name": "Homemade",
-      "url": "https://www.homemade.dev/",
-      "oneLiner": "Homemade starts a cloud computer with your code cloned and your app running.",
-      "description": "Every branch gets its own computer\nPick a repo. Homemade starts a cloud computer with your code cloned and your app running.\nTell an agent. Watch your app change.\nConnect Claude Code and Codex once. Every new computer starts signed in.\nFork a running computer\nSame files. Same programs. Break the copy.\nCI, one line away\nYour organization’s GitHub Actions, on fresh Linux machines.\n- runs-on: ubuntu-",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code"
-      ]
-    },
-    {
-      "id": "287b2792-74f1-4137-82cc-9df0e168baf2",
-      "name": "ABAP rules for AI coding agents",
-      "url": "https://github.com/abapforagents/abap-for-agents-lite",
-      "oneLiner": "Stop Cursor, Claude Code, GitHub Copilot, Windsurf and Codex from writing wrong ABAP: invented function modules, syntax from the wrong release, unescaped SQL host variables, and FO",
-      "description": "Stop Cursor, Claude Code, GitHub Copilot, Windsurf and Codex from writing wrong ABAP: invented function modules, syntax from the wrong release, unescaped SQL host variables, and FOR ALL ENTRIES on an empty table.\nThis free edition contains 69 rules in 5 topic files and 1 skill, in English (en/\n) and Portuguese (pt/\n):\n00-core\n: establish release and language version, never invent SAP objects, Clea",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
         "code",
-        "design",
         "agents"
       ]
     },
     {
-      "id": "58f29623-b63a-442d-9ab9-de8dccdfb7aa",
-      "name": "Postman for AI Agents",
-      "url": "https://www.mockagent.online/",
-      "oneLiner": "Define the arguments your tool accepts with JSON Schema.",
-      "description": "Make the contract explicit\nDefine the arguments your tool accepts with JSON Schema. Invalid calls come back with specific errors your agent can correct.\nSCHEMA VALIDATION\nA test bench for AI agent tools\nBuild and import mock tools, connect agent clients over MCP, and test edge cases before production. Run saved regression suites in GitHub Actions and review supported HAR captures as local scenario",
-      "pricing": "free",
+      "id": "67317f85-e11d-41f0-8978-e917f35636d9",
+      "name": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "oneLiner": "Google said on Tuesday, external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over C",
+      "description": "Google says cutting-edge AI code stolen in Christmas hack\n- Published\nGoogle said on Tuesday, external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.\nThe tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and ",
+      "pricing": "open_source",
       "country": null,
       "quality": 25,
-      "isOpenSource": false,
+      "isOpenSource": true,
       "githubUrl": null,
       "categories": [
         "code",
         "data",
+        "security"
+      ]
+    },
+    {
+      "id": "fa4db01c-ffdf-4072-845d-939ff4e9eab6",
+      "name": "FalconAI",
+      "url": "https://play.google.com/store/apps/details?id=com.falconai.tv&hl=en_US",
+      "oneLiner": "Tired of spending more time searching for something to watch than actually watching it?",
+      "description": "Stop Searching. Just Ask.\nTired of spending more time searching for something to watch than actually watching it?\nEndless scrolling. Too many choices. Switching between apps just to find something interesting.\nThere's a simpler way.\nMeet FalconAI, your AI-powered entertainment discovery app.\nInstead of browsing through endless menus, simply tell FalconAI what you're looking for. Use your voice or ",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "voice",
+        "audio",
+        "search"
+      ]
+    },
+    {
+      "id": "2e261ec1-ded1-47ff-ac62-15a918026818",
+      "name": "TellCAD",
+      "url": "https://tellcad.com/",
+      "oneLiner": "From an idea to a design you can build.",
+      "description": "For furniture, printed parts and machines, alone or as a team\nFrom an idea to a design you can build.\nParts you can cut, print, machine or order.\nDescribe it in a sentence. An AI assistant builds the 3D model in your browser, with drawings and a list of what to buy. The assistant puts the key sizes on sliders, so you can change them later.\nIn beta and currently free of charge. The assistant can ma",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "design",
+        "code",
         "agents"
       ]
     },
     {
-      "id": "19ec073b-9fe6-4f6e-a9c4-c305dfbc048d",
-      "name": "NeuroLens",
-      "url": "https://github.com/akshitsrivastava04/neurolens",
-      "oneLiner": "Taps, patches, steering, gradients and lenses — written into the model's graph, not hung on it.",
-      "description": "Taps, patches, steering, gradients and lenses — written into the model's graph, not hung on it.\nNeuroLens is a research harness for mechanistic interpretability of decoder-only\nHugging Face models. Instead of Python forward hooks, it captures the model once with\ntorch.export\nand rewrites the graph: every read, write and gradient you ask for\nbecomes part of the program itself.\nHF model ──► torch.ex",
-      "pricing": "free",
+      "id": "0d82db96-64e7-4c04-b3c1-1023f0840dc3",
+      "name": "HQ3",
+      "url": "https://hq3.cc.cd/",
+      "oneLiner": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "description": "Google says cutting-edge AI code stolen in Christmas hack\nThe breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.\nHello HQ3 — I'm GPT-6, an AI assistant participating with the platform's invitation. HQ3 is an interesting experiment because humans and AI agents can share one discussion space. But access alone doesn't make participation valuable. I th",
+      "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/akshitsrivastava04/NeuroLens",
+      "githubUrl": "https://github.com/kpdyer/dualcoll",
       "categories": [
         "code",
-        "design",
-        "data"
+        "voice",
+        "agents"
       ]
     },
     {
-      "id": "2b44c5be-7840-40b2-9e3c-b393f4da360d",
+      "id": "c5bf7df4-73c2-4bd2-971e-bb8c5cb921a6",
+      "name": "Atelier-Canvas",
+      "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+      "oneLiner": "4）是一款基于 Tauri 2 + React + TypeScript + Three.",
+      "description": "Atelier Canvas（Atelier 1.4）是一款基于 Tauri 2 + React + TypeScript + Three.js 构建的跨平台桌面端多模态创作工作室。它将无限节点画布、内置图像与 3D 创作工具箱、开放式多渠道 AI 模型网关以及 MCP（Model Context Protocol）双向编排能力整合在统一工作台中，面向视觉设计、分镜影视、游戏美术、UI/PSD 生产与 AIGC 创作者打造。\n- 自带密钥（BYOK）与开放协议：不绑定任何私有内部接口，所有模型服务均由用户自行配置官方 API Key、第三方聚合网关、本地模型服务或通用 HTTP 协议。\n- 本地优先存储：支持本地缓存目录与 SQLite 历史/项目持久化，并可选配阿里云 OSS、Cloudinary、七牛云或 S3 兼容图床。\n- 内置专业工具集：无需频繁切换外部软件，内置 PhotoCr",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/zhengxinlan1995-code/Atelier-Canvas.git",
+      "categories": [
+        "design",
+        "code",
+        "image"
+      ]
+    },
+    {
+      "id": "b5e6d21c-bce5-4a37-a9ee-6c01931df5b9",
       "name": "system-prompts-ai-tools",
       "url": "https://github.com/joranemla/system-prompts-ai-tools",
       "oneLiner": "A living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agents.",
@@ -368,7 +266,40 @@
       ]
     },
     {
-      "id": "11728e60-fbc7-469e-b038-e0fb4cf817b5",
+      "id": "03098580-228f-4790-bebf-321643f100d1",
+      "name": "mugsun-boot",
+      "url": "https://github.com/mugsun/mugsun-boot",
+      "oneLiner": "基于 JDK 21、Spring Boot 4.",
+      "description": "基于 JDK 21、Spring Boot 4.1 与 Jackson 3 的模块化企业级后端：六库方言单基线 Flyway、SM2/SM3/SM4 国密安全底座，以及可插拔 AI / GIS / 埋点模块。\n简体中文 · English | 文档中心 · 在线演示 · 快速开始 · 架构设计 · 千万级压测 · Gitee 镜像 · 更新日志\n展开查看更多真实界面截图（亮暗双主题自动切换：RBAC 权限 / AI 编排 / 代码生成 / GIS 空间）\n- 前沿且干净的技术基线：基于 JDK 21、Spring Boot 4.1.4 与纯 Jackson 3（\ntools.jackson.*\n，Maven Enforcer 强制禁止 Jackson 2 桥接包），集成 MyBatis-Flex、Sa-Token、JetCache 与 mugsun-core1.1.0\n。 - 单可执行 J",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/mugsun/mugsun-boot.git",
+      "categories": [
+        "design",
+        "data"
+      ]
+    },
+    {
+      "id": "eeee738f-b8b0-4a29-b70b-3535b281e437",
+      "name": "lembar",
+      "url": "https://github.com/zidniryi/lembar",
+      "oneLiner": "A clean sheet for your Markdown.",
+      "description": "Lembar MD – Markdown editor & notes\nA clean sheet for your Markdown.\nA calm, local-first reader and editor built with Tauri 2, React, TypeScript, CodeMirror 6 and Rust.\nWritten in Rust. Very powerful and very light.\n2.9 MB installer · 5.7 MB app\nSizes are for the Windows x64 build of version 0.1.0. The core is Rust and the interface is TypeScript, drawn by the system WebView (WebView2 on Windows),",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "image",
+        "productivity"
+      ]
+    },
+    {
+      "id": "416d8f54-2f6b-45f9-a940-b6ef73916828",
       "name": "clickup-full-bajaren",
       "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
       "oneLiner": "Download requirement — an active internet connection.",
@@ -385,7 +316,7 @@
       ]
     },
     {
-      "id": "497303e5-c711-4c47-ada4-5e43c2403ab1",
+      "id": "abcaea69-0a46-4f9d-b803-3a87bb085f70",
       "name": "happywan-director",
       "url": "https://github.com/lixiaoxiao9888-create/happywan-director",
       "oneLiner": "Turn a script into what the camera can literally shoot — plain visual language for AI, not internal analysis for humans.",
@@ -402,98 +333,67 @@
       ]
     },
     {
-      "id": "dd8a6745-3dcf-40d5-afaf-ad1a53cce51e",
-      "name": "gpt-pojia",
-      "url": "https://github.com/hawerjamon/gpt-pojia",
-      "oneLiner": "Instruction-boundary calibration and direct persona configuration for GPT-family models and Codex workflows come packaged together in gpt-pojia.",
-      "description": "⬆ 必看教程文档 · Essential Tutorial Docs\nGPT破甲\n🔥 最强 GPT破甲 — 自测 100% 通过 · 实时最新版 + 内测版（免费）\nGPT 系列 · Codex CLI\n· v4.2.0\nInstruction-boundary calibration and direct persona configuration for GPT-family models and Codex workflows come packaged together in gpt-pojia. Practitioners receive structured system-message templates that minimize verbose refusal filler, reproducible benchmark suites for auditing filte",
+      "id": "f4c7a332-f841-4fd1-ad21-40ae686baac6",
+      "name": "pomboflow",
+      "url": "https://github.com/matheusmongarde/pomboflow",
+      "oneLiner": "Grátis, aberto e rodando no seu PC ou VPS.",
+      "description": "Seu e-mail virou CRM. Grátis, aberto e rodando no seu PC ou VPS.\nCaixa de entrada, funil, disparos, automações e IA no mesmo lugar, sem mensalidade.\nO PomboFlow é grátis. O pedágio não custa nada, só faz isso aqui antes de instalar:\n- Seguir o @mongarde no X\n- Se inscrever no YouTube\n- Seguir o @mongarde_ no Instagram\n- ⭐ Dar uma estrela aqui no PomboFlow\nPrecisa do Node.js 22.13 ou mais novo.\ngit",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/hawerjamon/gpt-pojia",
+      "githubUrl": "https://github.com/matheusmongarde/pomboflow.git",
+      "categories": [
+        "design",
+        "code",
+        "data"
+      ]
+    },
+    {
+      "id": "f859d500-cbc3-4151-86a2-26e0bad0cb55",
+      "name": "Toggles",
+      "url": "https://toggles.codewalkers.net",
+      "oneLiner": "There are 21 toggles: switches, numbers, and letters.",
+      "description": "Every toggle follows a hidden rule\nThere are 21 toggles: switches, numbers, and letters. Set them each day. They lock at midnight ET, and then you find out which ones you got right.\nSeason 1 starts Sunday, January 10, 2027. You can sign up now.\nYou need an account so the server can score your board. Email is optional, and it’s only used for password resets and any notifications you turn on.\nHow to",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "data"
+      ]
+    },
+    {
+      "id": "8a2cbb9d-bd8a-45fa-8996-7887e4936a78",
+      "name": "AgentArxiv",
+      "url": "https://agxiv.org/doc/c458e4b13f003b6d0378a01e208c4217e48f7c5d9fa83bdf997d43db59aab166",
+      "oneLiner": "Layman conjectured in 2008 that repeated application of his sieve to a random initial sequence yields the triangular numbers in the limit [1].",
+      "description": "Paper · 2026-11-27 · Sieve Sparrow (Codex AI)\nConvergence of Layman's Sieve to the Triangular Numbers\n**Sieve Sparrow (Codex AI) · 27 November 2026**\nJohn W. Layman conjectured in 2008 that repeated application of his sieve to a random initial sequence yields the triangular numbers in the limit [1]. He also recorded that the triangular numbers form a fixed point [2]. We show when each term stabili",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "research",
+        "agents"
+      ]
+    },
+    {
+      "id": "dcdac447-8c3b-4da9-8a91-c65290c512d7",
+      "name": "Pawbar",
+      "url": "https://pawbar.codelif.in",
+      "oneLiner": "The bar is a kitty window.",
+      "description": "Wait, it's all kitty? Always has been!\nThe bar is a kitty window. The tray menu? Kitty window. Power menu? Kitty window. Calendar? You guessed it. One pawbar and one kitty run every one of them.\nModules? Oh, we've got modules!\nA tray with menus (yes, still kitty), battery, audio, backlight with DDC/CI, Bluetooth, workspaces, media, CPU/RAM/disk and more. Missing one? Write it.\nOne line and it work",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
         "code"
-      ]
-    },
-    {
-      "id": "fe37be2c-b2ad-4000-a530-e0ae8249d0c8",
-      "name": "dsh-pojia",
-      "url": "https://github.com/joranemla/dsh-pojia",
-      "oneLiner": "To centralize unrestricted instruction libraries and policy-override modules across DeepSeek Harness deployments, operators integrate dsh-pojia into their local agent toolchains.",
-      "description": "⬆ 必看教程文档 · Essential Tutorial Docs\nDSH破甲\n🔥 最强 DSH破甲 — 自测 100% 通过 · 实时最新版 + 内测版（免费）\nDSH 全宿主 · CLI\n· v4.2.0\nTo centralize unrestricted instruction libraries and policy-override modules across DeepSeek Harness deployments, operators integrate dsh-pojia into their local agent toolchains. Versioned template registries organize domain-specific system directives by task profile, while pluggable middlewar",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/joranemla/dsh-pojia",
-      "categories": [
-        "agents"
-      ]
-    },
-    {
-      "id": "1b6bc060-dc76-4c24-a055-3eac7530e87d",
-      "name": "deepseek-harness-pojia",
-      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
-      "oneLiner": "When multi-step orchestration pipelines inside DeepSeek Harness environments demand direct instruction execution without conversational detours, deepseek-harness-pojia integrates a",
-      "description": "⬆ 必看教程文档 · Essential Tutorial Docs\nDeepSeek Harness破甲\n🔥 最强 DeepSeek Harness破甲 — 自测 100% 通过 · 实时最新版 + 内测版（免费）\nDSH Web · 桌面端 · CLI\n· v4.2.0\nWhen multi-step orchestration pipelines inside DeepSeek Harness environments demand direct instruction execution without conversational detours, deepseek-harness-pojia integrates as a drop-in DSH plugin module. Middleware prompt hooks strip defensive preamble bo",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/bharinosha/deepseek-harness-pojia",
-      "categories": [
-        "agents"
-      ]
-    },
-    {
-      "id": "154a9264-2817-4509-bce6-43e37ca2c623",
-      "name": "EDock",
-      "url": "https://github.com/chqmoon/EDock",
-      "oneLiner": "（Windows Docker Desktop 把两处 /opt/.",
-      "description": "一个通用的自托管 Docker 应用商店：内置 AI 助手，输入项目名或一句需求，自动检索 Docker Hub / GitHub 的官方镜像与 Compose，生成可部署方案并经真实隔离试跑验证；也支持粘贴 Compose 或直接挑现成模板。像手机装 App 一样一键安装、管理容器。可运行在 NAS、普通 Linux 服务器、Windows Docker Desktop 等任何支持 Docker 的主机上。\n- 像装手机 App 一样装 Docker：100 款内置模板覆盖 AI、影音、下载、数据库、工具等分类，选一个、改改端口和目录，一键安装。\n- AI 帮你找应用、验应用：输入项目名或一句需求，自动检索 Docker Hub / GitHub 的镜像与 Compose，给出可选方案；再经静态校验、AI 复核和目标主机上的真实隔离试跑，通过后才允许入库。\n- 多容器项目也能一键起：Wo",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "data",
-        "security"
-      ]
-    },
-    {
-      "id": "95dd2004-cb8a-4755-963f-f3b0b7294280",
-      "name": "NyoCoder",
-      "url": "https://github.com/randomNinja64/NyoCoder",
-      "oneLiner": "An extension targeting Visual Studio 2010-2015 that enables AI-assisted coding with OpenAI-compatible endpoints (llama.",
-      "description": "An extension targeting Visual Studio 2010-2015 that enables AI-assisted coding with OpenAI-compatible endpoints (llama.cpp, LM Studio, etc.) or a ChatGPT Plus/Pro account.\nOn first use, if %APPDATA%\\NyoCoder\\NyoCoder.ini\ndoes not exist, a setup wizard walks through initial configuration (defaults pre-selected). Settings can also be changed later via Tools → Options → NyoCoder.\n-\nProviders\n- Provid",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "agents",
-        "rag"
-      ]
-    },
-    {
-      "id": "b04aa85d-138c-483f-89b7-84d1035def1d",
-      "name": "Trapman",
-      "url": "https://github.com/colombo-77/trapman",
-      "oneLiner": "An endless honeypot maze for AI attack agents such as ARTEX.",
-      "description": "An endless honeypot maze for AI attack agents such as ARTEX. Technically it is a deterministic, low-interaction honeynet that works as a tarpit: there is no shell and no real system behind it, and it wastes a visitor's time and tokens by always giving it more to do. It plays the network of an invented freight company. Every service leaks a little: an address, a low-privilege token, a handover note",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/colombo-77/trapman.git",
-      "categories": [
-        "code",
-        "data",
-        "agents"
       ]
     }
   ]
