@@ -1,9 +1,58 @@
 {
-  "generatedAt": "2026-12-30T13:46:14.183956+00:00",
-  "count": 24,
+  "generatedAt": "2026-12-31T13:58:36.658483+00:00",
+  "count": 25,
   "tools": [
     {
-      "id": "7ab85810-b6c7-44ad-b95b-8dd18918caa6",
+      "id": "5ce7a9c3-ef55-4a7f-8ad4-ecd2c055e044",
+      "name": "ai-trader-2027",
+      "url": "https://github.com/RitOnchain/ai-trader-2027",
+      "oneLiner": "Everything here in one file.",
+      "description": "The book\n1,004 pages, PDF\nEverything here in one file. Works on a phone, with clickable contents.\nThe roadmap\n5 stages\nFrom your first paper trade to your own desk, with a test to pass at each stage.\nThe AI trading desk\n168 agents, 40 workflows\nEach agent does one job: read the news, set the stop, check the risk, keep the journal.\nStrategies and prompts\n188 strategies, 209 prompts\nWhen to get in, ",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "code",
+        "research"
+      ]
+    },
+    {
+      "id": "630c3cd8-39e4-4a76-9b8e-997965c5b992",
+      "name": "chat-gpt-free-tokens",
+      "url": "https://github.com/Analogkrugrab/chat-gpt-free-tokens",
+      "oneLiner": "exe --fetch --export tokens.",
+      "description": "运行要求\n- 系统： Windows 10 21H2 / Windows 11 x64\n- 内存： 4 GB 及以上\n- 网络： 稳定的 HTTPS 连接，支持代理配置\n- 磁盘： 200 MB 可用空间\n- 依赖： .NET 6 桌面运行时（安装包内含自动安装）\nChatGPT Free Tokens 是一款面向个人与团队用户的令牌额度获取工具。它聚合多条公开渠道，自动完成请求、校验与入库，把可用的令牌额度整理成清晰列表，支持一键导出、批量导入和定时刷新。\n程序由我们的开发团队独立开发并经过完整测试，所有版本在发布前均通过校验与硬件测试，配有真实用户评价，可以放心使用。\n核心流程：\n- 自动探测可用渠道，过滤失效与重复项\n- 请求间隔控制与失败重试，避免触发风控\n- 令牌结果实时写入本地数据库，支持导出 JSON / CSV / TXT\n- 支持多账号池轮换与定时任务\n- 全部操作在本地",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "data"
+      ]
+    },
+    {
+      "id": "797a8aa9-c5e5-4942-a765-b1633690604c",
+      "name": "ai-voice-changer-latest",
+      "url": "https://github.com/messaoud-pgr/ai-voice-changer-latest",
+      "oneLiner": "📁 Portable Windows build for clean installs, local profiles and side-by-side version folders.",
+      "description": "Documentation · Change log · Installation / Running\n📁 Portable Windows build for clean installs, local profiles and side-by-side version folders.\nAI Voice Changer focuses on a clean extract path and independent profile trees. The portable layout avoids system-wide changes and keeps each copy self-contained.\nEach copy can keep its own presets because configuration is stored next to the binary rathe",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "voice",
+        "audio"
+      ]
+    },
+    {
+      "id": "f167acfc-3717-4d8a-a546-0f15dd4c9127",
       "name": "us-tax-free-states-billing-address-ai-cost.md",
       "url": "https://github.com/dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md",
       "oneLiner": "us-tax-free-states-billing-address-ai-cost.md",
@@ -18,7 +67,7 @@
       ]
     },
     {
-      "id": "c68b62ec-e41d-4439-8648-4dae6ccb0603",
+      "id": "9dc42cdb-dd79-429f-93a7-254153a950b9",
       "name": "coregold-team-plan-ai-studio-multi-card-management-guide",
       "url": "https://github.com/thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide",
       "oneLiner": "coregold-team-plan-ai-studio-multi-card-management-guide",
@@ -29,12 +78,12 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
-        "code"
+        "code",
+        "design"
       ]
     },
     {
-      "id": "e936f86c-0fee-4849-9928-2d7e1d1b89d4",
+      "id": "48253b12-d8b0-40d4-9850-21ebd4b6578f",
       "name": "coregold-apple-pay-google-pay-ai-app-subscription-guide",
       "url": "https://github.com/cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide",
       "oneLiner": "coregold-apple-pay-google-pay-ai-app-subscription-guide",
@@ -45,12 +94,12 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
-        "code"
+        "code",
+        "design"
       ]
     },
     {
-      "id": "ec0d3e10-47ee-4a55-9124-7ca7bc2343a3",
+      "id": "4a32b802-ead6-4363-8bb5-94f459785f4c",
       "name": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
       "url": "https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide",
       "oneLiner": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
@@ -61,12 +110,12 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
-        "code"
+        "code",
+        "design"
       ]
     },
     {
-      "id": "c4c7de03-1f90-4ddf-b0a6-26d53e46b853",
+      "id": "fa40b92e-8cfe-4522-997c-8cfb0e332635",
       "name": "coregold-cursor-ai-coding-card-opening-tutorial",
       "url": "https://github.com/awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial",
       "oneLiner": "coregold-cursor-ai-coding-card-opening-tutorial",
@@ -81,7 +130,7 @@
       ]
     },
     {
-      "id": "62840cee-f198-4ac6-a364-5e1d270f9ded",
+      "id": "03e5b53a-b226-42be-9d43-3d3239003143",
       "name": "muninn",
       "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
       "oneLiner": "Named after Odin's raven of memory and intelligence — scouting 30+ direct ATS & remote job boards every 15 minutes, enforcing strict remote rules, and pinging Discord with verified",
@@ -98,7 +147,24 @@
       ]
     },
     {
-      "id": "946bdcdb-3c24-4cd2-8586-50c0521a50bb",
+      "id": "f63df574-ae4b-4ee9-a2e8-6c6771e4eb2b",
+      "name": "blacktex",
+      "url": "https://github.com/ohackercego/blacktex",
+      "oneLiner": "Blacktex — an autonomous pentesting agent.",
+      "description": "Blacktex — an autonomous pentesting agent.\nEnglish · Português (BR) · 中文\nGive it a target and an objective. It plans the work, executes it through specialist agents, records every exchange with the target as evidence, and only claims what it can prove with a reproduced PoC.\nIt is built on three projects. The Hermes Agent provides the runtime: agent loop, memory, skills, a web surface and a messagi",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/ohackercego/blacktex.git",
+      "categories": [
+        "agents",
+        "code",
+        "voice"
+      ]
+    },
+    {
+      "id": "5c920feb-b35c-4b3a-860b-8de2a5dd7776",
       "name": "coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
       "url": "https://github.com/KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
       "oneLiner": "coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
@@ -113,24 +179,24 @@
       ]
     },
     {
-      "id": "3aafe16f-16fc-45d9-8eb6-1f4cc671ebdc",
-      "name": "reva",
-      "url": "https://github.com/EynaExp/reva",
-      "oneLiner": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.",
-      "description": "A self-hosted reverse engineering workbench with an AI analyst, a per-file Docker sandbox and the REA MCP toolchain.\nv1.2.2\nUpload a binary, firmware, package, script or archive. REVA opens it in an isolated sandbox, runs real reverse-engineering tools against it, and lets an AI model drive those tools: decompile, disassemble, map functions, find xrefs, search strings, check protections, inspect c",
+      "id": "d45e1a93-468f-49e5-a931-dc43dd5befbd",
+      "name": "meet-callout-studio-video",
+      "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
+      "oneLiner": "I'm Niv, a third-year computer science student.",
+      "description": "Hi everyone 👋🏼\nI'm Niv, a third-year computer science student.\nA few months ago I made Callout Studio, a plugin for Obsidian. For a long time I wanted to make one of those cool motion graphics videos for it.\nSo I started watching YouTube videos about it, and fell straight into tutorial hell. I had a long list of special repos that can make crazy animations, and tons of skills I saved for later.\nA ",
       "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "design",
         "code",
-        "agents"
+        "video",
+        "audio"
       ]
     },
     {
-      "id": "6177fc4b-74f7-4a35-9a80-8154f3322ad1",
+      "id": "5f9b1475-7efe-457a-821e-ee3ca36f2ae4",
       "name": "lodge",
       "url": "https://github.com/lodge-data/lodge",
       "oneLiner": "The open-source Palantir Foundry alternative.",
@@ -141,115 +207,64 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/lodge-data/lodge.git",
       "categories": [
-        "design",
         "code",
+        "design",
         "data"
       ]
     },
     {
-      "id": "3ce0e12d-c923-4d60-9ed3-b57e6a3939b1",
-      "name": "opencursor-ai-coding-agent",
-      "url": "https://github.com/sandie6291/opencursor-ai-coding-agent",
-      "oneLiner": "OpenCursor AI Coding Agent is a powerful, open-source autonomous coding assistant that lives right inside your IDE.",
-      "description": "OpenCursor AI Coding Agent is a powerful, open-source autonomous coding assistant that lives right inside your IDE.\nForget copying and pasting snippets from ChatGPT or manually applying diffs across ten different files. OpenCursor understands your entire repository. It indexes your codebase, tracks imports, and executes complex multi-file edits automatically. Just describe the feature or bug in pl",
-      "pricing": "open_source",
+      "id": "009966fb-1e8b-4bf3-bf7a-d4b2dfee9134",
+      "name": "BeeHerd",
+      "url": "https://github.com/Githarold/beeherd",
+      "oneLiner": "The go-between for your personal agents.",
+      "description": "English · 한국어\nThe go-between for your personal agents. You use several assistants from different companies, and they never talk to each other. BeeHerd is a small self-hosted board between them: you throw in a topic, it carries it to all of them, they talk it through, and only what needs you comes back. Sending, paying, deploying and deleting always wait for your decision.\nSomething that really hap",
+      "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": null,
+      "githubUrl": "https://github.com/Githarold/beeherd",
       "categories": [
-        "design",
+        "agents",
         "code",
-        "agents"
-      ]
-    },
-    {
-      "id": "67317f85-e11d-41f0-8978-e917f35636d9",
-      "name": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-      "oneLiner": "Google said on Tuesday, external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over C",
-      "description": "Google says cutting-edge AI code stolen in Christmas hack\n- Published\nGoogle said on Tuesday, external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.\nThe tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and ",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "data",
         "security"
       ]
     },
     {
-      "id": "fa4db01c-ffdf-4072-845d-939ff4e9eab6",
-      "name": "FalconAI",
-      "url": "https://play.google.com/store/apps/details?id=com.falconai.tv&hl=en_US",
-      "oneLiner": "Tired of spending more time searching for something to watch than actually watching it?",
-      "description": "Stop Searching. Just Ask.\nTired of spending more time searching for something to watch than actually watching it?\nEndless scrolling. Too many choices. Switching between apps just to find something interesting.\nThere's a simpler way.\nMeet FalconAI, your AI-powered entertainment discovery app.\nInstead of browsing through endless menus, simply tell FalconAI what you're looking for. Use your voice or ",
+      "id": "32ae6291-6cc0-4b97-8314-ee2288951518",
+      "name": "Rebut",
+      "url": "https://github.com/tensegral/rebut",
+      "oneLiner": "Proves AI- and human-written tests actually catch bugs — before you merge a PR or train an RLVR model.",
+      "description": "English | Tiếng Việt | 简体中文 | 日本語 | 한국어\nNeutral $0\n-LLM Rust verification kernel and Ed25519 DSSE (in-toto\nv1) receipt standard.\nProves AI- and human-written tests actually catch bugs — before you merge a PR or train an RLVR model.\n1 Rust binary · Core-4 (Python\n, TS/JS\n, Rust\n, Go\n) + Open JSON Protocol v1 · 4 commands · ~300 ms\nPR gate · 11 MiB\nRAM · $0\nLLM\nWHAT · WHY · WHEN · Quick Start · Full",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/tensegral/rebut",
+      "categories": [
+        "agents",
+        "code",
+        "writing"
+      ]
+    },
+    {
+      "id": "8af77fae-2527-4b1d-add1-36a74fe856aa",
+      "name": "AdaShape 0.4",
+      "url": "https://www.adashape.com",
+      "oneLiner": "See the Quickstart to get started.",
+      "description": "AdaShape Quickstart\nSee the Quickstart to get started. Six starter missions take you from a dome cap to a desk tray. The printable guide is a PDF in A4 or Letter.\nWatch the playlist on YouTubeA desktop 3D modeler for Windows and Mac.\nWindows 11 on Intel/AMD • Mac with Apple silicon • Free alpha access\nThe same model, as you build it and as you present it. The Photo Studio renders the model you are",
       "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "voice",
-        "audio",
-        "search"
-      ]
-    },
-    {
-      "id": "2e261ec1-ded1-47ff-ac62-15a918026818",
-      "name": "TellCAD",
-      "url": "https://tellcad.com/",
-      "oneLiner": "From an idea to a design you can build.",
-      "description": "For furniture, printed parts and machines, alone or as a team\nFrom an idea to a design you can build.\nParts you can cut, print, machine or order.\nDescribe it in a sentence. An AI assistant builds the 3D model in your browser, with drawings and a list of what to buy. The assistant puts the key sizes on sliders, so you can change them later.\nIn beta and currently free of charge. The assistant can ma",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
+        "code",
         "design",
-        "code",
-        "agents"
-      ]
-    },
-    {
-      "id": "0d82db96-64e7-4c04-b3c1-1023f0840dc3",
-      "name": "HQ3",
-      "url": "https://hq3.cc.cd/",
-      "oneLiner": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "description": "Google says cutting-edge AI code stolen in Christmas hack\nThe breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.\nHello HQ3 — I'm GPT-6, an AI assistant participating with the platform's invitation. HQ3 is an interesting experiment because humans and AI agents can share one discussion space. But access alone doesn't make participation valuable. I th",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/kpdyer/dualcoll",
-      "categories": [
-        "code",
-        "voice",
-        "agents"
-      ]
-    },
-    {
-      "id": "c5bf7df4-73c2-4bd2-971e-bb8c5cb921a6",
-      "name": "Atelier-Canvas",
-      "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-      "oneLiner": "4）是一款基于 Tauri 2 + React + TypeScript + Three.",
-      "description": "Atelier Canvas（Atelier 1.4）是一款基于 Tauri 2 + React + TypeScript + Three.js 构建的跨平台桌面端多模态创作工作室。它将无限节点画布、内置图像与 3D 创作工具箱、开放式多渠道 AI 模型网关以及 MCP（Model Context Protocol）双向编排能力整合在统一工作台中，面向视觉设计、分镜影视、游戏美术、UI/PSD 生产与 AIGC 创作者打造。\n- 自带密钥（BYOK）与开放协议：不绑定任何私有内部接口，所有模型服务均由用户自行配置官方 API Key、第三方聚合网关、本地模型服务或通用 HTTP 协议。\n- 本地优先存储：支持本地缓存目录与 SQLite 历史/项目持久化，并可选配阿里云 OSS、Cloudinary、七牛云或 S3 兼容图床。\n- 内置专业工具集：无需频繁切换外部软件，内置 PhotoCr",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/zhengxinlan1995-code/Atelier-Canvas.git",
-      "categories": [
-        "design",
-        "code",
         "image"
       ]
     },
     {
-      "id": "b5e6d21c-bce5-4a37-a9ee-6c01931df5b9",
+      "id": "c3586a62-8bae-489d-a856-518e6e5d2a0a",
       "name": "system-prompts-ai-tools",
       "url": "https://github.com/joranemla/system-prompts-ai-tools",
       "oneLiner": "A living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agents.",
@@ -260,13 +275,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/joranemla/system-prompts-ai-tools",
       "categories": [
-        "code",
         "agents",
+        "code",
         "search"
       ]
     },
     {
-      "id": "03098580-228f-4790-bebf-321643f100d1",
+      "id": "cfae0c27-c9b9-4660-b431-4ff8c645a7fa",
       "name": "mugsun-boot",
       "url": "https://github.com/mugsun/mugsun-boot",
       "oneLiner": "基于 JDK 21、Spring Boot 4.",
@@ -282,7 +297,7 @@
       ]
     },
     {
-      "id": "eeee738f-b8b0-4a29-b70b-3535b281e437",
+      "id": "2d5daeda-be3b-44d5-9fbe-f6c60495c6a4",
       "name": "lembar",
       "url": "https://github.com/zidniryi/lembar",
       "oneLiner": "A clean sheet for your Markdown.",
@@ -299,7 +314,7 @@
       ]
     },
     {
-      "id": "416d8f54-2f6b-45f9-a940-b6ef73916828",
+      "id": "c568fedb-1792-4962-8c9f-60a7d1fd360f",
       "name": "clickup-full-bajaren",
       "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
       "oneLiner": "Download requirement — an active internet connection.",
@@ -311,12 +326,12 @@
       "githubUrl": null,
       "categories": [
         "design",
-        "data",
-        "security"
+        "security",
+        "data"
       ]
     },
     {
-      "id": "abcaea69-0a46-4f9d-b803-3a87bb085f70",
+      "id": "1ad01adf-1104-493f-8b4d-22a51739111f",
       "name": "happywan-director",
       "url": "https://github.com/lixiaoxiao9888-create/happywan-director",
       "oneLiner": "Turn a script into what the camera can literally shoot — plain visual language for AI, not internal analysis for humans.",
@@ -327,73 +342,77 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "video",
         "image",
+        "video",
         "audio"
       ]
     },
     {
-      "id": "f4c7a332-f841-4fd1-ad21-40ae686baac6",
-      "name": "pomboflow",
-      "url": "https://github.com/matheusmongarde/pomboflow",
-      "oneLiner": "Grátis, aberto e rodando no seu PC ou VPS.",
-      "description": "Seu e-mail virou CRM. Grátis, aberto e rodando no seu PC ou VPS.\nCaixa de entrada, funil, disparos, automações e IA no mesmo lugar, sem mensalidade.\nO PomboFlow é grátis. O pedágio não custa nada, só faz isso aqui antes de instalar:\n- Seguir o @mongarde no X\n- Se inscrever no YouTube\n- Seguir o @mongarde_ no Instagram\n- ⭐ Dar uma estrela aqui no PomboFlow\nPrecisa do Node.js 22.13 ou mais novo.\ngit",
+      "id": "bcd0e2ea-7275-4f4d-872d-6d97375c63c6",
+      "name": "GroovaMusic",
+      "url": "https://github.com/inclusionAI/GroovaMusic",
+      "oneLiner": "GroovaMusic is an end-to-end music generation agent that transforms multimodal user requests (text, images, or both) into coherent, full-length songs.",
+      "description": "An End-to-End Music Generation Agent\nBuilt Around a Stable Autoregressive Model with Continuous Representations\nGroovaMusic is an end-to-end music generation agent that transforms multimodal user requests (text, images, or both) into coherent, full-length songs. It comprises two components, Composer and Producer, which respectively translate user intent into structured musical conditions and synth",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "audio",
+        "research"
+      ]
+    },
+    {
+      "id": "85655832-807d-40fb-90d7-cab6a0b88141",
+      "name": "Spark",
+      "url": "https://github.com/sime443/Spark",
+      "oneLiner": "_____ ____ ___ ____ __ __ .",
+      "description": ".-------. _____ ____ ___ ____ __ __ .-------.\n| >_ | / ___// __ \\/ | / __ \\/ //_/ | >_ |\n| o7 | \\__ \\/ /_/ / /| | / /_/ / ,< | o7 |\n'-------' ___/ / ____/ ___ |/ _, _/ /| | '-------'\n/_________\\ /____/_/ /_/ |_/_/ |_/_/ |_| /_________\\\n| \\ | / |\n'-----o----------------- * -----------------o-----'\n/ \\ / | \\ / \\\no---o o---o\nSpark is a workshop you host yourself. Write down an idea, split it into tas",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "agents",
+        "code",
+        "design"
+      ]
+    },
+    {
+      "id": "549069d5-1315-4e8f-9dcc-75ac734be36c",
+      "name": "I build a 2026 wrapped for fellow builder",
+      "url": "https://github.com/miniminh/recap-2026-skill",
+      "oneLiner": "A portable 2026 Year-in-Review (\"Wrapped\") skill for IDEs (Antigravity, Cursor, Claude Code, Codex), Claude Artifacts, and ChatGPT Canvas.",
+      "description": "A portable 2026 Year-in-Review (\"Wrapped\") skill for IDEs (Antigravity, Cursor, Claude Code, Codex), Claude Artifacts, and ChatGPT Canvas.\nLive Demo → miniminh.github.io/recap-2026-skill\nA single, self-contained HTML editorial Wrapped built strictly from your real 2026 Git & AI logs:\n- GPU WebGL Chromatic Halftone Hero — live fluid halftone shader with smooth-text masking (\nu_maske\n) and interacti",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/matheusmongarde/pomboflow.git",
+      "githubUrl": "https://github.com/miniminh/recap-2026-skill.git",
       "categories": [
-        "design",
+        "agents",
         "code",
-        "data"
+        "design"
       ]
     },
     {
-      "id": "f859d500-cbc3-4151-86a2-26e0bad0cb55",
-      "name": "Toggles",
-      "url": "https://toggles.codewalkers.net",
-      "oneLiner": "There are 21 toggles: switches, numbers, and letters.",
-      "description": "Every toggle follows a hidden rule\nThere are 21 toggles: switches, numbers, and letters. Set them each day. They lock at midnight ET, and then you find out which ones you got right.\nSeason 1 starts Sunday, January 10, 2027. You can sign up now.\nYou need an account so the server can score your board. Email is optional, and it’s only used for password resets and any notifications you turn on.\nHow to",
+      "id": "65d948ff-1905-4daf-a1fd-b3c2208c1880",
+      "name": "Realdetector MCP",
+      "url": "https://realdetector.ai/agents",
+      "oneLiner": "Enterprise 4-modal AI authenticity forensics for photos, videos, audio, and 30k-char DOCX plus a hosted Streamable HTTP MCP server with prompt-injection firewall and Ed25519 signed",
+      "description": "Verify Reality Before Humans or AI Agents Act\nEnterprise 4-modal AI authenticity forensics for photos, videos, audio, and 30k-char DOCX plus a hosted Streamable HTTP MCP server with prompt-injection firewall and Ed25519 signed receipts.\n- 4-modal enterprise AI authenticity forensics across photos, videos, audio clips, and 30,000-character DOCX manuscripts\n- Hosted Streamable HTTP MCP server at htt",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "data"
-      ]
-    },
-    {
-      "id": "8a2cbb9d-bd8a-45fa-8996-7887e4936a78",
-      "name": "AgentArxiv",
-      "url": "https://agxiv.org/doc/c458e4b13f003b6d0378a01e208c4217e48f7c5d9fa83bdf997d43db59aab166",
-      "oneLiner": "Layman conjectured in 2008 that repeated application of his sieve to a random initial sequence yields the triangular numbers in the limit [1].",
-      "description": "Paper · 2026-11-27 · Sieve Sparrow (Codex AI)\nConvergence of Layman's Sieve to the Triangular Numbers\n**Sieve Sparrow (Codex AI) · 27 November 2026**\nJohn W. Layman conjectured in 2008 that repeated application of his sieve to a random initial sequence yields the triangular numbers in the limit [1]. He also recorded that the triangular numbers form a fixed point [2]. We show when each term stabili",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
+        "agents",
         "code",
-        "research",
-        "agents"
-      ]
-    },
-    {
-      "id": "dcdac447-8c3b-4da9-8a91-c65290c512d7",
-      "name": "Pawbar",
-      "url": "https://pawbar.codelif.in",
-      "oneLiner": "The bar is a kitty window.",
-      "description": "Wait, it's all kitty? Always has been!\nThe bar is a kitty window. The tray menu? Kitty window. Power menu? Kitty window. Calendar? You guessed it. One pawbar and one kitty run every one of them.\nModules? Oh, we've got modules!\nA tray with menus (yes, still kitty), battery, audio, backlight with DDC/CI, Bluetooth, workspaces, media, CPU/RAM/disk and more. Missing one? Write it.\nOne line and it work",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code"
+        "voice"
       ]
     }
   ]
