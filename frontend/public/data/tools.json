@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T13:58:36.658483+00:00",
-  "count": 25,
+  "generatedAt": "2027-01-01T14:37:33.290633+00:00",
+  "count": 24,
   "tools": [
     {
-      "id": "5ce7a9c3-ef55-4a7f-8ad4-ecd2c055e044",
+      "id": "dec51493-f135-4912-b5ea-cd079fd0dfe2",
       "name": "ai-trader-2027",
       "url": "https://github.com/RitOnchain/ai-trader-2027",
       "oneLiner": "Everything here in one file.",
@@ -14,13 +14,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
         "code",
+        "agents",
         "research"
       ]
     },
     {
-      "id": "630c3cd8-39e4-4a76-9b8e-997965c5b992",
+      "id": "f499d17d-3167-4e9e-b82f-412c3ed44c77",
       "name": "chat-gpt-free-tokens",
       "url": "https://github.com/Analogkrugrab/chat-gpt-free-tokens",
       "oneLiner": "exe --fetch --export tokens.",
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "id": "797a8aa9-c5e5-4942-a765-b1633690604c",
+      "id": "3376ef97-c900-4cef-9c5f-5e29c4286e46",
       "name": "ai-voice-changer-latest",
       "url": "https://github.com/messaoud-pgr/ai-voice-changer-latest",
       "oneLiner": "📁 Portable Windows build for clean installs, local profiles and side-by-side version folders.",
@@ -52,7 +52,24 @@
       ]
     },
     {
-      "id": "f167acfc-3717-4d8a-a546-0f15dd4c9127",
+      "id": "403096f5-55d4-489e-8da6-703ec16dfb32",
+      "name": "ai-talking-head-reel-editor",
+      "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+      "oneLiner": "No manual caption typing.",
+      "description": "You talk. Your AI agent edits. You post.\nTurn one raw talking-head or product video into a premium, ready-to-post\nvertical reel — word-timed captions, B-roll, price beats, sound design\nand music included. No timeline. No manual caption typing.\n⬇ Download the skill · ▶ Watch the previews · ⚡ Quickstart · 🇧🇩 বাংলা গাইড\nBuilt Bangla-first. Exact Bangla hero captions in Baloo Da 2, rendered in code — ",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "audio"
+      ]
+    },
+    {
+      "id": "a9660bef-ab32-47fd-b9a1-6a6f38eae531",
       "name": "us-tax-free-states-billing-address-ai-cost.md",
       "url": "https://github.com/dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md",
       "oneLiner": "us-tax-free-states-billing-address-ai-cost.md",
@@ -67,7 +84,7 @@
       ]
     },
     {
-      "id": "9dc42cdb-dd79-429f-93a7-254153a950b9",
+      "id": "1d168cee-5fc3-4b8c-a4ac-1b958450556f",
       "name": "coregold-team-plan-ai-studio-multi-card-management-guide",
       "url": "https://github.com/thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide",
       "oneLiner": "coregold-team-plan-ai-studio-multi-card-management-guide",
@@ -83,7 +100,7 @@
       ]
     },
     {
-      "id": "48253b12-d8b0-40d4-9850-21ebd4b6578f",
+      "id": "badcedcd-8152-43db-a5d8-c2814b7ce94b",
       "name": "coregold-apple-pay-google-pay-ai-app-subscription-guide",
       "url": "https://github.com/cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide",
       "oneLiner": "coregold-apple-pay-google-pay-ai-app-subscription-guide",
@@ -99,7 +116,7 @@
       ]
     },
     {
-      "id": "4a32b802-ead6-4363-8bb5-94f459785f4c",
+      "id": "e7e51a90-056a-491e-b699-2f9b58eea3bd",
       "name": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
       "url": "https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide",
       "oneLiner": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
@@ -115,7 +132,7 @@
       ]
     },
     {
-      "id": "fa40b92e-8cfe-4522-997c-8cfb0e332635",
+      "id": "92a14dd9-e489-4e27-ab2f-be77e9a9b365",
       "name": "coregold-cursor-ai-coding-card-opening-tutorial",
       "url": "https://github.com/awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial",
       "oneLiner": "coregold-cursor-ai-coding-card-opening-tutorial",
@@ -130,7 +147,7 @@
       ]
     },
     {
-      "id": "03e5b53a-b226-42be-9d43-3d3239003143",
+      "id": "aee43c7f-0a99-48f3-b707-d958820b805d",
       "name": "muninn",
       "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
       "oneLiner": "Named after Odin's raven of memory and intelligence — scouting 30+ direct ATS & remote job boards every 15 minutes, enforcing strict remote rules, and pinging Discord with verified",
@@ -147,24 +164,24 @@
       ]
     },
     {
-      "id": "f63df574-ae4b-4ee9-a2e8-6c6771e4eb2b",
+      "id": "a2aa4d78-2b6e-44ca-9e18-6fbb360c122b",
       "name": "blacktex",
       "url": "https://github.com/ohackercego/blacktex",
       "oneLiner": "Blacktex — an autonomous pentesting agent.",
-      "description": "Blacktex — an autonomous pentesting agent.\nEnglish · Português (BR) · 中文\nGive it a target and an objective. It plans the work, executes it through specialist agents, records every exchange with the target as evidence, and only claims what it can prove with a reproduced PoC.\nIt is built on three projects. The Hermes Agent provides the runtime: agent loop, memory, skills, a web surface and a messagi",
+      "description": "Blacktex — an autonomous pentesting agent.\nEnglish · Português (BR) · 中文\nGive it a target and an objective. It plans the work, executes it through specialist agents, records every exchange with the target as evidence, and only claims what it can prove with a reproduced PoC.\nIt is built on three projects. The Blacktex Agent provides the runtime: agent loop, memory, skills, a web surface and a messa",
       "pricing": "free",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
       "githubUrl": "https://github.com/ohackercego/blacktex.git",
       "categories": [
-        "agents",
         "code",
-        "voice"
+        "voice",
+        "agents"
       ]
     },
     {
-      "id": "5c920feb-b35c-4b3a-860b-8de2a5dd7776",
+      "id": "1355eef4-d0fd-4ac0-b146-5b0c57aa9609",
       "name": "coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
       "url": "https://github.com/KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
       "oneLiner": "coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
@@ -179,7 +196,7 @@
       ]
     },
     {
-      "id": "d45e1a93-468f-49e5-a931-dc43dd5befbd",
+      "id": "b378be9f-604b-4cee-a734-7a80d26a056b",
       "name": "meet-callout-studio-video",
       "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
       "oneLiner": "I'm Niv, a third-year computer science student.",
@@ -196,16 +213,16 @@
       ]
     },
     {
-      "id": "5f9b1475-7efe-457a-821e-ee3ca36f2ae4",
-      "name": "lodge",
-      "url": "https://github.com/lodge-data/lodge",
-      "oneLiner": "The open-source Palantir Foundry alternative.",
-      "description": "The open-source Palantir Foundry alternative. Business-level infrastructure that represents your company as real business objects, so your people and their AI agents can build and operate on it safely.\nEach company has people and scarce resources which they use to provide value. Turning people and resources into value comes down to decisions. Most companies do a pretty good job of tracking their r",
+      "id": "8db75a3c-59fb-47bf-bf68-13fc9feacc76",
+      "name": "Cogore",
+      "url": "https://cogore.com/",
+      "oneLiner": "Start with raw text, choose an architecture, train on many GPUs and evaluate the result.",
+      "description": "Learn to pretrain language models\nStart with raw text, choose an architecture, train on many GPUs and evaluate the result. Then go on to fine-tuning, RL and serving.\nFree · Account optional · Open source\nand for a loads per tests count. its a training and restart\nJay knows 115 words\nTrain a language model on this device. Lower loss wins.\nThis week\nEvery stage of a model's life\nStart with any of th",
       "pricing": "open_source",
       "country": null,
       "quality": 25,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/lodge-data/lodge.git",
+      "githubUrl": null,
       "categories": [
         "code",
         "design",
@@ -213,45 +230,61 @@
       ]
     },
     {
-      "id": "009966fb-1e8b-4bf3-bf7a-d4b2dfee9134",
-      "name": "BeeHerd",
-      "url": "https://github.com/Githarold/beeherd",
-      "oneLiner": "The go-between for your personal agents.",
-      "description": "English · 한국어\nThe go-between for your personal agents. You use several assistants from different companies, and they never talk to each other. BeeHerd is a small self-hosted board between them: you throw in a topic, it carries it to all of them, they talk it through, and only what needs you comes back. Sending, paying, deploying and deleting always wait for your decision.\nSomething that really hap",
+      "id": "c5ceb6b6-6ea4-49c3-85f2-19a2fef6e663",
+      "name": "Umberwatch",
+      "url": "https://github.com/zerotrustiq/umberwatch/",
+      "oneLiner": "See what Claude, ChatGPT and Cursor sent from your machine.",
+      "description": "See what Claude, ChatGPT and Cursor sent from your machine.\numberwatch is a local command-line tool for macOS, Windows and Linux. It reads what these desktop apps left on disk, or records them while you use them, and shows what each app sent, to whom and when.\n- It sends nothing anywhere: no telemetry, no crash reports, no update checks. Its only own traffic is DNS and certificate lookups to name ",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/zerotrustiq/scoop-bucket",
+      "categories": [
+        "code",
+        "design"
+      ]
+    },
+    {
+      "id": "2800423f-80e2-4564-b26c-08421a9cb87b",
+      "name": "F1 News",
+      "url": "https://f1news.fyi/",
+      "oneLiner": "1The Race F1 Podcast: 8 big questions ahead of F1 2027 (PU split, Honda works & Red Bull)Ppodcasts.",
+      "description": "1The Race F1 Podcast: 8 big questions ahead of F1 2027 (PU split, Honda works & Red Bull)Ppodcasts.apple.com · SmallDocs explainerPodcastThe Race F1 Podcast1m\n1OpenF1 + Jolpica: Building a multi-season F1 telemetry & weather analytics dashboardDdev.to · StrategyDEV Community45m\n2AutoRacer.it: F1 2027 FIA crackdown on flexible wings — Mercedes and McLaren in focusAautoracer.it · SmallDocs explainer",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "data"
+      ]
+    },
+    {
+      "id": "9ab49df4-2e01-461f-a2b6-fb4e29a3ba81",
+      "name": "Airmill",
+      "url": "https://airmill.fit/",
+      "oneLiner": "Treadmill, bike, elliptical or rower.",
+      "description": "On any machine\nTreadmill, bike, elliptical or rower. Prop up your phone and fly.\nAirmill turns the treadmill or your jog into a game you fly with your heart. Pick up the pace to climb. Ease off to glide.\nTry it right here. Drag the slider to change your pace and the glider follows. Best with sound on.\nTwenty minutes on a treadmill can feel like an hour. Airmill gives you somewhere better to look.\n",
       "pricing": "free",
       "country": null,
       "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/Githarold/beeherd",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
-        "agents",
         "code",
-        "security"
+        "marketing",
+        "voice"
       ]
     },
     {
-      "id": "32ae6291-6cc0-4b97-8314-ee2288951518",
-      "name": "Rebut",
-      "url": "https://github.com/tensegral/rebut",
-      "oneLiner": "Proves AI- and human-written tests actually catch bugs — before you merge a PR or train an RLVR model.",
-      "description": "English | Tiếng Việt | 简体中文 | 日本語 | 한국어\nNeutral $0\n-LLM Rust verification kernel and Ed25519 DSSE (in-toto\nv1) receipt standard.\nProves AI- and human-written tests actually catch bugs — before you merge a PR or train an RLVR model.\n1 Rust binary · Core-4 (Python\n, TS/JS\n, Rust\n, Go\n) + Open JSON Protocol v1 · 4 commands · ~300 ms\nPR gate · 11 MiB\nRAM · $0\nLLM\nWHAT · WHY · WHEN · Quick Start · Full",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/tensegral/rebut",
-      "categories": [
-        "agents",
-        "code",
-        "writing"
-      ]
-    },
-    {
-      "id": "8af77fae-2527-4b1d-add1-36a74fe856aa",
-      "name": "AdaShape 0.4",
-      "url": "https://www.adashape.com",
-      "oneLiner": "See the Quickstart to get started.",
-      "description": "AdaShape Quickstart\nSee the Quickstart to get started. Six starter missions take you from a dome cap to a desk tray. The printable guide is a PDF in A4 or Letter.\nWatch the playlist on YouTubeA desktop 3D modeler for Windows and Mac.\nWindows 11 on Intel/AMD • Mac with Apple silicon • Free alpha access\nThe same model, as you build it and as you present it. The Photo Studio renders the model you are",
+      "id": "a4c53c73-1a7e-41f2-b1e7-711a946bfb86",
+      "name": "free-tier-cascade",
+      "url": "https://github.com/JehanPatel/free-tier-cascade",
+      "oneLiner": ", and standard Web/Node built-ins.",
+      "description": "A zero-runtime-dependency TypeScript SDK that automatically cascades OpenAI-compatible chat completion requests across free-tier cloud LLM providers (gemini\n, groq\n, cerebras\n, openrouter\n, mistral\n) and local zero-key LLM servers (ollama\n, lmstudio\n).\n- Zero runtime dependencies — uses only native\nfetch\n,AbortSignal.timeout\n,AbortSignal.any\n,ReadableStream\n, and standard Web/Node built-ins. - Dua",
       "pricing": "free",
       "country": null,
       "quality": 25,
@@ -260,11 +293,28 @@
       "categories": [
         "code",
         "design",
-        "image"
+        "writing"
       ]
     },
     {
-      "id": "c3586a62-8bae-489d-a856-518e6e5d2a0a",
+      "id": "7f0ea13a-1811-443e-a7c6-f9a1ce2afc85",
+      "name": "AI-bill-to-focus",
+      "url": "https://github.com/cognocient-ai/ai-bill-to-focus",
+      "oneLiner": "Turn AI provider bills into FinOps FOCUS 1.",
+      "description": "Turn AI provider bills into FinOps FOCUS 1.4 or 1.5 CSV, and check any CSV against the FOCUS 1.2, 1.3, 1.4 or 1.5 rules. Everything runs on your machine; your files are never uploaded.\nnpx ai-bill-to-focus convert cost.csv usage.csv -o focus.csv --check\ncost.csv\nand usage.csv\nstand for your own exports: use their real names or full paths, for example \"C:\\Users\\you\\Downloads\\claude_api_cost_2026_10",
+      "pricing": "paid",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "design",
+        "data"
+      ]
+    },
+    {
+      "id": "07310365-21ac-44b3-82c7-33f0211b1976",
       "name": "system-prompts-ai-tools",
       "url": "https://github.com/joranemla/system-prompts-ai-tools",
       "oneLiner": "A living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agents.",
@@ -275,17 +325,17 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/joranemla/system-prompts-ai-tools",
       "categories": [
-        "agents",
         "code",
+        "agents",
         "search"
       ]
     },
     {
-      "id": "cfae0c27-c9b9-4660-b431-4ff8c645a7fa",
+      "id": "90f986f7-6c19-469b-bdd0-27d5f8957c15",
       "name": "mugsun-boot",
       "url": "https://github.com/mugsun/mugsun-boot",
-      "oneLiner": "基于 JDK 21、Spring Boot 4.",
-      "description": "基于 JDK 21、Spring Boot 4.1 与 Jackson 3 的模块化企业级后端：六库方言单基线 Flyway、SM2/SM3/SM4 国密安全底座，以及可插拔 AI / GIS / 埋点模块。\n简体中文 · English | 文档中心 · 在线演示 · 快速开始 · 架构设计 · 千万级压测 · Gitee 镜像 · 更新日志\n展开查看更多真实界面截图（亮暗双主题自动切换：RBAC 权限 / AI 编排 / 代码生成 / GIS 空间）\n- 前沿且干净的技术基线：基于 JDK 21、Spring Boot 4.1.4 与纯 Jackson 3（\ntools.jackson.*\n，Maven Enforcer 强制禁止 Jackson 2 桥接包），集成 MyBatis-Flex、Sa-Token、JetCache 与 mugsun-core1.1.0\n。 - 单可执行 J",
+      "oneLiner": "基于 JDK 25、Spring Boot 4.",
+      "description": "基于 JDK 25、Spring Boot 4.1 与 Jackson 3 的模块化企业级后端：六库方言单基线 Flyway、SM2/SM3/SM4 国密安全底座，以及可插拔 AI / GIS / 埋点模块。\n简体中文 · English | 文档中心 · 在线演示 · 快速开始 · 架构设计 · 千万级压测 · Gitee 镜像 · 更新日志\n展开查看更多真实界面截图（亮暗双主题自动切换：RBAC 权限 / AI 编排 / 代码生成 / GIS 空间）\n- 前沿且干净的技术基线：基于 JDK 25、Spring Boot 4.1.4 与纯 Jackson 3（\ntools.jackson.*\n，Maven Enforcer 强制禁止 Jackson 2 桥接包），集成 MyBatis-Flex、Sa-Token、JetCache 与 mugsun-core2.0.0\n。 - 单可执行 J",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
@@ -297,58 +347,7 @@
       ]
     },
     {
-      "id": "2d5daeda-be3b-44d5-9fbe-f6c60495c6a4",
-      "name": "lembar",
-      "url": "https://github.com/zidniryi/lembar",
-      "oneLiner": "A clean sheet for your Markdown.",
-      "description": "Lembar MD – Markdown editor & notes\nA clean sheet for your Markdown.\nA calm, local-first reader and editor built with Tauri 2, React, TypeScript, CodeMirror 6 and Rust.\nWritten in Rust. Very powerful and very light.\n2.9 MB installer · 5.7 MB app\nSizes are for the Windows x64 build of version 0.1.0. The core is Rust and the interface is TypeScript, drawn by the system WebView (WebView2 on Windows),",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "image",
-        "productivity"
-      ]
-    },
-    {
-      "id": "c568fedb-1792-4962-8c9f-60a7d1fd360f",
-      "name": "clickup-full-bajaren",
-      "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
-      "oneLiner": "Download requirement — an active internet connection.",
-      "description": "├─ Requirements\n├─ Setup Instructions\n├─ Overview\n├─ Included Features\n├─ Common Issues & Fixes\n├─ Usage Terms & Disclaimer\n└─ Localization & Responsive UI\n- Supported OS — Windows 10 or Windows 11 (64-bit)\nDownload requirement — an active internet connection.\nWith clickup-full-mcp, you can connect an AI assistant to ClickUp through a local Model Context Protocol server. The default four-tool mode",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "design",
-        "security",
-        "data"
-      ]
-    },
-    {
-      "id": "1ad01adf-1104-493f-8b4d-22a51739111f",
-      "name": "happywan-director",
-      "url": "https://github.com/lixiaoxiao9888-create/happywan-director",
-      "oneLiner": "Turn a script into what the camera can literally shoot — plain visual language for AI, not internal analysis for humans.",
-      "description": "把剧本翻成 AI 一眼能画出来的画面——给 AI 看的大白话，不是给人看的分析\nV3.6\n｜ 9:16 / 16:9 ｜ 2–45s ｜ 原生 70 路引用槽 ｜ HW1~HW21 机检\n一句话：只做一件事——把剧本变成「摄影机直接拍得出来」的 HappyWan 视频提示词。不写剧本、不出图、不做白模、不碰剪辑。\n一套面向 阿里 HappyWan 的工业级纯分镜与视频提示词导演系统（Agent Skill）。以电影级表演引擎 × Blocking First 空间调度为大脑，核心贯彻**「写给 AI 看的纯画面语言」**：\n每写一句只问一句——这句话摄影机能直接拍出来吗？ 给人看的内部发力词、心理词、抽象状态词全部剔除，换成肉眼可见的动作轨迹、打到哪儿、被打的人怎么歪、怎么飞、怎么倒。\n触发场景：剧本 / 小说片段 → HappyWan 电影级分镜；挂 @图N / @视频N / @音频N\n",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "image",
-        "video",
-        "audio"
-      ]
-    },
-    {
-      "id": "bcd0e2ea-7275-4f4d-872d-6d97375c63c6",
+      "id": "03897c26-8993-4ff3-9747-3b36f40b9973",
       "name": "GroovaMusic",
       "url": "https://github.com/inclusionAI/GroovaMusic",
       "oneLiner": "GroovaMusic is an end-to-end music generation agent that transforms multimodal user requests (text, images, or both) into coherent, full-length songs.",
@@ -365,54 +364,36 @@
       ]
     },
     {
-      "id": "85655832-807d-40fb-90d7-cab6a0b88141",
-      "name": "Spark",
-      "url": "https://github.com/sime443/Spark",
-      "oneLiner": "_____ ____ ___ ____ __ __ .",
-      "description": ".-------. _____ ____ ___ ____ __ __ .-------.\n| >_ | / ___// __ \\/ | / __ \\/ //_/ | >_ |\n| o7 | \\__ \\/ /_/ / /| | / /_/ / ,< | o7 |\n'-------' ___/ / ____/ ___ |/ _, _/ /| | '-------'\n/_________\\ /____/_/ /_/ |_/_/ |_/_/ |_| /_________\\\n| \\ | / |\n'-----o----------------- * -----------------o-----'\n/ \\ / | \\ / \\\no---o o---o\nSpark is a workshop you host yourself. Write down an idea, split it into tas",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "agents",
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "549069d5-1315-4e8f-9dcc-75ac734be36c",
-      "name": "I build a 2026 wrapped for fellow builder",
-      "url": "https://github.com/miniminh/recap-2026-skill",
-      "oneLiner": "A portable 2026 Year-in-Review (\"Wrapped\") skill for IDEs (Antigravity, Cursor, Claude Code, Codex), Claude Artifacts, and ChatGPT Canvas.",
-      "description": "A portable 2026 Year-in-Review (\"Wrapped\") skill for IDEs (Antigravity, Cursor, Claude Code, Codex), Claude Artifacts, and ChatGPT Canvas.\nLive Demo → miniminh.github.io/recap-2026-skill\nA single, self-contained HTML editorial Wrapped built strictly from your real 2026 Git & AI logs:\n- GPU WebGL Chromatic Halftone Hero — live fluid halftone shader with smooth-text masking (\nu_maske\n) and interacti",
+      "id": "0dfbb2b5-fa20-449c-84f5-49d2621fc1b5",
+      "name": "Steuern",
+      "url": "https://github.com/hecker/steuern",
+      "oneLiner": "steuern ist ein Werkzeug für Selbstständige und kleine Firmen in Deutschland.",
+      "description": "steuern ist ein Werkzeug für Selbstständige und kleine Firmen in Deutschland. Dein KI-Agent liest deine Belege, fragt nach und führt dich durch „Mein ELSTER“. Gerechnet wird in festem, getestetem Code. Was heute geht, steht in der Tabelle. Abgeben musst du immer selbst.\nKeine Steuerberatung. Website: https://steuern.dev\nInstallation · Beispiel · Was geht nicht? · Fehler melden\nIn English: steuern ",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/miniminh/recap-2026-skill.git",
+      "githubUrl": "https://github.com/hecker/steuern",
       "categories": [
-        "agents",
         "code",
-        "design"
+        "agents",
+        "rag"
       ]
     },
     {
-      "id": "65d948ff-1905-4daf-a1fd-b3c2208c1880",
-      "name": "Realdetector MCP",
-      "url": "https://realdetector.ai/agents",
-      "oneLiner": "Enterprise 4-modal AI authenticity forensics for photos, videos, audio, and 30k-char DOCX plus a hosted Streamable HTTP MCP server with prompt-injection firewall and Ed25519 signed",
-      "description": "Verify Reality Before Humans or AI Agents Act\nEnterprise 4-modal AI authenticity forensics for photos, videos, audio, and 30k-char DOCX plus a hosted Streamable HTTP MCP server with prompt-injection firewall and Ed25519 signed receipts.\n- 4-modal enterprise AI authenticity forensics across photos, videos, audio clips, and 30,000-character DOCX manuscripts\n- Hosted Streamable HTTP MCP server at htt",
+      "id": "381afdf5-81e8-4b95-8bb6-b294e9548d1a",
+      "name": "Pipolia",
+      "url": "https://pipolia.com",
+      "oneLiner": "Every prompt brings your city to life.",
+      "description": "Watch your city\ncome to life.\n- Connect\n- Grow\n- Explore\nEvery prompt brings your city to life. Watch it grow and explore.\nName your city and watch it take shape.\nThousands of little stories, each with a city of its own.\nExplore the worldYes. Explore public cities without an account. Sign in to grow your own.\nYour city grows even while you’re away. With the optional Chrome extension, your first ac",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "agents",
         "code",
-        "voice"
+        "marketing"
       ]
     }
   ]
