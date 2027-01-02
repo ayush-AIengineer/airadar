@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T14:37:33.290633+00:00",
-  "count": 24,
+  "generatedAt": "2027-01-02T13:09:31.688132+00:00",
+  "count": 22,
   "tools": [
     {
-      "id": "dec51493-f135-4912-b5ea-cd079fd0dfe2",
+      "id": "e45a306f-2ffa-4c0f-a2d1-7fd7b3451863",
       "name": "ai-trader-2027",
       "url": "https://github.com/RitOnchain/ai-trader-2027",
       "oneLiner": "Everything here in one file.",
@@ -20,7 +20,7 @@
       ]
     },
     {
-      "id": "f499d17d-3167-4e9e-b82f-412c3ed44c77",
+      "id": "00a1b977-1dcb-491c-ac63-de331f8d833f",
       "name": "chat-gpt-free-tokens",
       "url": "https://github.com/Analogkrugrab/chat-gpt-free-tokens",
       "oneLiner": "exe --fetch --export tokens.",
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "id": "3376ef97-c900-4cef-9c5f-5e29c4286e46",
+      "id": "5a1ba71c-94dd-4e01-bab4-f86dd1c6ede3",
       "name": "ai-voice-changer-latest",
       "url": "https://github.com/messaoud-pgr/ai-voice-changer-latest",
       "oneLiner": "📁 Portable Windows build for clean installs, local profiles and side-by-side version folders.",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "id": "403096f5-55d4-489e-8da6-703ec16dfb32",
+      "id": "e68b5b90-1fe2-4528-898d-9d542a4868c2",
       "name": "ai-talking-head-reel-editor",
       "url": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
       "oneLiner": "No manual caption typing.",
@@ -63,13 +63,13 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
+        "code",
         "audio"
       ]
     },
     {
-      "id": "a9660bef-ab32-47fd-b9a1-6a6f38eae531",
+      "id": "2d32e185-af58-40de-a5e6-65b34293a1e0",
       "name": "us-tax-free-states-billing-address-ai-cost.md",
       "url": "https://github.com/dassamya860-netizen/us-tax-free-states-billing-address-ai-cost.md",
       "oneLiner": "us-tax-free-states-billing-address-ai-cost.md",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "id": "1d168cee-5fc3-4b8c-a4ac-1b958450556f",
+      "id": "f7228163-076d-4c3e-981e-ed46f910e249",
       "name": "coregold-team-plan-ai-studio-multi-card-management-guide",
       "url": "https://github.com/thienkhiykinh2832-source/coregold-team-plan-ai-studio-multi-card-management-guide",
       "oneLiner": "coregold-team-plan-ai-studio-multi-card-management-guide",
@@ -95,12 +95,12 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
-        "design"
+        "design",
+        "code"
       ]
     },
     {
-      "id": "badcedcd-8152-43db-a5d8-c2814b7ce94b",
+      "id": "a5d3b45d-43dd-41a7-8bca-13e4eb35958c",
       "name": "coregold-apple-pay-google-pay-ai-app-subscription-guide",
       "url": "https://github.com/cherchiobarbie931-rgb/coregold-apple-pay-google-pay-ai-app-subscription-guide",
       "oneLiner": "coregold-apple-pay-google-pay-ai-app-subscription-guide",
@@ -111,12 +111,12 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
-        "design"
+        "design",
+        "code"
       ]
     },
     {
-      "id": "e7e51a90-056a-491e-b699-2f9b58eea3bd",
+      "id": "7f8f693c-6894-4b14-9f32-fe8a79fe6454",
       "name": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
       "url": "https://github.com/nintendoitsaso-wq/coregold-openai-anthropic-api-billing-circuit-breaker-guide",
       "oneLiner": "coregold-openai-anthropic-api-billing-circuit-breaker-guide",
@@ -127,12 +127,12 @@
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
-        "design"
+        "design",
+        "code"
       ]
     },
     {
-      "id": "92a14dd9-e489-4e27-ab2f-be77e9a9b365",
+      "id": "01d0d357-f5be-4af6-9801-087053ffd2f5",
       "name": "coregold-cursor-ai-coding-card-opening-tutorial",
       "url": "https://github.com/awilakeface294-maker/coregold-cursor-ai-coding-card-opening-tutorial",
       "oneLiner": "coregold-cursor-ai-coding-card-opening-tutorial",
@@ -147,7 +147,7 @@
       ]
     },
     {
-      "id": "aee43c7f-0a99-48f3-b707-d958820b805d",
+      "id": "6de5c810-9e6a-42d5-aa76-a30230912bbd",
       "name": "muninn",
       "url": "https://github.com/Muhammad-Iqbal-Latif/muninn",
       "oneLiner": "Named after Odin's raven of memory and intelligence — scouting 30+ direct ATS & remote job boards every 15 minutes, enforcing strict remote rules, and pinging Discord with verified",
@@ -158,45 +158,13 @@
       "isOpenSource": true,
       "githubUrl": "https://github.com/Muhammad-Iqbal-Latif/muninn.git",
       "categories": [
-        "code",
         "data",
+        "code",
         "productivity"
       ]
     },
     {
-      "id": "a2aa4d78-2b6e-44ca-9e18-6fbb360c122b",
-      "name": "blacktex",
-      "url": "https://github.com/ohackercego/blacktex",
-      "oneLiner": "Blacktex — an autonomous pentesting agent.",
-      "description": "Blacktex — an autonomous pentesting agent.\nEnglish · Português (BR) · 中文\nGive it a target and an objective. It plans the work, executes it through specialist agents, records every exchange with the target as evidence, and only claims what it can prove with a reproduced PoC.\nIt is built on three projects. The Blacktex Agent provides the runtime: agent loop, memory, skills, a web surface and a messa",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/ohackercego/blacktex.git",
-      "categories": [
-        "code",
-        "voice",
-        "agents"
-      ]
-    },
-    {
-      "id": "1355eef4-d0fd-4ac0-b146-5b0c57aa9609",
-      "name": "coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
-      "url": "https://github.com/KenjiIra5580/coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
-      "oneLiner": "coregold-chatgpt-plus-pro-step-by-step-card-opening-tutorial",
-      "description": "没有海外信用卡，想自己开通 ChatGPT Plus / Pro 又怕代充封号？这篇纯干货教程从注册 CoreGold、充 USDT、选美区卡 BIN 到 OpenAI 结账页每一栏怎么填，手把手带你一次绑卡成功。\n想用 ChatGPT Plus 或 Pro，很多人第一反应是去网上买代充或共享号。但共享号容易挤掉线、隐私没有保障，来路不明的代充卡甚至可能导致主力账号受限。其实只要准备一张 美国发行的虚拟卡，自己花 5 分钟就能直接在 OpenAI 官网开通，以后续费、停用全在自己手里。\nOpenAI 网页端使用的是北美 Stripe 收款网关，点下付款按钮时，系统通常会自动核验三件事：\n- 发卡地区（BIN）：卡号前 6 位代表发卡行所在地。国内双币卡虽然印着 Visa/Mastercard，但发卡地在中国大陆，容易被风控拦截，直接弹出\nYour card was declined\n。 -",
-      "pricing": "paid",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code"
-      ]
-    },
-    {
-      "id": "b378be9f-604b-4cee-a734-7a80d26a056b",
+      "id": "901a2e3a-8848-4942-9dbe-013ed26f47c8",
       "name": "meet-callout-studio-video",
       "url": "https://github.com/Callout-Studio/meet-callout-studio-video",
       "oneLiner": "I'm Niv, a third-year computer science student.",
@@ -208,146 +176,147 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "video",
-        "audio"
+        "audio",
+        "video"
       ]
     },
     {
-      "id": "8db75a3c-59fb-47bf-bf68-13fc9feacc76",
-      "name": "Cogore",
-      "url": "https://cogore.com/",
-      "oneLiner": "Start with raw text, choose an architecture, train on many GPUs and evaluate the result.",
-      "description": "Learn to pretrain language models\nStart with raw text, choose an architecture, train on many GPUs and evaluate the result. Then go on to fine-tuning, RL and serving.\nFree · Account optional · Open source\nand for a loads per tests count. its a training and restart\nJay knows 115 words\nTrain a language model on this device. Lower loss wins.\nThis week\nEvery stage of a model's life\nStart with any of th",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "data"
-      ]
-    },
-    {
-      "id": "c5ceb6b6-6ea4-49c3-85f2-19a2fef6e663",
-      "name": "Umberwatch",
-      "url": "https://github.com/zerotrustiq/umberwatch/",
-      "oneLiner": "See what Claude, ChatGPT and Cursor sent from your machine.",
-      "description": "See what Claude, ChatGPT and Cursor sent from your machine.\numberwatch is a local command-line tool for macOS, Windows and Linux. It reads what these desktop apps left on disk, or records them while you use them, and shows what each app sent, to whom and when.\n- It sends nothing anywhere: no telemetry, no crash reports, no update checks. Its only own traffic is DNS and certificate lookups to name ",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/zerotrustiq/scoop-bucket",
-      "categories": [
-        "code",
-        "design"
-      ]
-    },
-    {
-      "id": "2800423f-80e2-4564-b26c-08421a9cb87b",
-      "name": "F1 News",
-      "url": "https://f1news.fyi/",
-      "oneLiner": "1The Race F1 Podcast: 8 big questions ahead of F1 2027 (PU split, Honda works & Red Bull)Ppodcasts.",
-      "description": "1The Race F1 Podcast: 8 big questions ahead of F1 2027 (PU split, Honda works & Red Bull)Ppodcasts.apple.com · SmallDocs explainerPodcastThe Race F1 Podcast1m\n1OpenF1 + Jolpica: Building a multi-season F1 telemetry & weather analytics dashboardDdev.to · StrategyDEV Community45m\n2AutoRacer.it: F1 2027 FIA crackdown on flexible wings — Mercedes and McLaren in focusAautoracer.it · SmallDocs explainer",
-      "pricing": "open_source",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": true,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "data"
-      ]
-    },
-    {
-      "id": "9ab49df4-2e01-461f-a2b6-fb4e29a3ba81",
-      "name": "Airmill",
-      "url": "https://airmill.fit/",
-      "oneLiner": "Treadmill, bike, elliptical or rower.",
-      "description": "On any machine\nTreadmill, bike, elliptical or rower. Prop up your phone and fly.\nAirmill turns the treadmill or your jog into a game you fly with your heart. Pick up the pace to climb. Ease off to glide.\nTry it right here. Drag the slider to change your pace and the glider follows. Best with sound on.\nTwenty minutes on a treadmill can feel like an hour. Airmill gives you somewhere better to look.\n",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "marketing",
-        "voice"
-      ]
-    },
-    {
-      "id": "a4c53c73-1a7e-41f2-b1e7-711a946bfb86",
-      "name": "free-tier-cascade",
-      "url": "https://github.com/JehanPatel/free-tier-cascade",
-      "oneLiner": ", and standard Web/Node built-ins.",
-      "description": "A zero-runtime-dependency TypeScript SDK that automatically cascades OpenAI-compatible chat completion requests across free-tier cloud LLM providers (gemini\n, groq\n, cerebras\n, openrouter\n, mistral\n) and local zero-key LLM servers (ollama\n, lmstudio\n).\n- Zero runtime dependencies — uses only native\nfetch\n,AbortSignal.timeout\n,AbortSignal.any\n,ReadableStream\n, and standard Web/Node built-ins. - Dua",
-      "pricing": "free",
-      "country": null,
-      "quality": 25,
-      "isOpenSource": false,
-      "githubUrl": null,
-      "categories": [
-        "code",
-        "design",
-        "writing"
-      ]
-    },
-    {
-      "id": "7f0ea13a-1811-443e-a7c6-f9a1ce2afc85",
-      "name": "AI-bill-to-focus",
-      "url": "https://github.com/cognocient-ai/ai-bill-to-focus",
-      "oneLiner": "Turn AI provider bills into FinOps FOCUS 1.",
-      "description": "Turn AI provider bills into FinOps FOCUS 1.4 or 1.5 CSV, and check any CSV against the FOCUS 1.2, 1.3, 1.4 or 1.5 rules. Everything runs on your machine; your files are never uploaded.\nnpx ai-bill-to-focus convert cost.csv usage.csv -o focus.csv --check\ncost.csv\nand usage.csv\nstand for your own exports: use their real names or full paths, for example \"C:\\Users\\you\\Downloads\\claude_api_cost_2026_10",
+      "id": "cdc98395-2ce8-4a6d-8c58-80955699932a",
+      "name": "Loopdrills",
+      "url": "https://loopdrills.com",
+      "oneLiner": "- How is LoopDrills different from solving problems on my own?",
+      "description": "- How is LoopDrills different from solving problems on my own?\n- Solo study builds silent recognition. LoopDrills trains the part interviews actually score: thinking clearly out loud, defending decisions under follow-up pressure, and collaborating alongside AI tools. Every round ends with a cited report and audio replay.\n- Do credits ever expire? Are there any subscriptions?\n- No subscriptions and",
       "pricing": "paid",
       "country": null,
       "quality": 25,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
-        "code",
         "design",
-        "data"
+        "voice",
+        "audio"
       ]
     },
     {
-      "id": "07310365-21ac-44b3-82c7-33f0211b1976",
-      "name": "system-prompts-ai-tools",
-      "url": "https://github.com/joranemla/system-prompts-ai-tools",
-      "oneLiner": "A living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agents.",
-      "description": "A curated archive of system prompts and model notes from popular AI tools\n🔥 system-prompts-ai-tools — a living archive of system prompts from real AI products\nA living collection of system prompts, tool descriptions and model notes from widely used AI tools and coding agents.\nBrowse it by tool, search for a phrase to see how different products are actually instructed, or diff a snapshot over time ",
-      "pricing": "unknown",
+      "id": "6157a6fc-28f0-4e77-af3f-ddbc2735fbea",
+      "name": "F1 News",
+      "url": "https://f1news.fyi?=hn",
+      "oneLiner": "com: F1 power units in 2026 — the striking differences between manufacturersMmotorsport.",
+      "description": "1Motorsport.com: F1 power units in 2026 — the striking differences between manufacturersMmotorsport.com · power-units2026TechnicalEngineering43m\n1High Performance Racing: Rob Smedley on what engineers really say to drivers & pit-wall dynamicsPpodcasts.apple.com · race-engineeringPodcastHigh Performance Racing1h\n2Autosport: How Verstappen mastered the very F1 regulations he hatesAautosport.com · ve",
+      "pricing": "open_source",
       "country": null,
-      "quality": 10,
+      "quality": 25,
       "isOpenSource": true,
-      "githubUrl": "https://github.com/joranemla/system-prompts-ai-tools",
+      "githubUrl": null,
       "categories": [
+        "data",
+        "design",
+        "code"
+      ]
+    },
+    {
+      "id": "31cd094d-f045-4caf-b163-eb03f556aec0",
+      "name": "Wardori",
+      "url": "https://github.com/Nguyenybin2015/wardori",
+      "oneLiner": "A repo-owned mechanical brake, with an audit trail, for AI coding agents.",
+      "description": "A repo-owned mechanical brake, with an audit trail, for AI coding agents.\nApache-2.0, one Go binary that runs open source scanners, on your machine or in any CI. Free, no account, and your source code is sent to no vendor. No language model decides a verdict.\n60-second demo | Install | Compare | Honest limits | Documentation | AI coding agents | Self-hosting\nFirst, what it is not: a proof that you",
+      "pricing": "open_source",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/Nguyenybin2015/wardori",
+      "categories": [
+        "data",
         "code",
-        "agents",
+        "agents"
+      ]
+    },
+    {
+      "id": "dfae30e9-c23a-460b-8363-2b9f7f97f473",
+      "name": "Primary-source tracker of 321 AI chip and export-control filings",
+      "url": "https://theglobalaitimes.com/en/tracker/",
+      "oneLiner": "Searchable primary-source tracker of 321 AI chip, NVIDIA export-control, Huawei Ascend, TSMC fab & open-weight inference entries.",
+      "description": "LIVE INTERACTIVE DATABASE · ZERO TRACKERS · UPDATED DAILY\nSearchable primary-source tracker of 321 AI chip, NVIDIA export-control, Huawei Ascend, TSMC fab & open-weight inference entries. Zero trackers.\nDEDICATED ENTITY TRACKERS (INDEXED EVERGREEN VIEWS)\nNo matching entries—try clearing filters or searching a broader term.\nSpot a missing chip filing, benchmark update, or correction? Submit a prima",
+      "pricing": "free",
+      "country": null,
+      "quality": 25,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "data",
+        "design",
         "search"
       ]
     },
     {
-      "id": "90f986f7-6c19-469b-bdd0-27d5f8957c15",
-      "name": "mugsun-boot",
-      "url": "https://github.com/mugsun/mugsun-boot",
-      "oneLiner": "基于 JDK 25、Spring Boot 4.",
-      "description": "基于 JDK 25、Spring Boot 4.1 与 Jackson 3 的模块化企业级后端：六库方言单基线 Flyway、SM2/SM3/SM4 国密安全底座，以及可插拔 AI / GIS / 埋点模块。\n简体中文 · English | 文档中心 · 在线演示 · 快速开始 · 架构设计 · 千万级压测 · Gitee 镜像 · 更新日志\n展开查看更多真实界面截图（亮暗双主题自动切换：RBAC 权限 / AI 编排 / 代码生成 / GIS 空间）\n- 前沿且干净的技术基线：基于 JDK 25、Spring Boot 4.1.4 与纯 Jackson 3（\ntools.jackson.*\n，Maven Enforcer 强制禁止 Jackson 2 桥接包），集成 MyBatis-Flex、Sa-Token、JetCache 与 mugsun-core2.0.0\n。 - 单可执行 J",
+      "id": "520beb05-6cbe-4429-bb06-9368d19eecd2",
+      "name": "ai-agent-tool-calling",
+      "url": "https://github.com/operativegascalm/ai-agent-tool-calling",
+      "oneLiner": "), featuring deterministic workspace baseline diagnostics, architecture boundary rules, and pre-release verification checklists.",
+      "description": "Production-ready AI coding agent skills for Ai Agent Tool Calling (ai\n, claude\n, openai\n, gemini\n, llm\n, mcp\n, cursor\n, cursor-rules\n, rag\n, langchain\n, python\n), featuring deterministic workspace baseline diagnostics, architecture boundary rules, and pre-release verification checklists.\nQuick Install & Baseline Verification\nInstall and verify workspace baseline in one command with the skills\nCLI:",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/mugsun/mugsun-boot.git",
+      "isOpenSource": false,
+      "githubUrl": null,
       "categories": [
-        "design",
-        "data"
+        "code",
+        "agents",
+        "rag"
       ]
     },
     {
-      "id": "03897c26-8993-4ff3-9747-3b36f40b9973",
+      "id": "789a6c78-cb1b-4a48-8a52-b0692a7e6b9f",
+      "name": "langgraph-rag-workflows",
+      "url": "https://github.com/DustArrowStable/langgraph-rag-workflows",
+      "oneLiner": "), featuring deterministic workspace baseline diagnostics, architecture boundary rules, and pre-release verification checklists.",
+      "description": "Production-ready AI coding agent skills for Langgraph Rag Workflows (langgraph\n, langchain\n, langchain-kit\n, rag\n, vector-database\n, llm\n, ai\n), featuring deterministic workspace baseline diagnostics, architecture boundary rules, and pre-release verification checklists.\nQuick Install & Baseline Verification\nInstall and verify workspace baseline in one command with the skills\nCLI:\nnpx -y skills add",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "data",
+        "rag",
+        "productivity"
+      ]
+    },
+    {
+      "id": "19a9006a-a01b-4d41-bfad-d31c027e7e49",
+      "name": "openai-gemini-multimodal",
+      "url": "https://github.com/RoninBreaker/openai-gemini-multimodal",
+      "oneLiner": "You signed in with another tab or window.",
+      "description": "You signed in with another tab or window. Reload to refresh your session.You signed out in another tab or window. Reload to refresh your session.You switched accounts on another tab or window. Reload to refresh your session.Dismiss alert\nStar23 (23)You must be signed in to star a repository\nAbout\nMultimodal LLM Pipelines across OpenAI Responses API & Google Gemini — curated by Ronin Breaker (@Roni",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "code",
+        "agents"
+      ]
+    },
+    {
+      "id": "e51194a4-5a2c-4647-a654-2476de2abf2c",
+      "name": "Backend-Factory",
+      "url": "https://github.com/tayyab910629/Backend-Factory",
+      "oneLiner": "Ask how a feature works.",
+      "description": "Animate your repo.\nAsk how a feature works. BackendFactory guides Codex or Claude Code through your checkout and turns the answer into an interactive 3D walkthrough. Follow a request, try a failure path and inspect the code behind each decision. Open the finished HTML offline.\nCopy the command for your assistant and run it in any terminal.\nCodex\nnpx skills add tayyab910629/Backend-Factory -g -a co",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": false,
+      "githubUrl": null,
+      "categories": [
+        "data",
+        "code",
+        "agents"
+      ]
+    },
+    {
+      "id": "b5bc806b-f972-47bd-9c76-419a7326a192",
       "name": "GroovaMusic",
       "url": "https://github.com/inclusionAI/GroovaMusic",
       "oneLiner": "GroovaMusic is an end-to-end music generation agent that transforms multimodal user requests (text, images, or both) into coherent, full-length songs.",
@@ -359,41 +328,42 @@
       "githubUrl": null,
       "categories": [
         "code",
-        "audio",
-        "research"
+        "research",
+        "audio"
       ]
     },
     {
-      "id": "0dfbb2b5-fa20-449c-84f5-49d2621fc1b5",
-      "name": "Steuern",
-      "url": "https://github.com/hecker/steuern",
-      "oneLiner": "steuern ist ein Werkzeug für Selbstständige und kleine Firmen in Deutschland.",
-      "description": "steuern ist ein Werkzeug für Selbstständige und kleine Firmen in Deutschland. Dein KI-Agent liest deine Belege, fragt nach und führt dich durch „Mein ELSTER“. Gerechnet wird in festem, getestetem Code. Was heute geht, steht in der Tabelle. Abgeben musst du immer selbst.\nKeine Steuerberatung. Website: https://steuern.dev\nInstallation · Beispiel · Was geht nicht? · Fehler melden\nIn English: steuern ",
-      "pricing": "unknown",
-      "country": null,
-      "quality": 10,
-      "isOpenSource": true,
-      "githubUrl": "https://github.com/hecker/steuern",
-      "categories": [
-        "code",
-        "agents",
-        "rag"
-      ]
-    },
-    {
-      "id": "381afdf5-81e8-4b95-8bb6-b294e9548d1a",
-      "name": "Pipolia",
-      "url": "https://pipolia.com",
-      "oneLiner": "Every prompt brings your city to life.",
-      "description": "Watch your city\ncome to life.\n- Connect\n- Grow\n- Explore\nEvery prompt brings your city to life. Watch it grow and explore.\nName your city and watch it take shape.\nThousands of little stories, each with a city of its own.\nExplore the worldYes. Explore public cities without an account. Sign in to grow your own.\nYour city grows even while you’re away. With the optional Chrome extension, your first ac",
+      "id": "2f3428bf-ee0e-4582-a6ea-8047f24f06f0",
+      "name": "Snaipr",
+      "url": "https://snaipr.com/",
+      "oneLiner": "What does AI research actually show?",
+      "description": "What does AI research actually show?\nPlain answers about language models, checked against the studies, and a weekly brief on what's new.\nStart with a topic\n- Reasoning4 questionsDoes giving a model more time to think reliably improve its answers?\n- Training4 questionsDoes fine-tuning teach a model new facts, or only new behaviour?\n- Knowledge & retrieval4 questionsDo models actually use everything",
       "pricing": "unknown",
       "country": null,
       "quality": 10,
       "isOpenSource": false,
       "githubUrl": null,
       "categories": [
+        "search",
+        "agents",
+        "research"
+      ]
+    },
+    {
+      "id": "1da0b8af-7aa5-4ea7-9d2d-c4b502b4762c",
+      "name": "Anti-Slop",
+      "url": "https://github.com/miqdadbadjuber/anti-slop",
+      "oneLiner": "antislop is a rulebook an AI coding agent reads when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments.",
+      "description": "antislop is a rulebook an AI coding agent reads when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. It stops generic UI, text, and AI-shaped code, and it is a filter, not a style guide: no colors, fonts, or layouts prescribed, direction stays yours. Inside are 40 rules in three tiers, a Liveliness Toolkit, a mandatory PASS/FAIL report, and seven skills that ",
+      "pricing": "unknown",
+      "country": null,
+      "quality": 10,
+      "isOpenSource": true,
+      "githubUrl": "https://github.com/miqdadbadjuber/anti-slop",
+      "categories": [
+        "design",
         "code",
-        "marketing"
+        "agents"
       ]
     }
   ]
